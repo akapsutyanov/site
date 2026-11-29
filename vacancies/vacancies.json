@@ -1,7 +1,23 @@
 {
- "updated": "2026-11-29T14:59:55Z",
+ "updated": "2026-11-29T20:04:13Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/139955823",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер по операционной деятельности (Центр ИИ)\n🏢 Банк ПСБ · Москва",
+   "link": "https://hh.ru/vacancy/139955823?tech_source=api",
+   "date": "2026-11-29T20:29:51+0300"
+  },
+  {
+   "id": "hh/137979338",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер по продукту AI ассистент в личном кабинете продавца, LLM\n🏢 Ozon · Москва",
+   "link": "https://hh.ru/vacancy/137979338?tech_source=api",
+   "date": "2026-11-29T18:22:18+0300"
+  },
   {
    "id": "hh/139232756",
    "source": "hh",
@@ -569,22 +585,6 @@
    "text": "SMM-менеджер / AI-контент-маркетолог (MedTech)\n🏢 НПО Технологии и Продукты Здоровья · Москва",
    "link": "https://hh.ru/vacancy/139445907?tech_source=api",
    "date": "2026-11-27T21:18:33+0300"
-  },
-  {
-   "id": "hh/139282311",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Дизайнер ai креатор\n🏢 РПК Бестмедиа · Пушкино (Московская область)",
-   "link": "https://hh.ru/vacancy/139282311?tech_source=api",
-   "date": "2026-11-27T19:10:54+0300"
-  },
-  {
-   "id": "hh/139281693",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Ассистент отдела продаж (Битрикс24, ИИ)\n🏢 Типак · Санкт-Петербург",
-   "link": "https://hh.ru/vacancy/139281693?tech_source=api",
-   "date": "2026-11-27T18:28:50+0300"
   },
   {
    "id": "jobforpr/4166",
