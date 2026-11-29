@@ -1,7 +1,31 @@
 {
- "updated": "2026-11-29T13:26:42Z",
+ "updated": "2026-11-29T13:57:55Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/139176551",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Стажер на позицию экономист-финансист с навыками работы с ИИ\n🏢 Антиплагиат · Москва",
+   "link": "https://hh.ru/vacancy/139176551?tech_source=api",
+   "date": "2026-11-29T16:41:57+0300"
+  },
+  {
+   "id": "hh/139704325",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Руководитель AI-видеопродакшна / AI Content Lead\n🏢 Арт Море · Москва",
+   "link": "https://hh.ru/vacancy/139704325?tech_source=api",
+   "date": "2026-11-29T16:41:04+0300"
+  },
+  {
+   "id": "hh/139584431",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI-first Lead-дизайнер (товары для дома, маркетплейсы)\n🏢 Hausberg LTD · Москва",
+   "link": "https://hh.ru/vacancy/139584431?tech_source=api",
+   "date": "2026-11-29T16:32:59+0300"
+  },
   {
    "id": "hh/139073352",
    "source": "hh",
@@ -563,36 +587,12 @@
    "date": "2026-11-27T17:03:01+00:00"
   },
   {
-   "id": "hh/139935261",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Дизайнер инфографики / AI-дизайнер\n🏢 НЕВА МЕТАЛЛ ПОСУДА · Санкт-Петербург",
-   "link": "https://hh.ru/vacancy/139935261?tech_source=api",
-   "date": "2026-11-27T16:59:54+0300"
-  },
-  {
-   "id": "hh/139216472",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI-контент-менеджер\n🏢 Эмилия Стиль · Москва",
-   "link": "https://hh.ru/vacancy/139216472?tech_source=api",
-   "date": "2026-11-27T16:55:06+0300"
-  },
-  {
    "id": "jobforpr/4165",
    "source": "telegram",
    "channel": "jobforpr",
    "text": "Founding Social & Brand Director\nFurtherAI\nis a company that is building the AI Workspace for Insurance, empowering underwriters, brokers, and carriers to automate routine work so they can focus on higher-value decisions.\nOn-site (San Francisco / New York).\nJob description.\nMore details in Katie Schwartz's\npost on LinkedIn\n.\nБольше вакансий для ТОПов:\n@forchiefs",
    "link": "https://t.me/jobforpr/4165",
    "date": "2026-11-27T16:36:01+00:00"
-  },
-  {
-   "id": "hh/139931993",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Руководитель ИИ-трансформации\n🏢 Девелоперская компания · Санкт-Петербург",
-   "link": "https://hh.ru/vacancy/139931993?tech_source=api",
-   "date": "2026-11-27T16:20:46+0300"
   },
   {
    "id": "comeinlena/6683",
