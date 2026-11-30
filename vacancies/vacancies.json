@@ -1,7 +1,31 @@
 {
- "updated": "2026-11-30T19:39:36Z",
+ "updated": "2026-11-30T21:17:21Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/139996723",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер по продажам онлайн-курсов по Нейросетям\n🏢 BS University · Нижний Новгород",
+   "link": "https://hh.ru/vacancy/139996723?tech_source=api",
+   "date": "2026-11-30T23:06:48+0300"
+  },
+  {
+   "id": "hh/139283993",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Веб-дизайнер ИИ + руками в Figma (сайты под ключ, CMS)\n🏢 Systemmatica · Москва",
+   "link": "https://hh.ru/vacancy/139283993?tech_source=api",
+   "date": "2026-11-30T23:05:23+0300"
+  },
+  {
+   "id": "hh/139996719",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер по продажам онлайн-курсов по Нейросетям\n🏢 BS University · Краснодар",
+   "link": "https://hh.ru/vacancy/139996719?tech_source=api",
+   "date": "2026-11-30T23:04:56+0300"
+  },
   {
    "id": "hh/139445907",
    "source": "hh",
@@ -681,30 +705,6 @@
    "text": "SMM-менеджер (ИИ контент)\n🏢 Созвездие · Москва",
    "link": "https://hh.ru/vacancy/139232756?tech_source=api",
    "date": "2026-11-29T17:39:44+0300"
-  },
-  {
-   "id": "hh/139764929",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "2D AI художник\n🏢 Pixel Talent · Москва",
-   "link": "https://hh.ru/vacancy/139764929?tech_source=api",
-   "date": "2026-11-29T17:18:58+0300"
-  },
-  {
-   "id": "hh/139176551",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Стажер на позицию экономист-финансист с навыками работы с ИИ\n🏢 Антиплагиат · Москва",
-   "link": "https://hh.ru/vacancy/139176551?tech_source=api",
-   "date": "2026-11-29T16:41:57+0300"
-  },
-  {
-   "id": "hh/139704325",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Руководитель AI-видеопродакшна / AI Content Lead\n🏢 Арт Море · Москва",
-   "link": "https://hh.ru/vacancy/139704325?tech_source=api",
-   "date": "2026-11-29T16:41:04+0300"
   },
   {
    "id": "comeinlena/6689",
