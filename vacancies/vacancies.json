@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-01T10:22:01Z",
+ "updated": "2026-12-01T10:54:33Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/139917575",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Project Manager (разметка данных для обучения нейросетей)\n🏢 СБЕР · Псков",
+   "link": "https://hh.ru/vacancy/139917575?tech_source=api",
+   "date": "2026-12-01T13:43:45+0300"
+  },
+  {
+   "id": "hh/140027103",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Моушен-дизайнер / Специалист по ИИ\n🏢 RoRe Group · Москва",
+   "link": "https://hh.ru/vacancy/140027103?tech_source=api",
+   "date": "2026-12-01T13:28:45+0300"
+  },
+  {
+   "id": "hh/138290448",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI-маркетолог/ассистент коммерческого директора\n🏢 Клиника Здоровье · Королев (Московская область)",
+   "link": "https://hh.ru/vacancy/138290448?tech_source=api",
+   "date": "2026-12-01T13:21:21+0300"
+  },
   {
    "id": "hh/140024297",
    "source": "hh",
@@ -225,6 +249,30 @@
    "text": "Менеджер внедрения в бизнес ИИ ( нейросеть )\n🏢 Дв Импорт Групп · Хабаровск",
    "link": "https://hh.ru/vacancy/138912061?tech_source=api",
    "date": "2026-12-01T02:53:43+0300"
+  },
+  {
+   "id": "tv/445ddea4-ed5d-11f1-ae9b-519116c21268",
+   "source": "trudvsem",
+   "channel": "Работа России",
+   "text": "A -менеджер/Музыкальный скаут\n🏢 ООО \"Джейкет.ру\" · Город Москва\n💰 от 80000 руб.",
+   "link": "https://trudvsem.ru/vacancy/card/5147746474134/445ddea4-ed5d-11f1-ae9b-519116c21268",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "tv/437f8c94-ed5d-11f1-9685-25bc63e7102f",
+   "source": "trudvsem",
+   "channel": "Работа России",
+   "text": "Лидер A -круга\n🏢 ООО \"Джейкет.ру\" · Город Москва\n💰 от 150000 руб.",
+   "link": "https://trudvsem.ru/vacancy/card/5147746474134/437f8c94-ed5d-11f1-9685-25bc63e7102f",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "tv/420f33b0-ed5d-11f1-a841-8f2a7566585c",
+   "source": "trudvsem",
+   "channel": "Работа России",
+   "text": "Помощник графического дизайнера\n🏢 ИП Алиев Руслан Чингизович · Город Москва\n💰 от 85000 руб.",
+   "link": "https://trudvsem.ru/vacancy/card/5147746474134/420f33b0-ed5d-11f1-a841-8f2a7566585c",
+   "date": "2026-12-01"
   },
   {
    "id": "hh/139996723",
@@ -483,14 +531,6 @@
    "date": "2026-11-30T15:32:06+0300"
   },
   {
-   "id": "hh/139271726",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Ретушер (с ИИ)\n🏢 ANNALIZA · Ижевск",
-   "link": "https://hh.ru/vacancy/139271726?tech_source=api",
-   "date": "2026-11-30T15:16:39+0300"
-  },
-  {
    "id": "forallmarketing/9000",
    "source": "telegram",
    "channel": "forallmarketing",
@@ -505,14 +545,6 @@
    "text": "Director of Customer Marketing\nHiBob\nis an international IT company that develops a modern HR platform (HRIS) for people management.\nLondon or Tel Aviv.\nMore details in Ora Zarka's\npost on LinkedIn\n.\nБольше вакансий для ТОПов:\n@forchiefs",
    "link": "https://t.me/forallmarketing/8998",
    "date": "2026-11-30T14:54:57+00:00"
-  },
-  {
-   "id": "hh/139431118",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по продажам обучения по Нейросетям для детей\n🏢 Квантастика · Москва",
-   "link": "https://hh.ru/vacancy/139431118?tech_source=api",
-   "date": "2026-11-30T14:43:08+0300"
   },
   {
    "id": "comeinlena/6694",
@@ -537,14 +569,6 @@
    "text": "Director of Events & Field Marketing\nRZR\nis an AI-native advertising platform built for the next era of performance marketing.\nRemote work (US).\nJob description.\nMore details in Nancy Roberts's\npost on LinkedIn\n.\nБольше вакансий для ТОПов:\n@forchiefs",
    "link": "https://t.me/forallmarketing/8997",
    "date": "2026-11-30T14:32:57+00:00"
-  },
-  {
-   "id": "hh/139617996",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "ИИ-дизайнер\n🏢 Коньков Роман Владимирович · Москва",
-   "link": "https://hh.ru/vacancy/139617996?tech_source=api",
-   "date": "2026-11-30T14:23:10+0300"
   },
   {
    "id": "comeinlena/6693",
@@ -728,6 +752,22 @@
    "channel": "Работа России",
    "text": "Ведущий дизайнер\n🏢 ФГБОУ ВО Санкт-Петербургский государственный университет · Город Санкт-Петербург\n💰 от 41055 руб.",
    "link": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/1df65a14-eca1-11f1-9685-25bc63e7102f",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tv/4515b7d4-ecab-11f1-ae9b-519116c21268",
+   "source": "trudvsem",
+   "channel": "Работа России",
+   "text": "Контент-менеджер (международный проект)\n🏢 Компания БКС · Город Москва\n💰 от 100000 руб.",
+   "link": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/4515b7d4-ecab-11f1-ae9b-519116c21268",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tv/6173dbc8-ecb3-11f1-a8d1-0357da74a1ae",
+   "source": "trudvsem",
+   "channel": "Работа России",
+   "text": "Младший менеджер по маркетингу\n🏢 ООО \"НОВЫЙ АРБАТ ОТЕЛЬ ЛИЗИНГ\" · Город Москва\n💰 от 100000 руб.",
+   "link": "https://trudvsem.ru/vacancy/card/1137746670896/6173dbc8-ecb3-11f1-a8d1-0357da74a1ae",
    "date": "2026-11-30"
   },
   {
@@ -1435,14 +1475,6 @@
    "date": "2026-11-13"
   },
   {
-   "id": "tv/5700bf58-de76-11f1-89c5-bd417410d521",
-   "source": "trudvsem",
-   "channel": "Работа России",
-   "text": "Начальник / Руководитель отдела/бюро/группы/сектора по персоналу\n🏢 ООО \"РАБОЧИЕ РУКИ\" · Краснодарский край\n💰 от 90000 руб.",
-   "link": "https://trudvsem.ru/vacancy/card/1172375025240/5700bf58-de76-11f1-89c5-bd417410d521",
-   "date": "2026-11-12"
-  },
-  {
    "id": "tv/737a9280-de87-11f1-87a4-09d0e8c84613",
    "source": "trudvsem",
    "channel": "Работа России",
@@ -1489,38 +1521,6 @@
    "text": "SMM-специалист / Менеджер по развитию медиаресурсов\n🏢 ООО \"Джейкет.ру\" · Город Москва\n💰 от 120000 руб.",
    "link": "https://trudvsem.ru/vacancy/card/5147746474134/4e57d920-dcfe-11f1-bb1e-ed02205da0c5",
    "date": "2026-11-10"
-  },
-  {
-   "id": "tv/aa5ab338-dcdd-11f1-960a-c3c5b7d03fd4",
-   "source": "trudvsem",
-   "channel": "Работа России",
-   "text": "Контент-менеджер\n🏢 ООО \"БЬЮТИОПТ\" · Воронежская область\n💰 от 70000 руб.",
-   "link": "https://trudvsem.ru/vacancy/card/1153668004577/aa5ab338-dcdd-11f1-960a-c3c5b7d03fd4",
-   "date": "2026-11-10"
-  },
-  {
-   "id": "tv/8eb53988-d9b7-11f1-a5aa-ad4e23dcbee6",
-   "source": "trudvsem",
-   "channel": "Работа России",
-   "text": "Редактор средств массовой информации\n🏢 ООО \"ВЕБСЕРВИС\" · Ростовская область\n💰 от 40000 руб.",
-   "link": "https://trudvsem.ru/vacancy/card/1186196032098/8eb53988-d9b7-11f1-a5aa-ad4e23dcbee6",
-   "date": "2026-11-06"
-  },
-  {
-   "id": "tv/12d88ba8-d9b7-11f1-a5aa-ad4e23dcbee6",
-   "source": "trudvsem",
-   "channel": "Работа России",
-   "text": "Организатор мероприятий\n🏢 ООО \"КОРПОРАЦИЯ МОНСТРОВ\" · Тюменская область\n💰 от 31157 руб.",
-   "link": "https://trudvsem.ru/vacancy/card/1257200013290/12d88ba8-d9b7-11f1-a5aa-ad4e23dcbee6",
-   "date": "2026-11-06"
-  },
-  {
-   "id": "tv/6e1fbcc0-da18-11f1-a5aa-ad4e23dcbee6",
-   "source": "trudvsem",
-   "channel": "Работа России",
-   "text": "Графический дизайнер\n🏢 ООО \"ЭКОНИВА-ПРОДУКТЫ ПИТАНИЯ\" · Воронежская область\n💰 от 80000 руб.",
-   "link": "https://trudvsem.ru/vacancy/card/1183668000823/6e1fbcc0-da18-11f1-a5aa-ad4e23dcbee6",
-   "date": "2026-11-06"
   }
  ]
 }
