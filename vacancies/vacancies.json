@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:17:39Z",
+ "updated": "2026-12-01T09:49:48Z",
  "count": 190,
  "items": [
   {
@@ -9,6 +9,22 @@
    "text": "Главный менеджер (AI / LLM / RAG-решения)\n🏢 Крупный промышленный холдинг · Москва",
    "link": "https://hh.ru/vacancy/140016635?tech_source=api",
    "date": "2026-12-01T12:03:18+0300"
+  },
+  {
+   "id": "hh/139831665",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Chief Data Architect / Head of Data Platform (Трансформация архитектуры данных и AI-контура)\n🏢 585, Холдинг · Москва",
+   "link": "https://hh.ru/vacancy/139831665?tech_source=api",
+   "date": "2026-12-01T12:02:21+0300"
+  },
+  {
+   "id": "hh/139831666",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Chief Data Architect / Head of Data Platform (Трансформация архитектуры данных и AI-контура)\n🏢 585, Холдинг · Санкт-Петербург",
+   "link": "https://hh.ru/vacancy/139831666?tech_source=api",
+   "date": "2026-12-01T12:02:21+0300"
   },
   {
    "id": "hh/139132891",
@@ -529,22 +545,6 @@
    "text": "2D Game Artist / AI Artist (Middle / Senior)\n🏢 Альтентетех · Москва",
    "link": "https://hh.ru/vacancy/139981706?tech_source=api",
    "date": "2026-11-30T14:02:33+0300"
-  },
-  {
-   "id": "hh/139795030",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Project / Product Manger / Analyst / AI Builder\n🏢 WebMasters · Санкт-Петербург",
-   "link": "https://hh.ru/vacancy/139795030?tech_source=api",
-   "date": "2026-11-30T13:58:02+0300"
-  },
-  {
-   "id": "hh/139206065",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Специалист по автоматизации 1С и бизнес-процессов с использованием AI\n🏢 Группа МЕТТАТРОН · Москва",
-   "link": "https://hh.ru/vacancy/139206065?tech_source=api",
-   "date": "2026-11-30T13:32:18+0300"
   },
   {
    "id": "smm_top_vacancy/1723",
