@@ -1,7 +1,39 @@
 {
- "updated": "2026-11-30T22:53:45Z",
+ "updated": "2026-12-01T06:24:30Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140001763",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Водитель-инструктор нейросетей на автомобиль компании (категории B)\n🏢 Грузвектор · Москва",
+   "link": "https://hh.ru/vacancy/140001763?tech_source=api",
+   "date": "2026-12-01T07:49:57+0300"
+  },
+  {
+   "id": "hh/140001732",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Преподаватель по программированию/нейросетям\n🏢 Codakids · Ангарск",
+   "link": "https://hh.ru/vacancy/140001732?tech_source=api",
+   "date": "2026-12-01T07:49:23+0300"
+  },
+  {
+   "id": "hh/139508387",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Графический дизайнер / AI-креатор (ювелирный бренд)\n🏢 Сириус · Омск",
+   "link": "https://hh.ru/vacancy/139508387?tech_source=api",
+   "date": "2026-12-01T07:10:19+0300"
+  },
+  {
+   "id": "hh/138912061",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер внедрения в бизнес ИИ ( нейросеть )\n🏢 Дв Импорт Групп · Хабаровск",
+   "link": "https://hh.ru/vacancy/138912061?tech_source=api",
+   "date": "2026-12-01T02:53:43+0300"
+  },
   {
    "id": "hh/139996723",
    "source": "hh",
@@ -651,14 +683,6 @@
    "date": "2026-11-30T06:05:04+00:00"
   },
   {
-   "id": "hh/139958127",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "ИИ-креатор/AI-creator/AI-видеокреатор (Маркетплейсы/E-commerce)\n🏢 Альфа Групп · Москва",
-   "link": "https://hh.ru/vacancy/139958127?tech_source=api",
-   "date": "2026-11-30T03:00:37+0300"
-  },
-  {
    "id": "tv/679ebf34-eca2-11f1-9685-25bc63e7102f",
    "source": "trudvsem",
    "channel": "Работа России",
@@ -681,30 +705,6 @@
    "text": "Ведущий дизайнер\n🏢 ФГБОУ ВО Санкт-Петербургский государственный университет · Город Санкт-Петербург\n💰 от 41055 руб.",
    "link": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/1df65a14-eca1-11f1-9685-25bc63e7102f",
    "date": "2026-11-30"
-  },
-  {
-   "id": "hh/139955823",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по операционной деятельности (Центр ИИ)\n🏢 Банк ПСБ · Москва",
-   "link": "https://hh.ru/vacancy/139955823?tech_source=api",
-   "date": "2026-11-29T20:29:51+0300"
-  },
-  {
-   "id": "hh/137979338",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по продукту AI ассистент в личном кабинете продавца, LLM\n🏢 Ozon · Москва",
-   "link": "https://hh.ru/vacancy/137979338?tech_source=api",
-   "date": "2026-11-29T18:22:18+0300"
-  },
-  {
-   "id": "hh/139232756",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "SMM-менеджер (ИИ контент)\n🏢 Созвездие · Москва",
-   "link": "https://hh.ru/vacancy/139232756?tech_source=api",
-   "date": "2026-11-29T17:39:44+0300"
   },
   {
    "id": "comeinlena/6689",
