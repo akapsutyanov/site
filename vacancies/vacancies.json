@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-01T08:12:53Z",
+ "updated": "2026-12-01T08:45:18Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140014730",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "SMM-маркетолог / AI-креатор\n🏢 ПОКОЛЕНИЕ ТРЕНДОВ · Рязань",
+   "link": "https://hh.ru/vacancy/140014730?tech_source=api",
+   "date": "2026-12-01T11:33:00+0300"
+  },
+  {
+   "id": "hh/140014697",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Team Lead / Руководитель разработки (AI / HR Tech)\n🏢 МИРАКС Рекрутмент · Москва",
+   "link": "https://hh.ru/vacancy/140014697?tech_source=api",
+   "date": "2026-12-01T11:32:16+0300"
+  },
+  {
+   "id": "hh/139615091",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер по работе с искусственным интеллектом\n🏢 Энергомаш · Тула",
+   "link": "https://hh.ru/vacancy/139615091?tech_source=api",
+   "date": "2026-12-01T11:28:05+0300"
+  },
   {
    "id": "hh/140012393",
    "source": "hh",
@@ -537,30 +561,6 @@
    "text": "Менеджер по снабжению со знанием Искусственного Интеллекта ,ChatGPT\n🏢 7-Я · Ярославль",
    "link": "https://hh.ru/vacancy/139103240?tech_source=api",
    "date": "2026-11-30T11:57:43+0300"
-  },
-  {
-   "id": "hh/133039518",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "SEO-специалист с использованием ИИ-инструментов / AI Search\n🏢 Специальные Материалы · Москва",
-   "link": "https://hh.ru/vacancy/133039518?tech_source=api",
-   "date": "2026-11-30T11:52:38+0300"
-  },
-  {
-   "id": "hh/139974857",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Middle .Net Developer (AI-first)\n🏢 ИТ Билд Групп · Москва",
-   "link": "https://hh.ru/vacancy/139974857?tech_source=api",
-   "date": "2026-11-30T11:51:44+0300"
-  },
-  {
-   "id": "hh/139974290",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI Дизайнер (Junior+ / Middle)\n🏢 SkillStaff · Москва",
-   "link": "https://hh.ru/vacancy/139974290?tech_source=api",
-   "date": "2026-11-30T11:43:43+0300"
   },
   {
    "id": "dnative_job/11701",
