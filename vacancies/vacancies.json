@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-01T19:53:12Z",
+ "updated": "2026-12-01T20:24:47Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140053194",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Вайбкодер / AI-разработчик для автоматизации бизнеса\n🏢 Roofevents · Москва",
+   "link": "https://hh.ru/vacancy/140053194?tech_source=api",
+   "date": "2026-12-01T22:53:05+0300"
+  },
   {
    "id": "jobforpr/4170",
    "source": "telegram",
@@ -689,14 +697,6 @@
    "text": "Помощник графического дизайнера\n🏢 ИП Алиев Руслан Чингизович · Город Москва\n💰 от 85000 руб.",
    "link": "https://trudvsem.ru/vacancy/card/5147746474134/420f33b0-ed5d-11f1-a841-8f2a7566585c",
    "date": "2026-12-01"
-  },
-  {
-   "id": "hh/139996723",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по продажам онлайн-курсов по Нейросетям\n🏢 BS University · Нижний Новгород",
-   "link": "https://hh.ru/vacancy/139996723?tech_source=api",
-   "date": "2026-11-30T23:06:48+0300"
   },
   {
    "id": "work_editor/6837",
