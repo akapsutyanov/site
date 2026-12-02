@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-02T20:05:42Z",
+ "updated": "2026-12-02T20:37:11Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140095115",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Контент-продюсер видео (гейминг, нейросети) - CS2\\Dota2\n🏢 Bladestorm · Москва",
+   "link": "https://hh.ru/vacancy/140095115?tech_source=api",
+   "date": "2026-12-02T23:23:27+0300"
+  },
   {
    "id": "hh/140091383",
    "source": "hh",
@@ -745,14 +753,6 @@
    "text": "ML-инженер / AI Research Engineer (анализ музыки и генерация видео)\n🏢 Боронд, Группа компаний · Москва",
    "link": "https://hh.ru/vacancy/139541536?tech_source=api",
    "date": "2026-12-01T16:06:53+0300"
-  },
-  {
-   "id": "hh/139664040",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Административный менеджер / помощник руководителя (AI-компания)\n🏢 РТ · Москва",
-   "link": "https://hh.ru/vacancy/139664040?tech_source=api",
-   "date": "2026-12-01T16:06:16+0300"
   },
   {
    "id": "vacancysmm/17340",
