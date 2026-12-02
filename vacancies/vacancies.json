@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-02T11:59:57Z",
+ "updated": "2026-12-02T12:32:14Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140084895",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер по продажам онлайн-курсов по Нейросетям\n🏢 BS University · Казань",
+   "link": "https://hh.ru/vacancy/140084895?tech_source=api",
+   "date": "2026-12-02T15:14:06+0300"
+  },
   {
    "id": "hh/139698568",
    "source": "hh",
@@ -721,14 +729,6 @@
    "text": "Разработчик нейросетей для физических задач/Physics-Informed ML Engineer\n🏢 Созвездие · Москва",
    "link": "https://hh.ru/vacancy/140022718?tech_source=api",
    "date": "2026-12-01T12:57:37+0300"
-  },
-  {
-   "id": "hh/139836349",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "ИИ-видеопродюсер (генеративное видео, MiniMax, Kling, DaVinci Resolve)\n🏢 Тэктис · Москва",
-   "link": "https://hh.ru/vacancy/139836349?tech_source=api",
-   "date": "2026-12-01T12:33:07+0300"
   },
   {
    "id": "smm_top_vacancy/1727",
