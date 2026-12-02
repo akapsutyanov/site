@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-02T13:04:59Z",
+ "updated": "2026-12-02T13:37:19Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140087331",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Бизнес-ассистент собственника / AI-оркестратор\n🏢 Питбайкмаркет · Москва",
+   "link": "https://hh.ru/vacancy/140087331?tech_source=api",
+   "date": "2026-12-02T16:08:13+0300"
+  },
   {
    "id": "hh/140084895",
    "source": "hh",
@@ -745,14 +753,6 @@
    "text": "Менеджер по продажам IT и ИИ-решений (B2B)\n🏢 Telecoma · Красноярск",
    "link": "https://hh.ru/vacancy/140024297?tech_source=api",
    "date": "2026-12-01T13:07:17+0300"
-  },
-  {
-   "id": "hh/140022718",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Разработчик нейросетей для физических задач/Physics-Informed ML Engineer\n🏢 Созвездие · Москва",
-   "link": "https://hh.ru/vacancy/140022718?tech_source=api",
-   "date": "2026-12-01T12:57:37+0300"
   },
   {
    "id": "smm_top_vacancy/1727",
