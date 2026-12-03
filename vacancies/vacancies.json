@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T18:45:34Z",
+ "updated": "2026-12-03T19:16:42Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/139445907",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "SMM-менеджер / AI-контент-маркетолог (MedTech)\n🏢 НПО Технологии и Продукты Здоровья · Москва",
+   "link": "https://hh.ru/vacancy/139445907?tech_source=api",
+   "date": "2026-12-03T21:18:33+0300"
+  },
   {
    "id": "hh/139227030",
    "source": "hh",
@@ -537,14 +545,6 @@
    "text": "SMM-менеджер (ИИ контент)\n🏢 Созвездие · Москва",
    "link": "https://hh.ru/vacancy/139232756?tech_source=api",
    "date": "2026-12-02T17:39:44+0300"
-  },
-  {
-   "id": "hh/140090909",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по автоматизации бизнес-процессов с помощью ИИ\n🏢 ПОКОЛЕНИЕ ТРЕНДОВ · Рязань",
-   "link": "https://hh.ru/vacancy/140090909?tech_source=api",
-   "date": "2026-12-02T17:28:22+0300"
   },
   {
    "id": "jobforjunior/8662",
