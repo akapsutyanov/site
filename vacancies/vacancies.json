@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T10:10:18Z",
+ "updated": "2026-12-03T10:42:37Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140117802",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Арт-директор (AI-генерация видео и изображений)\n🏢 IPG · Москва",
+   "link": "https://hh.ru/vacancy/140117802?tech_source=api",
+   "date": "2026-12-03T13:18:21+0300"
+  },
   {
    "id": "hh/140117224",
    "source": "hh",
@@ -553,14 +561,6 @@
    "text": "Контент-менеджер (нейросети, монтаж Reels)\n🏢 Соболева Светлана Викторовна · Ижевск",
    "link": "https://hh.ru/vacancy/140062353?tech_source=api",
    "date": "2026-12-02T09:06:11+0300"
-  },
-  {
-   "id": "hh/140061640",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI-маркетолог / Growth Hacker (привлечение трафика и лидогенерация)\n🏢 КРАСКОВАР · Москва",
-   "link": "https://hh.ru/vacancy/140061640?tech_source=api",
-   "date": "2026-12-02T08:55:28+0300"
   },
   {
    "id": "dnative_job/11707",
