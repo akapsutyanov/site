@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-03T09:05:13Z",
+ "updated": "2026-12-03T09:37:52Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140114962",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Интернет-маркетолог (B2B/AI/SaaS)\n🏢 HR Bar · Казань",
+   "link": "https://hh.ru/vacancy/140114962?tech_source=api",
+   "date": "2026-12-03T12:27:52+0300"
+  },
+  {
+   "id": "hh/140114649",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI-редактор в digital-агентство\n🏢 Пиксель Плюс · Москва",
+   "link": "https://hh.ru/vacancy/140114649?tech_source=api",
+   "date": "2026-12-03T12:21:31+0300"
+  },
+  {
+   "id": "hh/140113914",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер по активным продажам B2B (ИИ / Соцсети)\n🏢 Бионикс · Волжский (Волгоградская область)",
+   "link": "https://hh.ru/vacancy/140113914?tech_source=api",
+   "date": "2026-12-03T12:05:37+0300"
+  },
   {
    "id": "hh/140108860",
    "source": "hh",
@@ -619,36 +643,12 @@
    "date": "2026-12-02"
   },
   {
-   "id": "hh/140053194",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Вайбкодер / AI-разработчик для автоматизации бизнеса\n🏢 Roofevents · Москва",
-   "link": "https://hh.ru/vacancy/140053194?tech_source=api",
-   "date": "2026-12-01T22:53:05+0300"
-  },
-  {
    "id": "jobforpr/4170",
    "source": "telegram",
    "channel": "jobforpr",
    "text": "Social Media Content Manager\nTangem\nis a technology company specializing in the development and production of hardware crypto wallets.\nSwitzerland. On-site or remote work.\nJob description.\nБольше вакансий про контент:\n@forallmedia",
    "link": "https://t.me/jobforpr/4170",
    "date": "2026-12-01T19:21:57+00:00"
-  },
-  {
-   "id": "hh/140051504",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Key Account Manager маркетплейса ИИ-агентов\n🏢 СБЕР · Москва",
-   "link": "https://hh.ru/vacancy/140051504?tech_source=api",
-   "date": "2026-12-01T19:07:50+0300"
-  },
-  {
-   "id": "hh/140051492",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Личный помощник/ассистент руководителя/программист/AI менеджер\n🏢 Галиндо Эдгард · Краснодар",
-   "link": "https://hh.ru/vacancy/140051492?tech_source=api",
-   "date": "2026-12-01T19:07:15+0300"
   },
   {
    "id": "jobforjunior/8660",
