@@ -59,6 +59,10 @@ h1 { margin: 0; font: 500 clamp(40px, 3.9vw, 64px)/.99 'Cormorant Garamond', Geo
 .hint { color: var(--mute); font-size: 12px }
 #error { color: #ffb1a1; font-size: 13px }
 #tip { border-left: 2px solid #b6a398; padding: 4px 0 4px 16px; color: var(--paper) }
+.first-step { margin-top: 16px; border-bottom: 1px solid var(--line); font-size: 14px }
+.first-step summary { padding: 13px 0; cursor: pointer }
+.first-step p { margin: 0 0 12px }
+#invite { display: inline-flex; gap: 6px; align-items: center; min-height: 44px; margin-top: 4px; font-size: 14px }
 footer { border-top: 1px solid var(--line); padding-block: 18px 25px; gap: 12px }
 footer a { color: var(--mute) }
 .welcome { isolation: isolate; position: relative; overflow: hidden; display: grid; align-items: end; min-height: clamp(450px, 65svh, 660px); margin-block: 25px; border: 1px solid #2b2c2d; border-radius: 20px; background: #0c0d0e }

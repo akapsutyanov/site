@@ -7,10 +7,10 @@
   <title>Твой первый проект · AI — Новый уровень</title>
   <link rel="icon" href="/master/favicon.png">
   <link rel="preload" as="image" href="room-intro.webp">
-  <link rel="stylesheet" href="style.css?v=mobile4">
+  <link rel="stylesheet" href="style.css?v=telegram6">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <script defer src="/assets/lead-ping.js"></script>
-  <script defer src="app.js?v=submit5"></script>
+  <script defer src="app.js?v=telegram6"></script>
 </head>
 <body>
   <header class="mast"><span class="brand">AI <span>—</span> Новый уровень</span><span class="mast-label">Анкета предзаписи</span></header>
@@ -52,11 +52,16 @@
         <label class="consent"><input type="checkbox" required> <span>Даю <a href="/consent/" target="_blank" rel="noopener">согласие на обработку персональных данных</a> для ответа на заявку.</span></label>
         <p id="demo" class="hint" hidden>Локальный тест. Черновик хранится в этом браузере. Для проверки подойдёт вымышленный Telegram.</p>
         <p id="error" role="alert" hidden></p>
-        <button id="submit" class="primary" type="submit">Получить свой маршрут <span aria-hidden="true">→</span></button>
+        <button id="submit" class="primary" type="submit">Сохранить и открыть Telegram <span aria-hidden="true">→</span></button>
       </form>
       <div id="result" hidden>
-        <p id="tip"></p>
-        <a class="primary" id="invite" href="https://t.me/+OTZs0pFRdZ1mZGRi" target="_blank" rel="noopener noreferrer">Вступить в «За кадром» <span aria-hidden="true">↗</span></a>
+        <a class="primary" id="message-sasha" href="https://t.me/newhndrx">Написать Саше в Telegram <span aria-hidden="true">↗</span></a>
+        <details class="first-step">
+          <summary>Твой первый шаг</summary>
+          <p id="project-tip"></p>
+          <p id="tip"></p>
+        </details>
+        <a id="invite" href="https://t.me/+OTZs0pFRdZ1mZGRi" target="_blank" rel="noopener noreferrer">Вступить в «За кадром» <span aria-hidden="true">↗</span></a>
       </div>
       <button id="back" class="back" type="button" hidden>← Назад</button>
       <button id="restart" class="back" type="button" hidden>Пройти ещё раз</button>
