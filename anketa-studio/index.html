@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c0d">
+  <title>Твой первый проект · AI — Новый уровень</title>
+  <link rel="icon" href="/master/favicon.png">
+  <link rel="preload" as="image" href="room-intro.webp">
+  <link rel="stylesheet" href="style.css?v=mobile4">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <script defer src="/assets/lead-ping.js"></script>
+  <script defer src="app.js?v=submit5"></script>
+</head>
+<body>
+  <header class="mast"><span class="brand">AI <span>—</span> Новый уровень</span><span class="mast-label">Анкета предзаписи</span></header>
+  <main>
+    <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+      <div class="welcome-scene" aria-hidden="true">
+        <img src="room-intro.webp" alt="" fetchpriority="high">
+        <video id="room-film" muted playsinline preload="none" hidden></video>
+      </div>
+      <div class="welcome-copy">
+        <h1 id="welcome-title" tabindex="-1">Твой первый<br><em>ИИ-проект</em></h1>
+        <p>Привет, я Саша. Заходи в студию и расскажи, что хочешь снять. Подскажу, с какого кадра начать.</p>
+        <button id="enter" class="primary" type="button">Войти в студию <span aria-hidden="true">→</span></button>
+      </div>
+      <noscript><a href="/anketa/">Открыть обычную анкету</a></noscript>
+    </section>
+    <div class="layout" id="journey" hidden>
+    <section class="panel" aria-labelledby="question">
+      <div class="progress-label"><span id="step-label">Знакомство</span><span id="count">Шаг 1 из 6</span></div>
+      <div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div id="player" class="player" hidden><img width="28" height="28" alt=""><span></span></div>
+      <h1 id="question" tabindex="-1">Какой ролик ты хочешь сделать первым?</h1>
+      <p id="intro">Подберём первый шаг для твоей идеи. В конце тебя ждёт приглашение в «За кадром» — закрытый Telegram-канал.</p>
+      <form id="profile" hidden>
+        <fieldset><legend>Твой пол</legend>
+          <div class="portraits">
+            <label><input type="radio" name="gender" value="female" required><span class="portrait"><img src="female.webp" alt=""><span class="portrait-label">Женский</span></span></label>
+            <label><input type="radio" name="gender" value="male" required><span class="portrait"><img src="male.webp" alt=""><span class="portrait-label">Мужской</span></span></label>
+          </div>
+        </fieldset>
+        <label for="name">Твоё имя</label>
+        <input id="name" name="name" autocomplete="given-name" enterkeyhint="go" maxlength="80" required placeholder="Как к тебе обращаться?">
+        <button class="primary" type="submit">Продолжить <span aria-hidden="true">→</span></button>
+      </form>
+      <div id="options"></div>
+      <form id="contact" hidden>
+        <label for="telegram">Твой Telegram</label>
+        <input id="telegram" name="telegram" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="33" required placeholder="@username">
+        <label class="consent"><input type="checkbox" required> <span>Даю <a href="/consent/" target="_blank" rel="noopener">согласие на обработку персональных данных</a> для ответа на заявку.</span></label>
+        <p id="demo" class="hint" hidden>Локальный тест. Черновик хранится в этом браузере. Для проверки подойдёт вымышленный Telegram.</p>
+        <p id="error" role="alert" hidden></p>
+        <button id="submit" class="primary" type="submit">Получить свой маршрут <span aria-hidden="true">→</span></button>
+      </form>
+      <div id="result" hidden>
+        <p id="tip"></p>
+        <a class="primary" id="invite" href="https://t.me/+OTZs0pFRdZ1mZGRi" target="_blank" rel="noopener noreferrer">Вступить в «За кадром» <span aria-hidden="true">↗</span></a>
+      </div>
+      <button id="back" class="back" type="button" hidden>← Назад</button>
+      <button id="restart" class="back" type="button" hidden>Пройти ещё раз</button>
+    </section>
+    <aside class="stage" aria-label="Учебная студия">
+      <button class="room-toggle" id="room-toggle" type="button" aria-expanded="false" aria-controls="scene room-guide">Комната и подсказка Саши</button>
+      <img id="scene" loading="lazy" src="/master/hero-room-black.jpg" alt="Миниатюра студии Александра со съёмочным столом и монтажным местом">
+      <div class="guide" id="room-guide"><img src="alex.webp" width="48" height="48" alt=""><div><span class="guide-name">Александр Капустьянов</span><p id="quote">Заходи в студию. Что будем снимать?</p></div></div>
+    </aside>
+    </div>
+  </main>
+  <footer><span>© AI — Новый уровень</span><a href="/privacy/" target="_blank" rel="noopener">Политика обработки данных</a></footer>
+</body>
+</html>
