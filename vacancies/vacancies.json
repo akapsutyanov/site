@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T16:03:21Z",
+ "updated": "2026-12-03T16:35:29Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140130864",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер по продажам (онлайн-школа, нейросети)\n🏢 ID English · Москва",
+   "link": "https://hh.ru/vacancy/140130864?tech_source=api",
+   "date": "2026-12-03T19:26:31+0300"
+  },
   {
    "id": "hh/139281693",
    "source": "hh",
@@ -521,14 +529,6 @@
    "text": "2D AI художник\n🏢 Pixel Talent · Москва",
    "link": "https://hh.ru/vacancy/139764929?tech_source=api",
    "date": "2026-12-02T17:18:58+0300"
-  },
-  {
-   "id": "hh/140089622",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Дизайнер / AI-креатор (Wildberries, Fashion)\n🏢 Колепен · Москва",
-   "link": "https://hh.ru/vacancy/140089622?tech_source=api",
-   "date": "2026-12-02T16:54:13+0300"
   },
   {
    "id": "jobforjunior/8662",
