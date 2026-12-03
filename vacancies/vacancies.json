@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T20:18:36Z",
+ "updated": "2026-12-03T20:49:21Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/139283993",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Веб-дизайнер ИИ + руками в Figma (сайты под ключ, CMS)\n🏢 Systemmatica · Москва",
+   "link": "https://hh.ru/vacancy/139283993?tech_source=api",
+   "date": "2026-12-03T23:05:23+0300"
+  },
   {
    "id": "hh/139445907",
    "source": "hh",
@@ -537,14 +545,6 @@
    "text": "Макроэкономист-аналитик для обучения нейросетей\n🏢 Яндекс Крауд · Москва",
    "link": "https://hh.ru/vacancy/140091383?tech_source=api",
    "date": "2026-12-02T17:45:29+0300"
-  },
-  {
-   "id": "hh/139232756",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "SMM-менеджер (ИИ контент)\n🏢 Созвездие · Москва",
-   "link": "https://hh.ru/vacancy/139232756?tech_source=api",
-   "date": "2026-12-02T17:39:44+0300"
   },
   {
    "id": "jobforjunior/8662",
