@@ -1,0 +1,13 @@
+10 seconds, vertical 9:16. THREE shots, exactly TWO HARD CUTS at 2.2 and 5.4 seconds. Real time, no slow motion or speed ramps. Character animation on twos inside 24-fps output.
+
+REFERENCES: @image1 is ONE boy: exact face, chestnut hair, mustard sweater, slate-blue shorts, cream socks and navy shoes. @image2 is ONE mother: exact face, low chestnut bun, sage cardigan, cream turtleneck, rose-brown skirt and cream footwear. Cards supply identity, proportions and clothes ONLY, not their white backgrounds or multi-view layouts. @image3 is the exact daytime living room: sofa LEFT, far window, table RIGHT and hall opening far RIGHT. Characters remain dimensional matte clay-like 3D with tactile fabrics; room remains watercolor on cold-press paper. Consistent soft daylight and contact shadows.
+
+Mother sits on the existing left sofa. Boy stands on clear floor 70 cm in front of her. Mother looks screen-right; boy looks screen-left. Keep their places and conversation axis through every cut.
+
+0.0-2.2: fixed tight boy close-up, 18-degree FOV. Within 0.2 seconds he says eagerly in Russian: "Хочу собаку!" Sincere excitement, not shouting.
+HARD CUT at 2.2.
+2.2-5.4: fixed 47-degree FOV over his shoulder to mother. She says calmly in Russian: "А гулять кто будет?" Mild practical doubt, hands on lap.
+HARD CUT at 5.4.
+5.4-10.0: fixed 29-degree FOV waist-up boy. He says confidently in Russian: "Я! Каждый день!" His RIGHT palm touches his own chest once, LEFT arm relaxed. Finish the line by 7.8, then hold his hopeful look. Mother stays silent.
+
+Exactly one boy and one mother, two arms and ten fingers each. Same faces, clothes and room geometry throughout. Natural understated acting. Exactly these three Russian lines, only the current speaker lip-syncs. Quiet room tone and cloth rustle. NO BACKGROUND MUSIC, NO SCORE, NO MUSICAL STING. No text, numbers, subtitles, logos or UI. No music of any kind.
