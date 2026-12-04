@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T16:45:57Z",
+ "updated": "2026-12-04T17:17:05Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140169569",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Маркетолог по лидогенерации (базы и ИИ-звонки)\n🏢 АИ МОП · Москва",
+   "link": "https://hh.ru/vacancy/140169569?tech_source=api",
+   "date": "2026-12-04T20:04:04+0300"
+  },
+  {
+   "id": "hh/140168892",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI Product Specialist (Business Analysis & Vibe Coding)\n🏢 Rocket Science · Ростов-на-Дону",
+   "link": "https://hh.ru/vacancy/140168892?tech_source=api",
+   "date": "2026-12-04T19:59:08+0300"
+  },
   {
    "id": "hh/140166816",
    "source": "hh",
@@ -473,22 +489,6 @@
    "text": "Менеджер направления искусственного интеллекта\n🏢 Пивоварни Бочкарев · Санкт-Петербург",
    "link": "https://hh.ru/vacancy/139496312?tech_source=api",
    "date": "2026-12-04T09:37:09+0300"
-  },
-  {
-   "id": "hh/140140258",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Директор по цифровой трансформации (ИИ)\n🏢 Российская производственная компания · Москва",
-   "link": "https://hh.ru/vacancy/140140258?tech_source=api",
-   "date": "2026-12-04T09:16:46+0300"
-  },
-  {
-   "id": "hh/139642165",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "ИИ-маркетолог м. Динамо\n🏢 Вип дизайн · Москва",
-   "link": "https://hh.ru/vacancy/139642165?tech_source=api",
-   "date": "2026-12-04T09:12:10+0300"
   },
   {
    "id": "smm_top_vacancy/1740",
