@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-05T14:28:00Z",
+ "updated": "2026-12-05T14:59:16Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/139232756",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "SMM-менеджер (ИИ контент)\n🏢 Созвездие · Москва",
+   "link": "https://hh.ru/vacancy/139232756?tech_source=api",
+   "date": "2026-12-05T17:39:44+0300"
+  },
+  {
+   "id": "hh/139764929",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "2D AI художник\n🏢 Pixel Talent · Москва",
+   "link": "https://hh.ru/vacancy/139764929?tech_source=api",
+   "date": "2026-12-05T17:18:58+0300"
+  },
   {
    "id": "hh/139704325",
    "source": "hh",
@@ -569,22 +585,6 @@
    "text": "Project Manager (разметка данных для обучения нейросетей)\n🏢 СБЕР · Псков",
    "link": "https://hh.ru/vacancy/139917575?tech_source=api",
    "date": "2026-12-04T13:43:45+0300"
-  },
-  {
-   "id": "hh/140153592",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Контент-мейкер / AI-креатор (Fashion, Wildberries)\n🏢 Гагарин Кирилл Сергеевич · Санкт-Петербург",
-   "link": "https://hh.ru/vacancy/140153592?tech_source=api",
-   "date": "2026-12-04T13:38:01+0300"
-  },
-  {
-   "id": "hh/140152016",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Дизайнер маркетплейсов / AI-дизайнер (Ozon)\n🏢 Федорова Василиса Александровна · Санкт-Петербург",
-   "link": "https://hh.ru/vacancy/140152016?tech_source=api",
-   "date": "2026-12-04T13:04:30+0300"
   },
   {
    "id": "smm_top_vacancy/1741",
