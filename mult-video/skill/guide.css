@@ -1,0 +1,39 @@
+.srok-entry,.srok-guide{font-family:inherit;color:var(--ink)}
+.srok-entry{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:17px 0 0;padding:16px 21px;background:#15151b;border:1px solid #45434b;border-radius:12px;text-decoration:none}
+.srok-entry span{font-size:14px;font-weight:600}.srok-entry strong{color:#e8c88a;font-size:13px;font-weight:600}
+.srok-entry:hover{border-color:#a4957e}
+.srok-guide{scroll-margin:20px;margin-top:48px;padding:clamp(20px,4vw,36px);border:1px solid rgba(200,200,200,.16);border-radius:20px;background:#101014}
+.srok-guide h2{font:400 clamp(32px,4.4vw,48px)/1.04 'Cormorant Garamond',Georgia,serif;letter-spacing:-.025em}
+.srok-intro{max-width:680px;margin:13px 0 26px;font-size:14px;line-height:1.75;color:#c3c0c6}
+.srok-columns{display:grid;grid-template-columns:.94fr 1.06fr;gap:clamp(18px,3.8vw,42px);align-items:start}
+.srok-instructions ol{list-style:none;counter-reset:srok-steps}
+.srok-instructions li{counter-increment:srok-steps;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;margin-bottom:22px}
+.srok-instructions li::before{content:counter(srok-steps);display:grid;place-items:center;width:25px;height:25px;color:#e8c88a;background:#27242a;border:1px solid #484149;border-radius:50%;font-size:11px;font-weight:600}
+.srok-instructions h3{font-size:15px;font-weight:600;line-height:1.5}
+.srok-instructions p,.srok-next,.srok-extra{font-size:13px;line-height:1.75;color:#c4c0c6}
+.srok-instructions p{margin:4px 0 0}
+.srok-download,.srok-copy{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:12px;border-radius:8px;font:600 12px/1.35 'Montserrat',Arial,sans-serif}
+.srok-download{margin-top:11px;padding:11px 15px;background:#f0e2c9;color:#171516;text-decoration:none}
+.srok-download span{padding-left:9px;border-left:1px solid #b1a895;font-size:10px}
+.srok-download:hover{background:#ffefd2}
+.srok-copy{margin-top:9px;border:1px solid #57515a;background:transparent;color:var(--ink);padding:9px 13px;cursor:pointer}
+.srok-copy:hover{border-color:#cab89e}
+.srok-figure{min-width:0;margin:0}
+.srok-chat{padding:18px;border:1px solid #48424a;border-radius:15px;background:#1c1b20;color:#efebed;font:400 13px/1.55 'Montserrat',Arial,sans-serif}
+.srok-chat-head{display:flex;align-items:center;gap:8px;padding-bottom:11px;border-bottom:1px solid #3b383d;font-size:12px;color:#c6c0c7;font-weight:600}
+.srok-dot{width:7px;height:7px;border-radius:50%;background:#dfbf83}
+.srok-mine{max-width:94%;margin:16px 0 16px auto;padding:10px 12px;border-radius:12px 12px 3px 12px;background:#39333b}
+.srok-file{display:inline-block;margin-bottom:7px;padding:2px 6px;border:1px solid #71636c;border-radius:4px;color:#f2d6ae;font:11px/1.5 ui-monospace,Menlo,monospace}
+.srok-speaker{color:#d3b889;font-size:11px;font-weight:600}
+.srok-reply h4{margin:2px 0 4px;font:500 24px/1.1 'Cormorant Garamond',Georgia,serif}
+.srok-reply ol{list-style:decimal;padding-left:19px;margin-top:8px}
+.srok-reply li+li{margin-top:4px}
+.srok-reply b{font-weight:600}
+.srok-figure figcaption{margin-top:6px;font-size:11px;text-align:right}
+.srok-figure figcaption a,.srok-extra a{color:#e8c88a;text-underline-offset:3px}
+.srok-next{margin-top:20px;padding-top:16px;border-top:1px solid #37343a}
+.srok-next b,.srok-extra a{font-weight:600}
+.srok-extra{margin-top:8px}
+.srok-guide a:focus-visible,.srok-guide button:focus-visible,.srok-entry:focus-visible{outline:2px solid #e8c88a;outline-offset:3px}
+@media(max-width:700px){.srok-columns{grid-template-columns:1fr}.srok-instructions li:last-child{margin-bottom:0}.srok-chat{padding:14px}.srok-guide{margin-top:30px}}
+@media(max-width:500px){.srok-entry{align-items:flex-start;flex-direction:column;gap:4px;padding:13px 16px}.srok-guide{padding:19px 15px}.srok-chat{font-size:13px}}

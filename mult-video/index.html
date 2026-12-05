@@ -16,6 +16,7 @@
 <meta property="og:locale" content="ru_RU">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./skill/guide.css">
 <style>
 :root{
   --bg:#060608; --bg2:#0d0d12; --c1:#f4f4f4; --c2:#c8c8c8; --c3:#888;
@@ -194,6 +195,8 @@ footer a{color:var(--c3);text-decoration:underline;text-underline-offset:3px}
     <iframe src="https://www.youtube.com/embed/6Sn_wUtTf0s?rel=0&amp;modestbranding=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen title="Мастер-класс: AI-мультфильм" referrerpolicy="strict-origin-when-cross-origin"></iframe>
   </div>
 
+  <a class="srok-entry" href="#srok-skill"><span>Скилл «Срок» для твоего мультсериала</span><strong>Инструкция и скачивание ↓</strong></a>
+
   <div class="disclaimer">
     <span class="dz">⚠️</span>
     <div class="dt">
@@ -210,6 +213,39 @@ footer a{color:var(--c3);text-decoration:underline;text-underline-offset:3px}
     <div class="hint">Курс «AI — Новый Уровень» · анкета за 3 минуты</div>
     <div class="hint">Все 11 промптов мультфильма — ниже на странице</div>
   </div>
+
+  <section class="srok-guide" id="srok-skill" aria-labelledby="srok-title">
+    <h2 id="srok-title">Как начать мультсериал <em>со скиллом «Срок»</em></h2>
+    <p class="srok-intro">Я собрал в один файл свой способ делать «Срок». Передай его Claude или Codex и опиши задумку. В этом чате вы сможете придумать историю, поставить первую сцену и подготовить промпты для генерации.</p>
+    <div class="srok-columns">
+      <div class="srok-instructions">
+        <ol>
+          <li><div><h3>Скачай файл скилла</h3><p>Для быстрого старта понадобится один текстовый файл.</p><a class="srok-download" href="./skill/srok-chat.txt" download="srok-chat.txt">Скачать скилл <span>TXT ↓</span></a></div></li>
+          <li><div><h3>Добавь его в чат</h3><p>В новом чате Claude или Codex приложи <b>srok-chat.txt</b> к сообщению. Если вложение добавить неудобно, открой файл и вставь его текст в чат.</p></div></li>
+          <li><div><h3>Попроси идею для мультика</h3><p>Скопируй первый запрос из примера и отправь его вместе с файлом. Можно сразу добавить свою тему или героев.</p><button class="srok-copy" type="button" aria-live="polite">Скопировать первый запрос</button></div></li>
+        </ol>
+      </div>
+      <figure class="srok-figure">
+        <div class="srok-chat" id="srok-chat-example">
+          <p class="srok-chat-head"><span class="srok-dot" aria-hidden="true"></span>Пример переписки</p>
+          <div class="srok-mine"><span class="srok-file">srok-chat.txt</span><p id="srok-starter">Используй приложенный скилл. Придумай мне идею для мультика и разложи первую сцену на три кадра.</p></div>
+          <div class="srok-reply">
+            <p class="srok-speaker">Ассистент</p>
+            <h4>«Варежка»</h4>
+            <p>Перед переездом девочка складывает вещи. Старый кот каждый раз вытаскивает из коробки одну и ту же варежку.</p>
+            <ol>
+              <li><b>Общий план.</b> Девочка заклеивает коробку. Из щели торчит красная нитка.</li>
+              <li><b>Крупно.</b> Лапа подцепляет нитку. Варежка тихо падает на пол.</li>
+              <li><b>С уровня пола.</b> Кот несёт её к лежанке. Там уже лежит вторая.</li>
+            </ol>
+          </div>
+        </div>
+        <figcaption><a href="./skill/chat-example.png">Открыть скриншот крупнее ↗</a></figcaption>
+      </figure>
+    </div>
+    <p class="srok-next"><b>Что написать дальше?</b> «Берём эту идею. Сделай карту героини для Nano Banana и промпт первого плана для Seedance».</p>
+    <p class="srok-extra"><a href="./skill/srok.zip" download="srok.zip">Скачать полный архив «Срок» (.zip)</a> — со сценарием четвёртой серии, шестью референсами сцены с зайцем и монтажным листом.</p>
+  </section>
 
   <section class="offer">
     <h2>Разбор твоего <em>ролика</em></h2>
@@ -628,6 +664,13 @@ document.querySelectorAll('.copy').forEach(function(btn){
   });
 });
 var promo=document.getElementById('promo');
+var starterCopy=document.querySelector('.srok-copy');
+starterCopy.addEventListener('click',function(){
+  copyText(document.getElementById('srok-starter').textContent,function(){
+    starterCopy.textContent='Запрос скопирован ✓';
+    setTimeout(function(){starterCopy.textContent='Скопировать первый запрос';},1800);
+  });
+});
 promo.addEventListener('click',function(){
   copyText('KAPUSTYANOV',function(){
     promo.classList.add('done'); promo.querySelector('.promo-c').textContent='скопировано ✓';
