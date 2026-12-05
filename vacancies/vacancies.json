@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T11:43:59Z",
+ "updated": "2026-12-05T12:54:10Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140082694",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Руководитель отдела продаж с личными теплыми продажами (EdTech, Ai)\n🏢 LENIVINS.AI · Москва",
+   "link": "https://hh.ru/vacancy/140082694?tech_source=api",
+   "date": "2026-12-05T14:34:07+0300"
+  },
   {
    "id": "hh/139745617",
    "source": "hh",
@@ -577,14 +585,6 @@
    "text": "ИИ креатор (Продюсер AI-контента)\n🏢 Футурион СПА · Москва",
    "link": "https://hh.ru/vacancy/140149591?tech_source=api",
    "date": "2026-12-04T12:13:57+0300"
-  },
-  {
-   "id": "hh/139831665",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Chief Data Architect / Head of Data Platform (Трансформация архитектуры данных и AI-контура)\n🏢 585, Холдинг · Москва",
-   "link": "https://hh.ru/vacancy/139831665?tech_source=api",
-   "date": "2026-12-04T12:02:21+0300"
   },
   {
    "id": "work_editor/6848",
