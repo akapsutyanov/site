@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-06T12:31:50Z",
+ "updated": "2026-12-06T13:03:35Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140184549",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Senior-специалист по контекстной рекламе (AI-native PPC)\n🏢 NEW FORMAT · Москва",
+   "link": "https://hh.ru/vacancy/140184549?tech_source=api",
+   "date": "2026-12-06T15:48:11+0300"
+  },
+  {
+   "id": "hh/139986561",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI/ИИ контент-менеджер маркетплейсов\n🏢 Ай-Эм-Ди-Эм Оперейшнз · Москва",
+   "link": "https://hh.ru/vacancy/139986561?tech_source=api",
+   "date": "2026-12-06T15:32:06+0300"
+  },
+  {
+   "id": "hh/139271726",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Ретушер (с ИИ)\n🏢 ANNALIZA · Ижевск",
+   "link": "https://hh.ru/vacancy/139271726?tech_source=api",
+   "date": "2026-12-06T15:16:39+0300"
+  },
   {
    "id": "hh/139431118",
    "source": "hh",
@@ -601,30 +625,6 @@
    "text": "Digital & AI маркетолог (Luxury Fashion)\n🏢 Pioneer London · Казань",
    "link": "https://hh.ru/vacancy/140129713?tech_source=api",
    "date": "2026-12-04T16:20:11+0300"
-  },
-  {
-   "id": "hh/139541536",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "ML-инженер / AI Research Engineer (анализ музыки и генерация видео)\n🏢 Боронд, Группа компаний · Москва",
-   "link": "https://hh.ru/vacancy/139541536?tech_source=api",
-   "date": "2026-12-04T16:06:53+0300"
-  },
-  {
-   "id": "hh/139664040",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Административный менеджер / помощник руководителя (AI-компания)\n🏢 РТ · Москва",
-   "link": "https://hh.ru/vacancy/139664040?tech_source=api",
-   "date": "2026-12-04T16:06:16+0300"
-  },
-  {
-   "id": "hh/140159365",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Специалист по обработке изображений с помощью ИИ\n🏢 Намбер Ван · Магнитогорск",
-   "link": "https://hh.ru/vacancy/140159365?tech_source=api",
-   "date": "2026-12-04T15:58:44+0300"
   },
   {
    "id": "comeinlena/6712",
