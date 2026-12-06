@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T10:25:15Z",
+ "updated": "2026-12-06T10:56:33Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140117224",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "SMM-менеджер/Контент-маркетолог (AI, Reels, продвижение соцсетей)\n🏢 Клиника экспертной косметологии · Москва",
+   "link": "https://hh.ru/vacancy/140117224?tech_source=api",
+   "date": "2026-12-06T13:06:33+0300"
+  },
   {
    "id": "hh/140114649",
    "source": "hh",
@@ -595,14 +603,6 @@
    "date": "2026-12-04T15:17:58+00:00"
   },
   {
-   "id": "hh/140157889",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Team Lead AI CRO\n🏢 СБЕР · Москва",
-   "link": "https://hh.ru/vacancy/140157889?tech_source=api",
-   "date": "2026-12-04T15:17:20+0300"
-  },
-  {
    "id": "smm_top_vacancy/1742",
    "source": "telegram",
    "channel": "smm_top_vacancy",
@@ -710,7 +710,7 @@
    "id": "tv/97773ec4-eff0-11f1-8895-cbc81cc0aa96",
    "source": "trudvsem",
    "channel": "Работа России",
-   "text": "Бизнес-ассистент\n🏢 JOBCART.RU\n💰 от 65000 руб.",
+   "text": "Бизнес-ассистент\n🏢 JOBCART.RU · Город Москва\n💰 от 65000 руб.",
    "link": "https://trudvsem.ru/vacancy/card/1027700404797/97773ec4-eff0-11f1-8895-cbc81cc0aa96",
    "date": "2026-12-04"
   },
@@ -1483,14 +1483,6 @@
    "date": "2026-11-19"
   },
   {
-   "id": "tv/a885b2a4-e410-11f1-9127-4d9f98bebf05",
-   "source": "trudvsem",
-   "channel": "Работа России",
-   "text": "Специалист Управления маркетинга и медиакоммуникаций\n🏢 ФГБОУ ВО Санкт-Петербургский государственный университет · Город Санкт-Петербург\n💰 от 86300 руб.",
-   "link": "https://trudvsem.ru/vacancy/card/7226c750-02f1-11eb-8600-bfd13399602c/a885b2a4-e410-11f1-9127-4d9f98bebf05",
-   "date": "2026-11-19"
-  },
-  {
    "id": "tv/d2dd2fc8-e400-11f1-a22f-ed849fa6b336",
    "source": "trudvsem",
    "channel": "Работа России",
@@ -1520,6 +1512,14 @@
    "channel": "Работа России",
    "text": "SMM-специалист\n🏢 АНО \"БУРЯАД ТВ\" · Республика Бурятия\n💰 от 26500 руб.",
    "link": "https://trudvsem.ru/vacancy/card/1150327004211/071ff9fe-e2ff-11f1-9c45-e5a4da9c0dad",
+   "date": "2026-11-18"
+  },
+  {
+   "id": "tv/d1173ab8-e32d-11f1-966b-3b49598f80b3",
+   "source": "trudvsem",
+   "channel": "Работа России",
+   "text": "Контент-менеджер\n🏢 АО \"ЧИП И ДИП\" · Город Москва\n💰 от 80000 руб.",
+   "link": "https://trudvsem.ru/vacancy/card/6a85e6e0-7582-11ea-bdff-736ab11edb0c/d1173ab8-e32d-11f1-966b-3b49598f80b3",
    "date": "2026-11-18"
   }
  ]
