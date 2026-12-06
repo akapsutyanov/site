@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T20:15:05Z",
+ "updated": "2026-12-06T20:47:28Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/139283993",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Веб-дизайнер ИИ + руками в Figma (сайты под ключ, CMS)\n🏢 Systemmatica · Москва",
+   "link": "https://hh.ru/vacancy/139283993?tech_source=api",
+   "date": "2026-12-06T23:05:23+0300"
+  },
   {
    "id": "hh/140186611",
    "source": "hh",
@@ -585,14 +593,6 @@
    "text": "AI Product Specialist (Business Analysis & Vibe Coding)\n🏢 Rocket Science · Ростов-на-Дону",
    "link": "https://hh.ru/vacancy/140168892?tech_source=api",
    "date": "2026-12-04T19:59:08+0300"
-  },
-  {
-   "id": "hh/140166816",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по работе с AI-провайдерами и платёжной инфраструктурой (Account / Provider Ops)\n🏢 Польза.Аи · Уфа",
-   "link": "https://hh.ru/vacancy/140166816?tech_source=api",
-   "date": "2026-12-04T19:36:52+0300"
   },
   {
    "id": "comeinreels/1880",
