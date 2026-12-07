@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T08:55:43Z",
+ "updated": "2026-12-07T09:28:37Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140206066",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Специалист по AI-автоматизации (контент-завод)\n🏢 БИОТАЛЬ БЬЮТИ · Чебоксары",
+   "link": "https://hh.ru/vacancy/140206066?tech_source=api",
+   "date": "2026-12-07T12:04:45+0300"
+  },
   {
    "id": "hh/139299483",
    "source": "hh",
@@ -545,14 +553,6 @@
    "text": "Преподаватель по AI-контенту\n🏢 LENIVINS.AI · Москва",
    "link": "https://hh.ru/vacancy/140074092?tech_source=api",
    "date": "2026-12-05T12:00:53+0300"
-  },
-  {
-   "id": "hh/139356282",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "SMM / AI-контент-менеджер\n🏢 Фасадные Технологии · Москва",
-   "link": "https://hh.ru/vacancy/139356282?tech_source=api",
-   "date": "2026-12-05T11:18:51+0300"
   },
   {
    "id": "vacancysmm/17356",
