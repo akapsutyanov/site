@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T12:12:46Z",
+ "updated": "2026-12-07T12:46:04Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140223230",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI Video Content Creator (GameDev)\n🏢 Helio Games · Москва",
+   "link": "https://hh.ru/vacancy/140223230?tech_source=api",
+   "date": "2026-12-07T15:13:43+0300"
+  },
+  {
+   "id": "hh/140223231",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI Video Content Creator (GameDev)\n🏢 Helio Games · Санкт-Петербург",
+   "link": "https://hh.ru/vacancy/140223231?tech_source=api",
+   "date": "2026-12-07T15:13:43+0300"
+  },
   {
    "id": "hh/140155838",
    "source": "hh",
@@ -545,22 +561,6 @@
    "text": "Специалист по нейросетям\n🏢 Ларвидж Интернэшнел · Москва",
    "link": "https://hh.ru/vacancy/139969393?tech_source=api",
    "date": "2026-12-06T10:26:18+0300"
-  },
-  {
-   "id": "hh/140108097",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Архитектор по внедрению инструментов ИИ\n🏢 СИГМА · Москва",
-   "link": "https://hh.ru/vacancy/140108097?tech_source=api",
-   "date": "2026-12-06T10:20:51+0300"
-  },
-  {
-   "id": "hh/139410350",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по продажам обучения в сфере ИИ (горячие заявки, удаленно)\n🏢 xHuman Sales · Москва",
-   "link": "https://hh.ru/vacancy/139410350?tech_source=api",
-   "date": "2026-12-06T09:50:35+0300"
   },
   {
    "id": "smm_top_vacancy/1748",
