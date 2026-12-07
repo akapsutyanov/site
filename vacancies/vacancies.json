@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:33:30Z",
+ "updated": "2026-12-07T16:05:43Z",
  "count": 190,
  "items": [
   {
@@ -25,6 +25,14 @@
    "text": "AI-разработчик автоматизаций\n🏢 Lucky Group · Москва",
    "link": "https://hh.ru/vacancy/140234827?tech_source=api",
    "date": "2026-12-07T18:04:37+0300"
+  },
+  {
+   "id": "hh/139672799",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Программист (вайбкодер / AI-разработчик)\n🏢 Школа Фриланса · Казань",
+   "link": "https://hh.ru/vacancy/139672799?tech_source=api",
+   "date": "2026-12-07T17:58:35+0300"
   },
   {
    "id": "hh/139672496",
@@ -521,14 +529,6 @@
    "text": "Старший менеджер по продажам на теплые входящие заявки (EdTech, Ai)\n🏢 LENIVINS.AI · Москва",
    "link": "https://hh.ru/vacancy/140126271?tech_source=api",
    "date": "2026-12-06T16:28:50+0300"
-  },
-  {
-   "id": "hh/139652094",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "SEO-копирайтер с навыками AI\n🏢 Горбилет · Санкт-Петербург",
-   "link": "https://hh.ru/vacancy/139652094?tech_source=api",
-   "date": "2026-12-06T16:21:20+0300"
   },
   {
    "id": "work_editor/6857",
