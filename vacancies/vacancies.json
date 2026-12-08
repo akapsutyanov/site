@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-08T08:45:32Z",
+ "updated": "2026-12-08T09:18:26Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140254065",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Бизнес-ассистент по работе с ИИ-агентами\n🏢 MolecularMeal · Москва",
+   "link": "https://hh.ru/vacancy/140254065?tech_source=api",
+   "date": "2026-12-08T12:06:56+0300"
+  },
+  {
+   "id": "hh/140253849",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Блогер / Амбассадор (ИИ-песни)\n🏢 KIWANO · Москва",
+   "link": "https://hh.ru/vacancy/140253849?tech_source=api",
+   "date": "2026-12-08T12:03:54+0300"
+  },
+  {
+   "id": "hh/140253784",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Инженер внедрения AppSec.AI Gate\n🏢 Swordfish Security · Москва",
+   "link": "https://hh.ru/vacancy/140253784?tech_source=api",
+   "date": "2026-12-08T12:01:48+0300"
+  },
   {
    "id": "hh/140251981",
    "source": "hh",
@@ -9,6 +33,22 @@
    "text": "Бренд менеджер издательского проекта (книги, ИИ тематика)\n🏢 Cognitive Pilot · Москва",
    "link": "https://hh.ru/vacancy/140251981?tech_source=api",
    "date": "2026-12-08T11:31:15+0300"
+  },
+  {
+   "id": "hh/139356282",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "SMM / AI-контент-менеджер\n🏢 Фасадные Технологии · Москва",
+   "link": "https://hh.ru/vacancy/139356282?tech_source=api",
+   "date": "2026-12-08T11:18:51+0300"
+  },
+  {
+   "id": "hh/139874518",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI-инженер / Специалист по внедрению ИИ и автоматизации бизнес процессов\n🏢 UNITED FASHION GROUP · Москва",
+   "link": "https://hh.ru/vacancy/139874518?tech_source=api",
+   "date": "2026-12-08T11:06:37+0300"
   },
   {
    "id": "hh/140250116",
@@ -523,38 +563,6 @@
    "date": "2026-12-07T10:30:49+0300"
   },
   {
-   "id": "hh/140143208",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по B2B-продажам (SEO и AI-продвижение)\n🏢 King System AI · Москва",
-   "link": "https://hh.ru/vacancy/140143208?tech_source=api",
-   "date": "2026-12-07T10:00:59+0300"
-  },
-  {
-   "id": "hh/135341881",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Продюсер AI-видео\n🏢 VVP Group · Москва",
-   "link": "https://hh.ru/vacancy/135341881?tech_source=api",
-   "date": "2026-12-07T09:37:59+0300"
-  },
-  {
-   "id": "hh/135343379",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Креативный продюсер AI-анимации\n🏢 VVP Group · Москва",
-   "link": "https://hh.ru/vacancy/135343379?tech_source=api",
-   "date": "2026-12-07T09:37:59+0300"
-  },
-  {
-   "id": "hh/140194550",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI-разработчик / PHP-разработчик (Laravel)\n🏢 Монро Арт · Казань",
-   "link": "https://hh.ru/vacancy/140194550?tech_source=api",
-   "date": "2026-12-07T08:50:35+0300"
-  },
-  {
    "id": "vacancysmm/17358",
    "source": "telegram",
    "channel": "vacancysmm",
@@ -633,14 +641,6 @@
    "text": "Специалист в копировальный центр\n🏢 ООО \"Джейкет.ру\" · Свердловская область\n💰 от 70000 руб.",
    "link": "https://trudvsem.ru/vacancy/card/5147746474134/f2cbf190-f20b-11f1-987c-1152bcbcd65c",
    "date": "2026-12-07"
-  },
-  {
-   "id": "hh/139283993",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Веб-дизайнер ИИ + руками в Figma (сайты под ключ, CMS)\n🏢 Systemmatica · Москва",
-   "link": "https://hh.ru/vacancy/139283993?tech_source=api",
-   "date": "2026-12-06T23:05:23+0300"
   },
   {
    "id": "work_editor/6857",
