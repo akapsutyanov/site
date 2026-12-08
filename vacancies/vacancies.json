@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T09:51:37Z",
+ "updated": "2026-12-08T10:24:49Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140257592",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Руководитель направления цифровой репутации и AI-продвижения (GEO / SEO / SERM)\n🏢 Масибут Анна Алексеевна · Москва",
+   "link": "https://hh.ru/vacancy/140257592?tech_source=api",
+   "date": "2026-12-08T13:19:18+0300"
+  },
+  {
+   "id": "hh/138261003",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Дизайнер ИИ\n🏢 ПОКОЛЕНИЕ ТРЕНДОВ · Рязань",
+   "link": "https://hh.ru/vacancy/138261003?tech_source=api",
+   "date": "2026-12-08T12:50:23+0300"
+  },
   {
    "id": "hh/140254995",
    "source": "hh",
@@ -537,22 +553,6 @@
    "text": "ИИ креатор (Продюсер AI-контента)\n🏢 Футурион СПА · Москва",
    "link": "https://hh.ru/vacancy/140149591?tech_source=api",
    "date": "2026-12-07T12:13:57+0300"
-  },
-  {
-   "id": "hh/140206066",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Специалист по AI-автоматизации (контент-завод)\n🏢 БИОТАЛЬ БЬЮТИ · Чебоксары",
-   "link": "https://hh.ru/vacancy/140206066?tech_source=api",
-   "date": "2026-12-07T12:04:45+0300"
-  },
-  {
-   "id": "hh/139831665",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Chief Data Architect / Head of Data Platform (Трансформация архитектуры данных и AI-контура)\n🏢 585, Холдинг · Москва",
-   "link": "https://hh.ru/vacancy/139831665?tech_source=api",
-   "date": "2026-12-07T12:02:21+0300"
   },
   {
    "id": "work_editor/6858",
