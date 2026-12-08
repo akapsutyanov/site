@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T08:12:36Z",
+ "updated": "2026-12-08T08:45:32Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140251981",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Бренд менеджер издательского проекта (книги, ИИ тематика)\n🏢 Cognitive Pilot · Москва",
+   "link": "https://hh.ru/vacancy/140251981?tech_source=api",
+   "date": "2026-12-08T11:31:15+0300"
+  },
   {
    "id": "hh/140250116",
    "source": "hh",
@@ -633,14 +641,6 @@
    "text": "Веб-дизайнер ИИ + руками в Figma (сайты под ключ, CMS)\n🏢 Systemmatica · Москва",
    "link": "https://hh.ru/vacancy/139283993?tech_source=api",
    "date": "2026-12-06T23:05:23+0300"
-  },
-  {
-   "id": "hh/140186611",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Начинающий специалист по работе с нейросетями и ИИ\n🏢 МС-ВИАН · Уфа",
-   "link": "https://hh.ru/vacancy/140186611?tech_source=api",
-   "date": "2026-12-06T22:56:09+0300"
   },
   {
    "id": "work_editor/6857",
