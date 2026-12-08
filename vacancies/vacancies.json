@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-08T11:30:02Z",
+ "updated": "2026-12-08T12:04:06Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140082694",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Руководитель отдела продаж с личными теплыми продажами (EdTech, Ai)\n🏢 LENIVINS.AI · Москва",
+   "link": "https://hh.ru/vacancy/140082694?tech_source=api",
+   "date": "2026-12-08T14:34:07+0300"
+  },
+  {
+   "id": "hh/140261136",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Руководитель AI-платформы\n🏢 СберМаркетинг · Москва",
+   "link": "https://hh.ru/vacancy/140261136?tech_source=api",
+   "date": "2026-12-08T14:33:17+0300"
+  },
+  {
+   "id": "hh/140260996",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "2D Character Animator (Spine + AI)\n🏢 SETRA GAMES · Санкт-Петербург",
+   "link": "https://hh.ru/vacancy/140260996?tech_source=api",
+   "date": "2026-12-08T14:30:23+0300"
+  },
   {
    "id": "hh/140260081",
    "source": "hh",
@@ -521,30 +545,6 @@
    "text": "ИИ-креатор (AI-аватары)\n🏢 RED BANANAS · Москва",
    "link": "https://hh.ru/vacancy/140213357?tech_source=api",
    "date": "2026-12-07T14:08:57+0300"
-  },
-  {
-   "id": "hh/140154913",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Оператор производственно-складского учёта (Диадок / Честный знак / ИИ-инструменты)\n🏢 Филькина Грамота · Воскресенск (Московская область)",
-   "link": "https://hh.ru/vacancy/140154913?tech_source=api",
-   "date": "2026-12-07T14:07:55+0300"
-  },
-  {
-   "id": "hh/140212469",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Специалист по AI-автоматизации\n🏢 Гордеев Александр Владимирович · Пенза",
-   "link": "https://hh.ru/vacancy/140212469?tech_source=api",
-   "date": "2026-12-07T14:01:22+0300"
-  },
-  {
-   "id": "hh/139847736",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Квалификатор в онлайн-школу нейросетей Кристины Тарба (ЗВОНКИ)\n🏢 Величко Cветлана Николаевна · Москва",
-   "link": "https://hh.ru/vacancy/139847736?tech_source=api",
-   "date": "2026-12-07T13:57:49+0300"
   },
   {
    "id": "dnative_job/11715",
@@ -1379,14 +1379,6 @@
    "date": "2026-11-27"
   },
   {
-   "id": "tv/559ada51-ea49-11f1-945e-6d658c44abd2",
-   "source": "trudvsem",
-   "channel": "Работа России",
-   "text": "Маркетолог\n🏢 ООО \"АЙ-ТИ АВТО\" · Самарская область\n💰 от 70000 руб.",
-   "link": "https://trudvsem.ru/vacancy/card/1266300005058/559ada51-ea49-11f1-945e-6d658c44abd2",
-   "date": "2026-11-27"
-  },
-  {
    "id": "tv/a8bf9098-ea61-11f1-8321-03f426ee179e",
    "source": "trudvsem",
    "channel": "Работа России",
@@ -1520,6 +1512,14 @@
    "channel": "Работа России",
    "text": "Звукооператор 1 категории, звукооформитель\n🏢 МБУК КР \"РДК\" · Ростовская область\n💰 от 27093 руб.",
    "link": "https://trudvsem.ru/vacancy/card/1046113004387/5c41c568-e4af-11f1-9be5-7f6c8c1e5938",
+   "date": "2026-11-20"
+  },
+  {
+   "id": "tv/f86d00e8-e4db-11f1-ba9d-976d66553d64",
+   "source": "trudvsem",
+   "channel": "Работа России",
+   "text": "Шеф-редактор\n🏢 АНО \"МЕДИАДОМ \"СИРИУС\" · Сириус федеральная территория\n💰 от 115000 руб.",
+   "link": "https://trudvsem.ru/vacancy/card/1222300015552/f86d00e8-e4db-11f1-ba9d-976d66553d64",
    "date": "2026-11-20"
   }
  ]
