@@ -2,6 +2,11 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
+<script>
+if (new URLSearchParams(location.search).get('from') === 'excursion') {
+  location.replace('/anketa/' + location.search + location.hash);
+}
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Запись на AI — Новый Уровень 2026 | Александр Капустьянов</title>
 <meta name="robots" content="noindex, nofollow">
