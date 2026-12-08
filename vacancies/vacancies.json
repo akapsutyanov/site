@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-08T07:39:19Z",
+ "updated": "2026-12-08T08:12:36Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140250116",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Графический дизайнер (Ai-контент)\n🏢 Ню Луиза Олеговна · Москва",
+   "link": "https://hh.ru/vacancy/140250116?tech_source=api",
+   "date": "2026-12-08T10:55:55+0300"
+  },
+  {
+   "id": "hh/139562467",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Промпт-инженер\n🏢 ПТ-Электроник · Москва",
+   "link": "https://hh.ru/vacancy/139562467?tech_source=api",
+   "date": "2026-12-08T10:01:57+0300"
+  },
   {
    "id": "hh/140247164",
    "source": "hh",
@@ -625,22 +641,6 @@
    "text": "Начинающий специалист по работе с нейросетями и ИИ\n🏢 МС-ВИАН · Уфа",
    "link": "https://hh.ru/vacancy/140186611?tech_source=api",
    "date": "2026-12-06T22:56:09+0300"
-  },
-  {
-   "id": "hh/139445907",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "SMM-менеджер / AI-контент-маркетолог (MedTech)\n🏢 НПО Технологии и Продукты Здоровья · Москва",
-   "link": "https://hh.ru/vacancy/139445907?tech_source=api",
-   "date": "2026-12-06T21:18:33+0300"
-  },
-  {
-   "id": "hh/140185689",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI Creative Designer / Креативный дизайнер (Nutra / Affiliate Marketing)\n🏢 Харин Александр Сергеевич · Барнаул",
-   "link": "https://hh.ru/vacancy/140185689?tech_source=api",
-   "date": "2026-12-06T19:14:53+0300"
   },
   {
    "id": "work_editor/6857",
