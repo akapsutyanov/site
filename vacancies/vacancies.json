@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T16:05:28Z",
+ "updated": "2026-12-09T16:37:53Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140005838",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI-креатор / видеомейкер (Reels, TikTok, Shorts)\n🏢 Reelmix · Санкт-Петербург",
+   "link": "https://hh.ru/vacancy/140005838?tech_source=api",
+   "date": "2026-12-09T19:15:27+0300"
+  },
   {
    "id": "hh/140320233",
    "source": "hh",
@@ -584,14 +592,6 @@
    "channel": "hh.ru",
    "text": "Маркетолог с AI в единственном лице\n🏢 ПерилаГлавСнаб · Санкт-Петербург",
    "link": "https://hh.ru/vacancy/140276314?tech_source=api",
-   "date": "2026-12-08T19:49:17+0300"
-  },
-  {
-   "id": "hh/140276315",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Маркетолог с AI в единственном лице\n🏢 ПерилаГлавСнаб · Новосибирск",
-   "link": "https://hh.ru/vacancy/140276315?tech_source=api",
    "date": "2026-12-08T19:49:17+0300"
   },
   {
