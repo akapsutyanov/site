@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:39:37Z",
+ "updated": "2026-12-09T08:12:39Z",
  "count": 190,
  "items": [
   {
@@ -9,6 +9,14 @@
    "text": "Ассистент / Стажёр в сфере ИИ\n🏢 Valanatoys · Долиновка",
    "link": "https://hh.ru/vacancy/140289282?tech_source=api",
    "date": "2026-12-09T10:32:23+0300"
+  },
+  {
+   "id": "hh/139969393",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Специалист по нейросетям\n🏢 Ларвидж Интернэшнел · Москва",
+   "link": "https://hh.ru/vacancy/139969393?tech_source=api",
+   "date": "2026-12-09T10:26:18+0300"
   },
   {
    "id": "hh/139537042",
@@ -25,6 +33,30 @@
    "text": "AI-креатор / видеомейкер (Reels, TikTok, Shorts)\n🏢 Reelmix · Москва",
    "link": "https://hh.ru/vacancy/140287440?tech_source=api",
    "date": "2026-12-09T09:54:32+0300"
+  },
+  {
+   "id": "hh/139410350",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер по продажам обучения в сфере ИИ (горячие заявки, удаленно)\n🏢 xHuman Sales · Москва",
+   "link": "https://hh.ru/vacancy/139410350?tech_source=api",
+   "date": "2026-12-09T09:50:35+0300"
+  },
+  {
+   "id": "hh/139904495",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Контент-продюсер / SMM менеджер (видео, сайт, соцсети, AI)\n🏢 Nexus Hub · Москва",
+   "link": "https://hh.ru/vacancy/139904495?tech_source=api",
+   "date": "2026-12-09T09:49:37+0300"
+  },
+  {
+   "id": "hh/139778598",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "ИИ-инженер\n🏢 rodinka.recruitment (ИП Звездин Егор Романович) · Москва",
+   "link": "https://hh.ru/vacancy/139778598?tech_source=api",
+   "date": "2026-12-09T09:49:18+0300"
   },
   {
    "id": "hh/139410244",
@@ -531,44 +563,12 @@
    "date": "2026-12-08"
   },
   {
-   "id": "hh/140168892",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI Product Specialist (Business Analysis & Vibe Coding)\n🏢 Rocket Science · Ростов-на-Дону",
-   "link": "https://hh.ru/vacancy/140168892?tech_source=api",
-   "date": "2026-12-07T19:59:08+0300"
-  },
-  {
-   "id": "hh/140235859",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Ведущий бизнес-аналитик ИИ, Крупный и инвестиционный бизнес\n🏢 Outlines Technologies · Москва",
-   "link": "https://hh.ru/vacancy/140235859?tech_source=api",
-   "date": "2026-12-07T19:15:25+0300"
-  },
-  {
-   "id": "hh/140235721",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "ML разработчик - инженер в области ИИ\n🏢 СБЕР · Нижний Новгород",
-   "link": "https://hh.ru/vacancy/140235721?tech_source=api",
-   "date": "2026-12-07T19:06:14+0300"
-  },
-  {
    "id": "jobforjunior/8666",
    "source": "telegram",
    "channel": "jobforjunior",
    "text": "GTM Internship\nVoyado\nis a Swedish SaaS technology company that develops a cloud-based AI platform for marketing automation, loyalty management, and personalized shopping in retail and e-commerce.\nLanguages:\nfluent in English, and German or Dutch.\nOn-site (Amsterdam, Netherlands).\nInternship description.\nMore details in Tove Verngren's\npost on LinkedIn\n.\nБольше вакансий в продажах и развитии бизнеса:\n@forallsales",
    "link": "https://t.me/jobforjunior/8666",
    "date": "2026-12-07T18:54:58+00:00"
-  },
-  {
-   "id": "hh/138278553",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Системный аналитик (AI/LLM-платформа, Workflow, Агентные системы)\n🏢 Консалтика · Москва",
-   "link": "https://hh.ru/vacancy/138278553?tech_source=api",
-   "date": "2026-12-07T18:29:22+0300"
   },
   {
    "id": "smmlancer/9024",
