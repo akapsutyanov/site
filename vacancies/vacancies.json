@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T09:19:47Z",
+ "updated": "2026-12-09T09:52:48Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140297123",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Креатор (BTL, event, нейросети)\n🏢 Рекламное агентство Oxygen · Санкт-Петербург",
+   "link": "https://hh.ru/vacancy/140297123?tech_source=api",
+   "date": "2026-12-09T12:18:02+0300"
+  },
   {
    "id": "hh/140296838",
    "source": "hh",
@@ -9,6 +17,14 @@
    "text": "Контент-продюсер / Руководитель отдела креатива (ИИ контент)\n🏢 БМ · Москва",
    "link": "https://hh.ru/vacancy/140296838?tech_source=api",
    "date": "2026-12-09T12:11:51+0300"
+  },
+  {
+   "id": "hh/139418089",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "ИИ-аналитик по маркетплейсам (ВБ/Wildberries)\n🏢 Космо Бьюти · Москва",
+   "link": "https://hh.ru/vacancy/139418089?tech_source=api",
+   "date": "2026-12-09T11:58:53+0300"
   },
   {
    "id": "hh/140296083",
@@ -545,22 +561,6 @@
    "text": "SMM / AI-контент-менеджер\n🏢 Фасадные Технологии · Москва",
    "link": "https://hh.ru/vacancy/139356282?tech_source=api",
    "date": "2026-12-08T11:18:51+0300"
-  },
-  {
-   "id": "hh/139874518",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI-инженер / Специалист по внедрению ИИ и автоматизации бизнес процессов\n🏢 UNITED FASHION GROUP · Москва",
-   "link": "https://hh.ru/vacancy/139874518?tech_source=api",
-   "date": "2026-12-08T11:06:37+0300"
-  },
-  {
-   "id": "hh/140250116",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Графический дизайнер (Ai-контент)\n🏢 Ню Луиза Олеговна · Москва",
-   "link": "https://hh.ru/vacancy/140250116?tech_source=api",
-   "date": "2026-12-08T10:55:55+0300"
   },
   {
    "id": "dddwork/5332",
