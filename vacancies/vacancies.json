@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-11T13:27:29Z",
+ "updated": "2026-12-11T13:59:58Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/139704325",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Руководитель AI-видеопродакшна / AI Content Lead\n🏢 Арт Море · Москва",
+   "link": "https://hh.ru/vacancy/139704325?tech_source=api",
+   "date": "2026-12-11T16:41:04+0300"
+  },
+  {
+   "id": "hh/139584431",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI-first Lead-дизайнер (товары для дома, маркетплейсы)\n🏢 Hausberg LTD · Москва",
+   "link": "https://hh.ru/vacancy/139584431?tech_source=api",
+   "date": "2026-12-11T16:32:59+0300"
+  },
   {
    "id": "hh/140402337",
    "source": "hh",
@@ -585,22 +601,6 @@
    "text": "DevOps-инженер (AI / LLM Infrastructure)\n🏢 Квазар · Новосибирск",
    "link": "https://hh.ru/vacancy/140028116?tech_source=api",
    "date": "2026-12-10T13:45:27+0300"
-  },
-  {
-   "id": "hh/139917575",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Project Manager (разметка данных для обучения нейросетей)\n🏢 СБЕР · Псков",
-   "link": "https://hh.ru/vacancy/139917575?tech_source=api",
-   "date": "2026-12-10T13:43:45+0300"
-  },
-  {
-   "id": "hh/138626082",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Креативный продюсер (контент-креатор / видеомонтаж + AI)\n🏢 Coral Club · Москва",
-   "link": "https://hh.ru/vacancy/138626082?tech_source=api",
-   "date": "2026-12-10T13:40:07+0300"
   },
   {
    "id": "design_vacancy/3196",
