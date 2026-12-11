@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:48:43Z",
+ "updated": "2026-12-11T12:21:48Z",
  "count": 190,
  "items": [
   {
@@ -11,12 +11,28 @@
    "date": "2026-12-11T14:44:09+0300"
   },
   {
+   "id": "hh/140082694",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Руководитель отдела продаж с личными теплыми продажами (EdTech, Ai)\n🏢 LENIVINS.AI · Москва",
+   "link": "https://hh.ru/vacancy/140082694?tech_source=api",
+   "date": "2026-12-11T14:34:07+0300"
+  },
+  {
    "id": "hh/140392640",
    "source": "hh",
    "channel": "hh.ru",
-   "text": "Data Scientist (AI агенты)\n🏢 СБЕР · Москва",
+   "text": "AI engineer (AI агенты)\n🏢 СБЕР · Москва",
    "link": "https://hh.ru/vacancy/140392640?tech_source=api",
    "date": "2026-12-11T14:26:13+0300"
+  },
+  {
+   "id": "hh/140260081",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер по продажам обучения нейросетям (GPT/AI агенты/ПРОМТы)\n🏢 xHuman Sales · Екатеринбург",
+   "link": "https://hh.ru/vacancy/140260081?tech_source=api",
+   "date": "2026-12-11T14:09:56+0300"
   },
   {
    "id": "hh/140390152",
@@ -609,22 +625,6 @@
    "text": "ИИ креатор (Продюсер AI-контента)\n🏢 Футурион СПА · Москва",
    "link": "https://hh.ru/vacancy/140149591?tech_source=api",
    "date": "2026-12-10T12:13:57+0300"
-  },
-  {
-   "id": "hh/140343574",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "SMM-специалист с ИИ-инструментами\n🏢 АстМаркет · Астрахань",
-   "link": "https://hh.ru/vacancy/140343574?tech_source=api",
-   "date": "2026-12-10T12:06:05+0300"
-  },
-  {
-   "id": "hh/139831665",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Chief Data Architect / Head of Data Platform (Трансформация архитектуры данных и AI-контура)\n🏢 585, Холдинг · Москва",
-   "link": "https://hh.ru/vacancy/139831665?tech_source=api",
-   "date": "2026-12-10T12:02:21+0300"
   },
   {
    "id": "mediajobs_ru/6205",
