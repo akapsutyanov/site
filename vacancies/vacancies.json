@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-12T12:36:07Z",
+ "updated": "2026-12-12T13:08:26Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140184549",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Senior-специалист по контекстной рекламе (AI-native PPC)\n🏢 NEW FORMAT · Москва",
+   "link": "https://hh.ru/vacancy/140184549?tech_source=api",
+   "date": "2026-12-12T15:48:11+0300"
+  },
+  {
+   "id": "hh/139986561",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI/ИИ контент-менеджер маркетплейсов\n🏢 Ай-Эм-Ди-Эм Оперейшнз · Москва",
+   "link": "https://hh.ru/vacancy/139986561?tech_source=api",
+   "date": "2026-12-12T15:32:06+0300"
+  },
   {
    "id": "hh/139617996",
    "source": "hh",
@@ -681,22 +697,6 @@
    "text": "Стилист-креатор ИИ / ИИ-креатор фэшн бренд / AI fashion creator / SMM СММ\n🏢 TOPTOP · Санкт-Петербург",
    "link": "https://hh.ru/vacancy/140358795?tech_source=api",
    "date": "2026-12-10T18:50:35+0300"
-  },
-  {
-   "id": "hh/140358732",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Аналитик операций / Специалист по автоматизации (1С, Python, n8n, AI)\n🏢 Доксинбокс · Москва",
-   "link": "https://hh.ru/vacancy/140358732?tech_source=api",
-   "date": "2026-12-10T18:44:13+0300"
-  },
-  {
-   "id": "hh/140358650",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Аналитик операций / Специалист по автоматизации (1С, Python, n8n, AI)\n🏢 Доксинбокс · Санкт-Петербург",
-   "link": "https://hh.ru/vacancy/140358650?tech_source=api",
-   "date": "2026-12-10T18:36:14+0300"
   },
   {
    "id": "forallmedia/4385",
