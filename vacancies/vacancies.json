@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-12T11:31:38Z",
+ "updated": "2026-12-12T12:03:48Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/139617996",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "ИИ-дизайнер\n🏢 Коньков Роман Владимирович · Москва",
+   "link": "https://hh.ru/vacancy/139617996?tech_source=api",
+   "date": "2026-12-12T14:23:10+0300"
+  },
+  {
+   "id": "hh/139795030",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Project / Product Manger / Analyst / AI Builder\n🏢 WebMasters · Санкт-Петербург",
+   "link": "https://hh.ru/vacancy/139795030?tech_source=api",
+   "date": "2026-12-12T13:58:02+0300"
+  },
   {
    "id": "hh/140117224",
    "source": "hh",
@@ -667,14 +683,6 @@
    "date": "2026-12-10T18:36:14+0300"
   },
   {
-   "id": "hh/140358616",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Специалист по SEO с ИИ-инструментами\n🏢 Ариель - Живая вода · Санкт-Петербург",
-   "link": "https://hh.ru/vacancy/140358616?tech_source=api",
-   "date": "2026-12-10T18:32:38+0300"
-  },
-  {
    "id": "forallmedia/4385",
    "source": "telegram",
    "channel": "forallmedia",
@@ -689,14 +697,6 @@
    "text": "Стажёр / Джуниор / Миддл UGC-креатор / Блогер / Создатель коротких видео\nв\nOnephoto.ai\n— сервис, который превращает обычное селфи в полноценную фотосессию.\n20К – 100К. Удалённая работа. Частичная занятость. Гибкий график.\nОписание вакансии на GeekJob.ru\nБольше вакансий про контент:\n@forallmedia",
    "link": "https://t.me/jobforjunior/8675",
    "date": "2026-12-10T18:05:58+00:00"
-  },
-  {
-   "id": "hh/139672799",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Программист (вайбкодер / AI-разработчик)\n🏢 Школа Фриланса · Казань",
-   "link": "https://hh.ru/vacancy/139672799?tech_source=api",
-   "date": "2026-12-10T17:58:35+0300"
   },
   {
    "id": "vacancy_enl/179",
