@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-12T16:21:30Z",
+ "updated": "2026-12-12T18:25:15Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140321351",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI-контент-менеджер / Специалист по CTR-тестам Wildberries/Ozon\n🏢 Метла Артем Викторович · Москва",
+   "link": "https://hh.ru/vacancy/140321351?tech_source=api",
+   "date": "2026-12-12T20:04:11+0300"
+  },
   {
    "id": "hh/139806269",
    "source": "hh",
@@ -601,14 +609,6 @@
    "text": "Специалист по работе с искусственным интеллектом\n🏢 ИНКОМСИСТЕМ, НИЦ · Казань",
    "link": "https://hh.ru/vacancy/139870080?tech_source=api",
    "date": "2026-12-11T09:43:29+0300"
-  },
-  {
-   "id": "hh/140245971",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "SEO-специалист (SEO / AI-продвижение)\n🏢 ЛИДЕР ПЛЮС · Москва",
-   "link": "https://hh.ru/vacancy/140245971?tech_source=api",
-   "date": "2026-12-11T09:36:52+0300"
   },
   {
    "id": "dnative_job/11719",
