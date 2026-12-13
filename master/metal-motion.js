@@ -1,4 +1,5 @@
 (() => {
+  if (document.documentElement.classList.contains('srok')) return;
   const scene = document.querySelector('.metal-backdrop');
   const video = scene.querySelector('video');
   const button = document.querySelector('.metal-motion-button');

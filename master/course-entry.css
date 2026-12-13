@@ -1,0 +1,75 @@
+.vaHero .vaBtns a { padding-inline:24px; font-size:11px; letter-spacing:.04em; }
+.vaHero .offer-note { max-width:490px; font-size:13px; text-wrap:pretty; }
+.vaHero .vaSub { max-width:485px; text-wrap:pretty; }
+.vaHero .story-link { display:none }
+.srok .vaHero .story-link { display:inline-block; color:#e7e7e9; margin-top:17px; font-size:14px; text-decoration:underline; text-underline-offset:5px }
+.srok .metal-backdrop > *, .srok .metal-motion-button, .srok .workshop-marks { display:none }
+.srok .metal-backdrop {
+ background-color:#060608;
+ background-image:linear-gradient(to top,#060608 0%,transparent 18%),linear-gradient(to right,#060608,transparent 21%,transparent 84%,#060608),url('/mult-skill/media/hero.webp');
+ background-size:min(60vw,90svh,950px) min(60vw,90svh,950px);
+ background-repeat:no-repeat;
+ background-position:calc(50% + min(26vw,395px)) bottom;
+}
+.srok .metal-backdrop::after { background:linear-gradient(90deg,#060608 15%,#060608ed 32%,#06060800 64%),linear-gradient(0deg,#060608,transparent 25%,transparent 80%,#060608b3); }
+.assignment-link { width:90%; display:flex; align-items:center; justify-content:space-between; gap:30px; margin:clamp(34px,5vw,64px) auto 0; padding-top:32px; border-top:1px solid #ffffff26; max-width:1180px; }
+.assignment-link h3 { font:400 clamp(31px,3.4vw,47px)/1.08 'Cormorant Garamond',serif; letter-spacing:-.025em; color:#fafafa; }
+.assignment-link p { font:400 15px/1.65 Montserrat,sans-serif; margin-top:12px; color:var(--ink2); max-width:500px; }
+.assignment-link .btn-primary { flex:none; justify-content:center; text-align:center; }
+.pricing-section .tour-help { margin:18px 0 32px; font-size:15px; line-height:1.6; color:var(--ink2) }
+.tour-help a { color:var(--ink); text-underline-offset:4px; text-decoration:underline; }
+#multiki { scroll-margin-top:94px; }
+@media(max-width:900px){
+ .assignment-link { flex-direction:column; align-items:flex-start; gap:22px; }
+}
+@media(max-width:700px){
+ .vaHero .vaBtns a { padding:12px 9px; font-size:10px; min-height:53px; text-wrap:balance; }
+ .vaHero .offer-note { font-size:12px; }
+ .vaHero h1.vaTitle { font-size:clamp(36px,10.65vw,57px); }
+ .srok .vaHero { padding-top:clamp(285px,42svh,440px); padding-bottom:40px; }
+ .srok .metal-backdrop { background-size:min(100vw,455px) min(100vw,455px); background-position:center 45px; }
+ .srok .metal-backdrop::after { background:linear-gradient(#060608cf,transparent 14%,transparent 30%,#060608 min(54%,calc(100vw + 44px))); }
+ .assignment-link .btn-primary { padding-inline:14px; width:100%; font-size:10px; }
+ .assignment-link p { font-size:14px; }
+}
+
+@media(min-width:701px) and (max-width:1000px) {
+ .srok .metal-backdrop { background-position:calc(50% + 28vw) center; background-size:76vw 76vw; }
+ .srok .metal-backdrop::after { background:linear-gradient(90deg,#060608 12%,#060608de 34%,transparent 73%),linear-gradient(0deg,#060608,transparent 34%,transparent 68%,#060608); }
+ .srok .vaHero .vaSub, .srok .vaHero .offer-note { max-width:48vw; }
+ .srok .vaHero .vaBtns a { padding-inline:15px; }
+}
+
+@media(prefers-reduced-motion:reduce){
+  .vaHero .vaTitle,.vaHero .vaBadge,.vaHero .vaSub,.vaHero .vaBtns,.reveal { opacity:1; transform:none; animation:none; transition:none; }
+}
+/* Ссылки и подписи должны оставаться доступными поверх видео. */
+body :is(a,button):focus-visible { outline:2px solid #fff; outline-offset:3px; }
+.sw-cap { background:linear-gradient(transparent,rgba(0,0,0,.79) 46%,rgba(0,0,0,.91)); }
+.sw-cap .sw-tag { color:#eee; }
+body .fit-list .no-item, body .footer-disclaimer { color:#a5a5aa; }
+.faq-item:not(.open) .faq-a { visibility:hidden; }
+@media(max-width:1259px) {
+  nav .nav-links { display:none; }
+  nav .nav-burger { display:flex; }
+  .nav-mobile { top:98px; max-height:calc(100dvh - 116px); overflow:auto; }
+}
+@media(max-width:768px) {
+  nav .nav-logo { min-height:44px; display:inline-flex; align-items:center; }
+  nav .nav-burger { width:44px; height:44px; }
+  .vaHero .metal-motion-button { top:94px; width:44px; height:44px; }
+  .sw-controls .sw-pause, .payment-grid a, .pricing-section .section-link, .case-head .case-profile { min-height:44px; display:inline-flex; align-items:center; }
+  .vaHero .story-link { padding-block:9px; margin-top:10px; min-height:44px; }
+  .vaHero .vaTitle { text-wrap:balance; }
+}
+@media(max-width:700px) and (max-height:680px){
+  .vaHero { min-height:100svh; padding-top:168px; padding-bottom:30px; }
+  .vaHero .workshop-marks { display:none; }
+}
+@media(min-width:701px) and (max-width:1120px) {
+  html:not(.srok) .metal-backdrop::after {
+    background:linear-gradient(90deg,#060608fa 1%,#060608ce 38%,#060608a6 66%,#06060822 93%),
+      linear-gradient(0deg,#060608,transparent 28%);
+  }
+  html:not(.srok) .vaHero .vaSub, html:not(.srok) .vaHero .offer-note { max-width:min(465px,59vw); color:#e4e4e6; }
+}

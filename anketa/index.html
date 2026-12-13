@@ -366,8 +366,10 @@ body {
 .excursion #submit-error.show { margin-bottom: 12px; }
 
 </style>
+<link rel="stylesheet" href="/assets/anketa-flow.css?v=1214">
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
+    if (['neurocreator2.ru', 'www.neurocreator2.ru'].includes(location.hostname)) {
     (function(m,e,t,r,i,k,a){
         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
@@ -375,7 +377,8 @@ body {
         k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
     })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=110333069', 'ym');
 
-    ym(110333069, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    ym(110333069, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:false});
+    }
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/110333069" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
@@ -390,33 +393,24 @@ body {
 
 <div class="page-wrap">
 
+  <div class="preview-only" id="previewNote" hidden>Предпросмотр · данные никуда не отправляются</div>
   <div class="form-header">
     <div class="form-eyebrow">
       <div class="eyebrow-dot"></div>
-      Обучение · AI — Новый уровень
+      Старт потока · 18 января 2027
     </div>
     <h1 class="form-title">Анкета на обучение<br><span class="gold-text">«AI — Новый уровень»</span></h1>
-    <p class="form-sub">Научись создавать AI-контент, который хочется смотреть: от рекламных роликов для брендов до собственных историй и мультсериалов.</p>
-    <p class="form-sub training-only"><strong>Старт потока: <time datetime="2027-01-18">18 января 2027</time></strong></p>
-    <p class="form-sub form-reward training-only">Бонус за заполнение анкеты — <strong>приглашение в «За кадром»</strong>, новый закрытый Telegram-канал нашего комьюнити.</p>
+    <p class="form-sub">Что хочешь создавать с нейросетями? Расскажи о своих целях, и я подскажу в Telegram, с чего начать.</p>
   </div>
 
   <section class="form-intro training-only" id="formIntro" aria-label="Об обучении">
-    <div id="trainingIntro">
-      <p>Я — Александр Капустьянов. На обучении покажу весь процесс создания ролика: как придумать идею, написать сценарий, создать персонажей, оживить кадры и собрать готовую работу с монтажом и звуком.</p>
-      <p>За <strong>6 недель</strong> ты пройдёшь путь от первых генераций до <strong>трёх AI-роликов для портфолио</strong> и подготовки к работе с клиентами.</p>
-      <h2>Что тебя ждёт</h2>
-      <ul>
-        <li>Понятный старт, даже если раньше ты не работал с нейросетями.</li>
-        <li>Практика: изображения, персонажи, анимация, монтаж и звук.</li>
-        <li>Работа над цельными роликами для своего блога и коммерческих задач.</li>
-        <li>Оформление портфолио, поиск клиентов и обсуждение стоимости своих услуг.</li>
-        <li>В Мастер-группе и VIP — моя обратная связь по твоим работам.</li>
-      </ul>
-      <p>Можно учиться самостоятельно или выбрать формат с моей поддержкой. Стоимость обучения — от <strong>29 990 ₽</strong>.</p>
-      <p><strong>Если пока присматриваешься — анкету тоже можно заполнить.</strong> Расскажи о своём опыте и целях, а я свяжусь с тобой в Telegram, отвечу на вопросы и помогу выбрать подходящий формат.</p>
-      <p class="intro-note">Заполнение анкеты не обязывает покупать обучение.</p>
-    </div>
+    <dl class="course-prices">
+      <div><dt>«Мультики»</dt><dd>19&nbsp;990&nbsp;₽</dd></div>
+      <div><dt>Полная программа</dt><dd>от 29&nbsp;990&nbsp;₽</dd></div>
+    </dl>
+    <a class="course-link" href="/master/" data-course-link data-goal="anketa_site" data-position="intro" target="_blank" rel="noopener">Посмотреть программу на сайте <span aria-hidden="true">↗</span></a>
+    <p class="form-gift">После анкеты получишь приглашение в закрытый Telegram-канал <strong>«За&nbsp;кадром»</strong> и сможешь выбрать время бесплатной экскурсии по обучению.</p>
+    <p class="tour-shortcut"><a href="/anketa/?from=excursion&amp;utm_source=anketa_intro" data-position="anketa_intro" target="_blank" rel="noopener">Сразу записаться на экскурсию</a> · 25 минут</p>
   </section>
   <script>
   (function() {
@@ -432,9 +426,9 @@ body {
   })();
   </script>
 
-<form class="form-card" id="mainForm" novalidate>
+<form class="form-card" id="mainForm" data-version="full" novalidate>
 
-    <div class="q-block excursion-only" role="group" aria-labelledby="slotTitle">
+    <div id="slotBlock" class="q-block excursion-only" role="group" aria-labelledby="slotTitle">
       <div class="q-label" id="slotTitle">Время по Москве</div>
       <div class="slot-grid" id="slotPicker"></div>
       <div class="error-msg" id="slot-error" role="alert">Выбери время или вариант «Договориться в Telegram».</div>
@@ -444,7 +438,7 @@ body {
     <div class="q-block">
       <div class="q-num">Вопрос 01</div>
       <label class="q-label" for="name">Как тебя зовут?</label>
-      <input class="q-input" type="text" id="name" name="name" placeholder="Твоё имя" autocomplete="given-name">
+      <input class="q-input ym-disable-keys ym-hide-content" type="text" id="name" name="name" placeholder="Твоё имя" autocomplete="given-name">
       <div class="error-msg" id="name-error">Пожалуйста, введи своё имя</div>
     </div>
 
@@ -453,26 +447,26 @@ body {
       <div class="q-num">Вопрос 02</div>
       <label class="q-label" for="telegram">Твой ник в Telegram</label>
       <div class="q-hint training-only">Чтобы я мог прислать тебе материалы</div>
-      <input class="q-input" type="text" id="telegram" name="telegram" placeholder="@username" autocomplete="off">
-      <div class="error-msg" id="tg-error">Введи свой ник в Telegram, например @username</div>
+      <input class="q-input ym-disable-keys ym-hide-content" type="text" id="telegram" name="telegram" autocapitalize="off" spellcheck="false" placeholder="@username" autocomplete="off">
+      <div class="error-msg" id="tg-error">Введи ник, например @username. Нет ника? <a class="consent-link" data-goal="contact_help" href="https://t.me/newhndrx" target="_blank" rel="noopener">Напиши Александру</a></div>
     </div>
 
     <!-- Q3: INSTAGRAM -->
     <div class="q-block training-only">
       <div class="q-num">Вопрос 03</div>
-      <div class="q-label">Твой Instagram</div>
+      <label class="q-label" for="instagram">Твой Instagram</label>
       <div class="q-hint">Ник в Instagram</div>
-      <input class="q-input" type="text" id="instagram" name="instagram" placeholder="@username" autocomplete="off">
+      <input class="q-input ym-disable-keys ym-hide-content" type="text" id="instagram" name="instagram" placeholder="@username" autocomplete="off">
       <div class="error-msg" id="ig-error">Пожалуйста, введи свой Instagram ник</div>
     </div>
 
     <!-- Q4: EMAIL -->
     <div class="q-block training-only">
       <div class="q-num">Вопрос 04</div>
-      <div class="q-label">Email</div>
-      <div class="q-hint">Если хочешь получать дополнительные материалы на почту</div>
-      <input class="q-input" type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email">
-      <div class="error-msg" id="email-error">Пожалуйста, введи свой email</div>
+      <label class="q-label" for="email">Email</label>
+      <div class="q-hint">Для дополнительных материалов по обучению</div>
+      <input class="q-input ym-disable-keys ym-hide-content" type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email">
+      <div class="error-msg" id="email-error">Проверь свой email</div>
     </div>
 
     <!-- Q5: КТО ТЫ -->
@@ -580,7 +574,7 @@ body {
           <div class="option-text">Другое</div>
         </label>
         <div class="other-field" id="otherField">
-          <input class="q-input" type="text" id="otherText" placeholder="Напиши своё..." style="margin-top:0;">
+          <input class="q-input ym-disable-keys ym-hide-content" type="text" id="otherText" placeholder="Напиши своё..." style="margin-top:0;">
         </div>
       </div>
       <div class="error-msg" id="block-error">Пожалуйста, выбери хотя бы один вариант</div>
@@ -589,7 +583,7 @@ body {
 
     <!-- SUBMIT -->
     <div class="submit-wrap">
-      <div class="consent-text">
+      <div class="consent-text" id="consentBlock">
         <label class="data-consent" for="dataConsent">
           <input type="checkbox" id="dataConsent" name="dataConsent" aria-describedby="consent-error">
           <span>Даю <a href="/consent/" target="_blank" rel="noopener" class="consent-link">согласие на обработку персональных данных</a> для ответа на мою заявку.</span>
@@ -597,10 +591,11 @@ body {
         <div class="error-msg" id="consent-error" role="alert">Чтобы отправить анкету, отметьте согласие на обработку данных.</div>
         <p>Как используются данные: <a href="/privacy/" target="_blank" rel="noopener" class="consent-link">политика обработки персональных данных</a>.</p>
       </div>
-      <div class="error-msg" id="submit-error" role="alert">Заявка не отправилась. Проверь соединение и попробуй ещё раз.</div>
-      <button type="submit" class="btn-submit" id="submitBtn">Отправить анкету →</button>
+      <div class="error-msg" id="submit-error" role="alert">Не удалось подтвердить отправку. Попробуй ещё раз или <a class="consent-link" href="https://t.me/newhndrx" target="_blank" rel="noopener">напиши Александру</a>.</div>
+      <button type="submit" class="btn-submit" id="submitBtn" disabled>Отправить анкету →</button>
     </div>
 
+    <noscript>Включи JavaScript для отправки анкеты или <a class="consent-link" href="https://t.me/newhndrx">напиши Александру</a>.</noscript>
   </form>
 
   <section class="success-screen" id="successScreen" tabindex="-1" aria-labelledby="okTitle">
@@ -608,16 +603,24 @@ body {
     <div id="excursionConfirmation" hidden>
       <p class="success-sub" id="slotSummary"></p>
       <p class="success-sub">Я свяжусь с тобой в Telegram. Можно написать мне сразу — сообщение уже готово.</p>
-      <a class="tg-btn" id="tgBtn" href="https://t.me/newhndrx" target="_blank" rel="noopener">
+      <a class="tg-btn" id="tgBtn" data-goal="excursion_telegram" href="https://t.me/newhndrx" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
         Написать Александру
       </a>
-      <p class="success-note">Пока ждёшь ответа, можно <a href="https://t.me/+OTZs0pFRdZ1mZGRi" rel="noopener noreferrer" target="_blank" class="consent-link">заглянуть в «За кадром»</a>.</p>
+      <p id="afterSlotInvite" class="success-note">Пока ждёшь ответа, можно <a data-goal="community_click" href="https://t.me/+OTZs0pFRdZ1mZGRi" rel="noopener noreferrer" target="_blank" class="consent-link">заглянуть в «За кадром»</a>.</p>
     </div>
-    <div class="rewards training-only">
-      <p class="success-sub">Твоё приглашение в «За кадром» готово. Нажми кнопку, чтобы присоединиться к нашему закрытому каналу в Telegram.</p>
-      <a class="tg-btn" id="communityInvite" href="https://t.me/+OTZs0pFRdZ1mZGRi" target="_blank" rel="noopener noreferrer">Вступить в закрытый канал</a>
+    <div class="rewards training-only" id="rewards">
+      <p class="success-sub">Твоё приглашение в закрытый Telegram-канал готово. Можно вступить прямо сейчас.</p>
+      <a class="tg-btn" id="communityInvite" data-goal="community_click" href="https://t.me/+OTZs0pFRdZ1mZGRi" target="_blank" rel="noopener noreferrer">Вступить в «За&nbsp;кадром»</a>
     </div>
+    <div class="tour-offer training-only" id="tourOffer">
+      <h3>Хочешь посмотреть урок?</h3>
+      <p class="success-sub">За 25 минут покажу кабинет ученика, открою урок и подскажу, с какого задания начать. Созвон бесплатный.</p>
+      <button id="offerTour" type="button" class="btn-submit" aria-expanded="false" aria-controls="followup">Выбрать время экскурсии</button>
+      <div id="followup" hidden></div>
+      <p class="same-contact">Имя и Telegram уже есть в анкете.</p>
+    </div>
+    <a href="/master/" data-course-link data-goal="anketa_site" data-position="thanks" target="_blank" rel="noopener" class="course-link">Посмотреть программу на сайте <span aria-hidden="true">↗</span></a>
   </section>
 
   <footer class="anketa-footer">
@@ -627,190 +630,8 @@ body {
 
 </div>
 
-<script>
-var SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzyao8PmMkrWB0ScCcUJn0qEtVoWwx-P3rc_ABCPo6ECFZXhmw5plK3U0Id2zyJBYp1jg/exec';
-
-document.querySelectorAll('.q-option input[type="radio"]').forEach(function(radio) {
-  radio.addEventListener('change', function() {
-    var name = this.name;
-    document.querySelectorAll('input[name="' + name + '"]').forEach(function(r) {
-      r.closest('.q-option').classList.remove('selected');
-    });
-    this.closest('.q-option').classList.add('selected');
-    var err = document.getElementById(name + '-error');
-    if (err) err.classList.remove('show');
-  });
-});
-
-document.querySelectorAll('.q-option input[type="checkbox"]').forEach(function(cb) {
-  cb.addEventListener('change', function() {
-    var label = this.closest('.q-option');
-    if (this.checked) { label.classList.add('selected'); } else { label.classList.remove('selected'); }
-    if (this.value === 'Другое') {
-      var field = document.getElementById('otherField');
-      if (this.checked) { field.classList.add('show'); } else { field.classList.remove('show'); }
-    }
-  });
-});
-
-
-/* ── слоты созвона ─────────────────────────────── */
-var SLOT_TIMES = ['13:00', '19:00'];
-var SLOT_DAYS  = 3;
-var DOW2 = ['Вс','Пн','Вт','Ср','Чт','Пт','Сб'];
-var MON = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
-
-function buildSlotPicker(){
-  var box = document.getElementById('slotPicker');
-  if (!box) return;
-  var now = new Date();
-  var mskDate = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Moscow' }).format(now);
-  var midnight = new Date(mskDate + 'T00:00:00Z');
-  var html = '';
-  for (var d = 1; d <= SLOT_DAYS; d++) {
-    var day = new Date(midnight.getTime() + d * 86400000);
-    var human = d === 1 ? 'Завтра' : DOW2[day.getUTCDay()];
-    var date = day.getUTCDate() + ' ' + MON[day.getUTCMonth()];
-    SLOT_TIMES.forEach(function(time) {
-      var value = date + ' ' + day.getUTCFullYear() + ', ' + time + ' МСК';
-      html += '<label class="slot"><input type="radio" name="slot" value="' + value + '">' +
-        '<span class="sd">' + human + ', ' + date + '</span><span class="sh">' + time + '</span></label>';
-    });
-  }
-  box.innerHTML = html + '<label class="slot wide"><input type="radio" name="slot" value="Договориться в Telegram">' +
-    '<span class="sh">Договориться в Telegram</span></label>';
-  box.addEventListener('change', function() { document.getElementById('slot-error').classList.remove('show'); });
-}
-
-if (isExcursion) {
-  buildSlotPicker();
-  document.getElementById('submitBtn').textContent = 'Оставить заявку на экскурсию';
-}
-
-document.getElementById('mainForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-  var btn = document.getElementById('submitBtn');
-  if (btn.disabled) return;
-  var valid = true;
-  hideErr('submit-error');
-  var slot = document.querySelector('input[name="slot"]:checked');
-  if (isExcursion && !slot) { showErr('slot-error'); valid = false; }
-
-  function showErr(id) { var el = document.getElementById(id); if(el) el.classList.add('show'); }
-  function hideErr(id) { var el = document.getElementById(id); if(el) el.classList.remove('show'); }
-
-  var name = document.getElementById('name').value.trim();
-  if (!name) { showErr('name-error'); valid = false; } else { hideErr('name-error'); }
-
-  var telegram = document.getElementById('telegram').value.trim();
-  if (isExcursion) {
-    var handle = telegram.replace(/^(?:https?:\/\/)?t\.me\//i, '').replace(/^@/, '').replace(/\/$/, '');
-    telegram = /^[a-z][a-z0-9_]{3,31}$/i.test(handle) ? '@' + handle : '';
-  }
-  if (!telegram) { showErr('tg-error'); valid = false; } else { hideErr('tg-error'); }
-
-  var instagram = document.getElementById('instagram').value.trim();
-  if (!isExcursion && !instagram) { showErr('ig-error'); valid = false; } else { hideErr('ig-error'); }
-
-  var email = document.getElementById('email').value.trim();
-  if (!isExcursion && !email) { showErr('email-error'); valid = false; } else { hideErr('email-error'); }
-
-  var whoInput = document.querySelector('input[name="who"]:checked');
-  if (!isExcursion && !whoInput) { showErr('who-error'); valid = false; } else { hideErr('who-error'); }
-
-  var goalInputs = document.querySelectorAll('input[name="goal"]:checked');
-  if (!isExcursion && !goalInputs.length) { showErr('goal-error'); valid = false; } else { hideErr('goal-error'); }
-
-  var blockInputs = document.querySelectorAll('input[name="block"]:checked');
-  if (!isExcursion && !blockInputs.length) { showErr('block-error'); valid = false; } else { hideErr('block-error'); }
-
-  var dataConsent = document.getElementById('dataConsent');
-  if (!dataConsent.checked) { showErr('consent-error'); valid = false; } else { hideErr('consent-error'); }
-
-  if (!valid) {
-    var firstError = document.querySelector('.error-msg.show');
-    if (firstError) firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    return;
-  }
-
-  var goals = Array.from(goalInputs).map(function(i){ return i.value; }).join(', ');
-  var blocks = Array.from(blockInputs).map(function(i){ return i.value; });
-  var otherText = document.getElementById('otherText').value.trim();
-  if (blocks.indexOf('Другое') !== -1 && otherText) {
-    blocks = blocks.filter(function(b){ return b !== 'Другое'; });
-    blocks.push('Другое: ' + otherText);
-  }
-
-  var srcParam = '', utmInfo = '';
-  try {
-    var qs = new URLSearchParams(location.search);
-    srcParam = qs.get('from') || '';
-    utmInfo = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].map(function(k){ return qs.get(k); }).filter(Boolean).join(' / ');
-  } catch(e) {}
-  var source = srcParam === 'excursion' ? 'Экскурсия' : (srcParam === 'bonus' ? 'Предзапись' : (srcParam || 'Анкета'));
-  if (utmInfo) source += ' · ' + utmInfo;
-
-  var consentAt = new Date().toISOString();
-  source += ' · Согласие 2026-11-12: ' + consentAt;
-  var payload = {
-    consent: true,
-    consent_version: '2026-11-12',
-    consent_at: consentAt,
-    date:      new Date().toLocaleString('ru-RU', { timeZone: 'Europe/Moscow' }),
-    source:    source,
-    name:      name,
-    telegram:  telegram,
-    instagram: instagram,
-    email:     email,
-    who:       whoInput ? whoInput.value : '',
-    goals:     goals,
-    blocks:    blocks.join(', ')
-  };
-
-  if (isExcursion) {
-    payload.slot = slot.value;
-    // The existing spreadsheet and notification read the goals column.
-    payload.goals = 'Время экскурсии · ' + slot.value;
-    payload.who = payload.instagram = payload.email = payload.blocks = '';
-  }
-  btn.disabled = true;
-  btn.textContent = 'Отправляю...';
-
-  var formData = new URLSearchParams();
-  Object.keys(payload).forEach(function(k) { formData.append(k, payload[k]); });
-
-  fetch(SCRIPT_URL, {
-    method: 'POST', body: formData
-  }).then(async function(response) {
-    if (!response.ok || (await response.text()).trim().toLowerCase() !== 'ok') throw new Error('submit');
-    if (window.ncPing) ncPing(Object.assign({ kind: 'anketa' }, payload));
-    if (isExcursion) {
-      document.getElementById('okTitle').textContent = 'Заявка отправлена';
-      var otherTime = slot.value === 'Договориться в Telegram';
-      document.getElementById('slotSummary').textContent = otherTime ? 'Подберём время в переписке.' : 'Желаемое время — ' + slot.value + '.';
-      // The Telegram assistant recognises this wording. Keep the year in the saved application.
-      var chatTime = otherTime ? 'Другое время — напишу, договоримся' : slot.value.replace(/ \d{4},/, ',');
-      var message = 'Привет! Записался(ась) на экскурсию.' +
-        (name.length <= 120 ? ' Меня зовут ' + name + '.' : '') + ' Удобное время: ' + chatTime;
-      document.getElementById('tgBtn').href = 'https://t.me/newhndrx?text=' + encodeURIComponent(message);
-      document.getElementById('excursionConfirmation').hidden = false;
-    }
-
-    document.getElementById('mainForm').style.display = 'none';
-    document.getElementById('formIntro').style.display = 'none';
-    document.querySelector('.form-header').style.display = 'none';
-    var success = document.getElementById('successScreen');
-    success.style.display = 'block';
-    success.focus({ preventScroll: true });
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }).catch(function() {
-    btn.disabled = false;
-    btn.textContent = isExcursion ? 'Оставить заявку на экскурсию' : 'Отправить анкету →';
-    showErr('submit-error');
-  });
-});
-</script>
-
-<script src="/assets/lead-ping.js" defer></script>
+<script src="/assets/course-actions.js?v=1214" defer></script>
+<script src="/assets/lead-ping.js?v=1214" defer></script>
+<script src="/assets/anketa-flow.js?v=1214" defer></script>
 </body>
 </html>

@@ -1,6 +1,7 @@
 /* Действия на сайте → Степану в бот кабинета (app.neurocreator2.ru/api/site-event).
    Сам по себе ловит нажатия на ссылки t.me/newhndrx и на оплату (payform.ru); анкета и квиз вызывают ncPing() со своими полями. */
 (function () {
+  if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname) || location.protocol === 'file:') return;
   var URL_ = 'https://app.neurocreator2.ru/api/site-event';
   window.ncPing = function (d) {
     try {
