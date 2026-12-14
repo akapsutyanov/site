@@ -1,0 +1,13 @@
+Use @video1 as the master for the scene, camera, action, timing and audio. Replace only the man in the red sweatshirt with the person in @image1 from the very first frame. There is one person in the entire video. No transformation or reveal.
+
+IDENTITY
+Use @image1 for the new person's face, hairline, hairstyle, skin tone, facial hair if present, build and visible clothing. Preserve their distinctive natural features and the colour and details of the top in the photo. Keep the same outfit throughout the clip. Where the photo does not show the lower body, use dark jeans and white sneakers. Ignore the selfie background, lighting, pose and expression. Do not mix the original man's identity, beard, hair or red sweatshirt into the new person.
+
+ACTION AND CONTINUITY
+Follow the original performance frame by frame. In the first wide shot the person sits on the lawn by a miniature town and a green garden hose, looks worried, turns to see the huge wave behind the houses and starts to get up. Preserve the turn, gaze direction, balance and timing. In the overhead shot, keep the same hands, sleeves, knees and crown of the head consistent with the new person. Preserve the water flooding the miniature streets. Do not invent a visible face when the person is seen from behind or from above. In the close-up keep the natural downward glance and subtle smile. In the final wide shot let the smile fade as the person looks up. Match the first and last frames for a seamless loop.
+
+PRESERVE THE SHOT
+Keep the lawn, houses, fence, trees, sky, incoming wave and spray, hose, water and miniature town exactly as in @video1. Keep all original camera positions, movements, framing, cuts, shot order, speed, aspect ratio and duration. Match natural daylight, contact shadows, focus, motion blur and interaction with the grass and hose. Preserve realistic skin texture, blinking and small facial movements. No flicker, duplicate people, extra limbs, new objects, text or logos.
+
+AUDIO
+Keep the original audio track and timing unchanged. Do not add speech, narration, music or sound effects.
