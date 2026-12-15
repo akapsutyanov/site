@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-15T07:37:21Z",
+ "updated": "2026-12-15T08:10:15Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/138828042",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Ведущий data scientist по ИИ-агентам\n🏢 Контур · Санкт-Петербург",
+   "link": "https://hh.ru/vacancy/138828042?tech_source=api",
+   "date": "2026-12-15T10:44:36+0300"
+  },
+  {
+   "id": "hh/139969393",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Специалист по нейросетям\n🏢 Ларвидж Интернэшнел · Москва",
+   "link": "https://hh.ru/vacancy/139969393?tech_source=api",
+   "date": "2026-12-15T10:26:18+0300"
+  },
   {
    "id": "hh/140477167",
    "source": "hh",
@@ -513,22 +529,6 @@
    "text": "Инженер внедрения AppSec.AI Gate\n🏢 Swordfish Security · Москва",
    "link": "https://hh.ru/vacancy/140253784?tech_source=api",
    "date": "2026-12-14T12:01:48+0300"
-  },
-  {
-   "id": "hh/140074092",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Преподаватель по AI-контенту\n🏢 LENIVINS.AI · Москва",
-   "link": "https://hh.ru/vacancy/140074092?tech_source=api",
-   "date": "2026-12-14T12:00:53+0300"
-  },
-  {
-   "id": "hh/140375233",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Маркетолог автоворонок / Growth-маркетолог (Бьюти + ИИ)\n🏢 Glow · Москва",
-   "link": "https://hh.ru/vacancy/140375233?tech_source=api",
-   "date": "2026-12-14T11:58:15+0300"
   },
   {
    "id": "work_editor/6881",
