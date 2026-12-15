@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-15T12:05:37Z",
+ "updated": "2026-12-15T12:38:55Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140495532",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Product Designer (AI-продукты)\n🏢 Бэнкс Софт Системс · Москва",
+   "link": "https://hh.ru/vacancy/140495532?tech_source=api",
+   "date": "2026-12-15T15:28:03+0300"
+  },
+  {
+   "id": "hh/140494573",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер проектов (Project Manager) в онлайн-академию нейросетей\n🏢 Geteh.online · Москва",
+   "link": "https://hh.ru/vacancy/140494573?tech_source=api",
+   "date": "2026-12-15T15:21:10+0300"
+  },
+  {
+   "id": "hh/140494489",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Эксперт-преподаватель по нейросетям\n🏢 Geteh.online · Москва",
+   "link": "https://hh.ru/vacancy/140494489?tech_source=api",
+   "date": "2026-12-15T15:19:46+0300"
+  },
   {
    "id": "hh/139617996",
    "source": "hh",
@@ -507,36 +531,12 @@
    "date": "2026-12-14T18:25:08+0300"
   },
   {
-   "id": "hh/140462411",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Директолог с опытом автоматизации Яндекс Директа с помощью ИИ\n🏢 Rizz.Market · Москва",
-   "link": "https://hh.ru/vacancy/140462411?tech_source=api",
-   "date": "2026-12-14T18:11:13+0300"
-  },
-  {
    "id": "forallmarketing/9056",
    "source": "telegram",
    "channel": "forallmarketing",
    "text": "Creative Lead\nв\nListee\n— международная технологическая компания, которая строит новое поколение C2C-коммерции, объединяя объявления, безопасные платежи, доставку и AI-инструменты доверия и безопасности в одной платформе.\nУдалённая работа или офис.\nОписание вакансии.\nИщет Ольга Гнедая, её\nпост на LinkedIn\n.",
    "link": "https://t.me/forallmarketing/9056",
    "date": "2026-12-14T17:52:57+00:00"
-  },
-  {
-   "id": "hh/139764929",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "2D AI художник\n🏢 Pixel Talent · Москва",
-   "link": "https://hh.ru/vacancy/139764929?tech_source=api",
-   "date": "2026-12-14T17:18:58+0300"
-  },
-  {
-   "id": "hh/140460597",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI-тренер-эксперт по физике и математике\n🏢 СБЕР · Тамбов",
-   "link": "https://hh.ru/vacancy/140460597?tech_source=api",
-   "date": "2026-12-14T17:07:04+0300"
   },
   {
    "id": "SearchEditorr/4106",
