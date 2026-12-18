@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-18T08:24:33Z",
+ "updated": "2026-12-18T08:58:00Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/138790022",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Архитектор-проектировщик ПГС (Revit + AI) на производство\n🏢 Северно · Вологда",
+   "link": "https://hh.ru/vacancy/138790022?tech_source=api",
+   "date": "2026-12-18T11:46:46+0300"
+  },
+  {
+   "id": "hh/140687777",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI Дизайнер (Middle)\n🏢 SkillStaff · Москва",
+   "link": "https://hh.ru/vacancy/140687777?tech_source=api",
+   "date": "2026-12-18T11:40:37+0300"
+  },
   {
    "id": "hh/139700257",
    "source": "hh",
@@ -569,22 +585,6 @@
    "text": "Инженер внедрения AppSec.AI Gate\n🏢 Swordfish Security · Москва",
    "link": "https://hh.ru/vacancy/140253784?tech_source=api",
    "date": "2026-12-17T12:01:48+0300"
-  },
-  {
-   "id": "hh/140074092",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Преподаватель по AI-контенту\n🏢 LENIVINS.AI · Москва",
-   "link": "https://hh.ru/vacancy/140074092?tech_source=api",
-   "date": "2026-12-17T12:00:53+0300"
-  },
-  {
-   "id": "hh/140375233",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Head of SMM / Growth-маркетолог (Бьюти + ИИ)\n🏢 Glow · Москва",
-   "link": "https://hh.ru/vacancy/140375233?tech_source=api",
-   "date": "2026-12-17T11:58:15+0300"
   },
   {
    "id": "vacancysmm/17398",
