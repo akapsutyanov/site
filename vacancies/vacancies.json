@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T12:54:13Z",
+ "updated": "2026-12-18T13:28:07Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/138785559",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Специалист разметки данных для обучения нейросетей нового поколения\n🏢 СБЕР · Великие Луки",
+   "link": "https://hh.ru/vacancy/138785559?tech_source=api",
+   "date": "2026-12-18T16:07:30+0300"
+  },
   {
    "id": "hh/139986561",
    "source": "hh",
@@ -609,14 +617,6 @@
    "text": "Руководитель школы ИИ\n🏢 СЕРПАНТИН · Казань",
    "link": "https://hh.ru/vacancy/140619575?tech_source=api",
    "date": "2026-12-17T15:06:31+0300"
-  },
-  {
-   "id": "hh/140262626",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Бизнес-аналитик / AI-оркестратор (1С)\n🏢 iTeal · Казань",
-   "link": "https://hh.ru/vacancy/140262626?tech_source=api",
-   "date": "2026-12-17T15:05:18+0300"
   },
   {
    "id": "comeinlena/6761",
@@ -1427,6 +1427,14 @@
    "date": "2026-12-07"
   },
   {
+   "id": "tv/d7ce2754-f20b-11f1-83a6-c318a88f84df",
+   "source": "trudvsem",
+   "channel": "Работа России",
+   "text": "SMM-специалист/рилс-мейкер\n🏢 ООО \"Джейкет.ру\" · Город Санкт-Петербург\n💰 от 50000 руб.",
+   "link": "https://trudvsem.ru/vacancy/card/5147746474134/d7ce2754-f20b-11f1-83a6-c318a88f84df",
+   "date": "2026-12-07"
+  },
+  {
    "id": "tv/814babc0-f20e-11f1-83e9-8334025f06ef",
    "source": "trudvsem",
    "channel": "Работа России",
@@ -1440,6 +1448,14 @@
    "channel": "Работа России",
    "text": "Бизнес-ассистент\n🏢 JOBCART.RU · Город Москва\n💰 от 65000 руб.",
    "link": "https://trudvsem.ru/vacancy/card/1027700404797/97773ec4-eff0-11f1-8895-cbc81cc0aa96",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "tv/cfbb5398-efb7-11f1-b245-9de5e05a91dd",
+   "source": "trudvsem",
+   "channel": "Работа России",
+   "text": "Специалист по защите интеллектуальной собственности\n🏢 ООО \"ГПМ ПАРТНЕР\" · Город Москва\n💰 от 40000 руб.",
+   "link": "https://trudvsem.ru/vacancy/card/1207700399103/cfbb5398-efb7-11f1-b245-9de5e05a91dd",
    "date": "2026-12-04"
   },
   {
@@ -1505,22 +1521,6 @@
    "text": "A -менеджер/Музыкальный скаут\n🏢 ООО \"Джейкет.ру\" · Город Москва\n💰 от 80000 руб.",
    "link": "https://trudvsem.ru/vacancy/card/5147746474134/184bdf60-ee61-11f1-bcef-cb296eea07e8",
    "date": "2026-12-02"
-  },
-  {
-   "id": "tv/6176b54c-ee50-11f1-b245-9de5e05a91dd",
-   "source": "trudvsem",
-   "channel": "Работа России",
-   "text": "SMM-менеджер\n🏢 ООО \"ЕГЭБУРГ\" · Свердловская область\n💰 от 50000 руб.",
-   "link": "https://trudvsem.ru/vacancy/card/1176658116249/6176b54c-ee50-11f1-b245-9de5e05a91dd",
-   "date": "2026-12-02"
-  },
-  {
-   "id": "tv/e6851d0b-ed86-11f1-a003-75efbbe2ddb4",
-   "source": "trudvsem",
-   "channel": "Работа России",
-   "text": "Дизайнер\n🏢 АО \"ГРИНАТОМ\" · Город Москва\n💰 от 150000 руб.",
-   "link": "https://trudvsem.ru/vacancy/card/1097746819720/e6851d0b-ed86-11f1-a003-75efbbe2ddb4",
-   "date": "2026-12-01"
   }
  ]
 }
