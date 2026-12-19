@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-19T09:19:49Z",
+ "updated": "2026-12-19T09:53:46Z",
  "count": 167,
  "items": [
+  {
+   "id": "hh/140547914",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI SEO/GEO-специалист\n🏢 Веб-Центр · Брянск",
+   "link": "https://hh.ru/vacancy/140547914?tech_source=api",
+   "date": "2026-12-19T12:39:17+0300"
+  },
+  {
+   "id": "hh/139831665",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Chief Data Architect / Head of Data Platform (Трансформация архитектуры данных и AI-контура)\n🏢 585, Холдинг · Москва",
+   "link": "https://hh.ru/vacancy/139831665?tech_source=api",
+   "date": "2026-12-19T12:02:21+0300"
+  },
+  {
+   "id": "hh/139831666",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Chief Data Architect / Head of Data Platform (Трансформация архитектуры данных и AI-контура)\n🏢 585, Холдинг · Санкт-Петербург",
+   "link": "https://hh.ru/vacancy/139831666?tech_source=api",
+   "date": "2026-12-19T12:02:21+0300"
+  },
   {
    "id": "hh/140341240",
    "source": "hh",
@@ -595,14 +619,6 @@
    "date": "2026-12-18T03:03:56+0300"
   },
   {
-   "id": "hh/140660268",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI-креатор / Нейрокреатор / Видеомейкер\n🏢 China-line · Забайкальск",
-   "link": "https://hh.ru/vacancy/140660268?tech_source=api",
-   "date": "2026-12-18T01:15:33+0300"
-  },
-  {
    "id": "tv/a8f93188-faa4-11f1-b557-3fe000a36d68",
    "source": "trudvsem",
    "channel": "Работа России",
@@ -649,22 +665,6 @@
    "text": "Специалист по информационным системам\n🏢 ООО БИЗНЕС ПОТОК · Удмуртская Республика\n💰 от 48000 руб.",
    "link": "https://trudvsem.ru/vacancy/card/1241800016831/a9513b90-faaf-11f1-9863-59d33e93b6a5",
    "date": "2026-12-18"
-  },
-  {
-   "id": "hh/140653714",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Эксперт по внедрению ИИ и автоматизации бизнес-процессов (AI Automation Expert)\n🏢 ПромМаркет · Казань",
-   "link": "https://hh.ru/vacancy/140653714?tech_source=api",
-   "date": "2026-12-17T21:27:00+0300"
-  },
-  {
-   "id": "hh/140653263",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI Инженер-Эксперт по нейросетям\n🏢 Навигатор Успеха · Краснодар",
-   "link": "https://hh.ru/vacancy/140653263?tech_source=api",
-   "date": "2026-12-17T20:55:32+0300"
   },
   {
    "id": "comeinlena/6763",
