@@ -1,0 +1,321 @@
+.reel-sr,.skip-preview:not(:focus){position:absolute;overflow:hidden;white-space:nowrap;clip-path:inset(50%);width:1px;height:1px}
+.skip-preview:focus{position:fixed;top:8px;left:8px;padding:12px;background:white;color:black;z-index:10000}
+
+
+html:not(.srok) .vaHero{--sheen:.82;min-height:100svh;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse 32% 54% at 83% 30%,#383e47ae,transparent 90%),radial-gradient(ellipse 26% 38% at 7% 94%,#26292f7d,transparent 96%),#07080a;padding:99px 0 33px}
+html:not(.srok) .vaHero::before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 42% 42% at 26% 52%,#040508f0 1%,#05050685 61%,transparent),linear-gradient(to bottom,#04050866,transparent 23%,transparent 73%,#02030855);z-index:-1}
+html:not(.srok) .vaHero:after{display:block;position:absolute;content:'';pointer-events:none;inset:0;background:radial-gradient(ellipse 20% 28% at 83% 24%,#f0f3ff36,transparent),linear-gradient(125deg,transparent 52%,#e0ebff07 56%,#dae4ff16 63%,transparent 70%);opacity:var(--sheen);z-index:-1}
+.vaHero .wrap{position:relative;width:min(90vw,1180px);margin:auto;display:grid;grid-template-columns:48% 52%;align-items:center}
+html:not(.srok) .vaHero .vaWrap{width:100%;margin:0;grid-area:1/1;pointer-events:auto;z-index:3;isolation:isolate}
+.vaHero .system-name{display:inline-flex;align-items:center;gap:12px;font:600 clamp(10px,.864vw,13px)/1.25 Montserrat,sans-serif;letter-spacing:.165em;text-transform:uppercase;min-height:44px;color:#f3f5fa;text-decoration:none}
+.system-name svg{flex:none;transition:transform .35s ease}
+.system-name:hover svg{transform:rotate(25deg)}
+html:not(.srok) .vaHero h1.vaTitle{font-size:min(5.16vw,68px);line-height:1.01;margin-top:18px;letter-spacing:-.048em;max-width:none;white-space:nowrap}
+.vaHero h1.vaTitle em{background-image:linear-gradient(109deg,#b3b4ba 1%,#f1f0f3 51%,#b5b7c0 100%)}
+html:not(.srok) .vaHero .vaSub,html:not(.srok) .vaHero .vaSupport{max-width:min(100%,480px);color:#dadbe0;font-size:clamp(15px,1.18vw,17px);line-height:1.54;margin:24px 0 0;text-wrap:pretty}
+html:not(.srok) .vaHero .vaSupport{margin-top:13px}
+html:not(.srok) .vaHero .vaBtns {width:min(100%,540px);margin-top:32px}
+html:not(.srok) .vaHero .vaBtns a{padding-inline:10px}
+.support-reel{position:relative;display:grid;grid-template-columns:100%;grid-area:1/2;align-content:center;justify-items:center;z-index:auto;justify-self:center;left:7.3%;width:min(51.5vw,89svh,712px);max-width:118%;margin-top:0}
+.support-reel .film-stage {width:100%;aspect-ratio:5/4;position:relative;cursor:grab;touch-action:pan-y pinch-zoom;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
+.support-reel .film-stage:active{cursor:grabbing}
+.support-reel .film-stage:focus-visible {outline:1px solid #fff;outline-offset:-10px;border-radius:48%}
+.support-reel .film-stage:before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 48% 46% at 50% 50%,#020307 17%,#050507df 54%,#0707093d 85%,transparent 100%)}
+.support-reel :is(video, noscript img){position:absolute;left:-140%;top:-43.75%;width:260%;max-width:none;display:block;height:auto;aspect-ratio:26/15;mix-blend-mode:screen;pointer-events:none;mask-image:linear-gradient(to right,transparent 0%,black 7%),linear-gradient(to bottom,transparent 0%,black 7%,black 94%,transparent 100%);mask-composite:intersect}
+
+html:not(.srok) .vaHero .vaTitle em{color:#eceef4;-webkit-text-fill-color:transparent;background-image:linear-gradient(112deg,#b7bbc3 0%,#fcfcff var(--brilliance,47%),#b6bac1 100%);background-clip:text;-webkit-background-clip:text}
+html:not(.srok) .vaHero .vaSub{color:#f3f4f6}
+html:not(.srok) .vaHero .vaSupport{color:#c9ccd3}
+.vaHero .system-name{color:#dee1e9}
+nav{backdrop-filter:blur(19px) saturate(.72);-webkit-backdrop-filter:blur(19px) saturate(.72);background:linear-gradient(120deg,#0c0d10ee,#0c0d10ca 88%);box-shadow:0 10px 24px #0001,inset 0 1px 0 #ffffff09}
+nav .nav-links a,nav .nav-cta,nav .nav-logo,nav .nav-burger {min-height:44px}
+nav .nav-links a,nav .nav-cta,nav .nav-logo{display:inline-flex;align-items:center}
+nav .nav-logo{animation:none}
+nav .nav-burger{min-width:44px}
+nav .nav-cta{justify-content:center}
+nav .nav-cta:active,.vaHero .vaBtns a:active{transform:translateY(1px) scale(.99)}
+nav .nav-links a:hover{color:white}
+.nav-mobile a{min-height:44px}
+html:not(.srok) .vaHero .vaBtns{grid-template-columns:1.1fr 1fr;gap:12px;width:min(100%,532px)}
+html:not(.srok) .vaHero .vaBtns a{justify-content:center;gap:11px;min-height:56px;letter-spacing:-.014em;text-transform:none;font-weight:600;font-size:clamp(12.5px,1.04vw,15px);padding:11px 6px;line-height:1.25;border-radius:10px}
+html:not(.srok) .vaHero .vaBtns .btn-primary{background:linear-gradient(120deg,#fcfdff 1%,#ced0d7 36%,#f1f1f4 57%,#c2c5ce 96%);color:#0b0c10;border:1px solid #fff9;box-shadow:0 3px 22px #dde5ff0a,inset 0 1px #fff}
+.vaHero .btn-primary:before{animation:none}
+html:not(.srok) .vaHero .vaBtns .btn-secondary{background:linear-gradient(123deg,#191a1ed9,#090a0dba);border:1px solid #ffffff50;box-shadow:inset 0 1px #ffffff0f;color:#f2f3f7}
+.vaHero .vaBtns svg{width:19px;height:19px;flex-shrink:0;transition:transform .28s}
+.vaHero .vaBtns .btn-secondary:hover svg{transform:scale(1.13)}
+html:not(.srok) .vaHero .vaBtns .btn-secondary:hover{border-color:#dbe0eb;background:#212328;transform:translateY(-2px)}
+html:not(.srok) .vaHero .vaBtns .btn-primary:hover{box-shadow:0 5px 25px #e4e6f423,inset 0 1px white;transform:translateY(-2px)}
+.vaHero .vaBtns .offer-note{letter-spacing:-.01em;color:#b9bbc4}
+.vaHero :focus-visible,nav :focus-visible,.support360 :focus-visible{outline:2px solid white;outline-offset:3px;transition:none}
+.vaHero .vaBtns a:focus-visible {outline-offset:5px}
+.reel-panel{position:relative;display:grid;grid-template-columns:60px 1fr 60px;grid-template-areas:"counter shot pause" "bars bars bars";align-items:center;width:min(77%,438px);margin-top:-5%;color:#eef0f6;align-self:start}
+.reel-captions{display:grid;align-items:start;grid-area:shot;align-self:center;text-align:center}
+.reel-caption{grid-area:1/1;opacity:var(--ink-stage,1);transform:translateY(var(--shift-stage,0px))}
+.reel-caption[aria-hidden=true]{opacity:0;pointer-events:none;user-select:none}
+.reel-caption strong{display:block;font:500 clamp(17px,1.42vw,21px)/1.28 Montserrat,sans-serif;letter-spacing:-.037em}
+.reel-caption span{display:block;font:400 clamp(12px,.96vw,14px)/1.45 Montserrat,sans-serif;color:#c5c6cf;margin-top:6px;letter-spacing:-.008em;text-wrap:balance}
+.cut-number{grid-area:counter;justify-self:start;display:flex;gap:7px;align-items:center;color:#9699a4;font:500 11.5px/1 Montserrat,sans-serif;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.cut-number i{width:1px;height:13px;background:#848792;transform:skewX(-19deg)}
+.cut-number .reel-count{color:#fff}
+.reel-strip:not([hidden]){display:flex;grid-area:bars;align-items:center;justify-content:center;gap:0;position:relative;margin:0 -4px}
+.reel-panel button{cursor:pointer;min-height:44px;min-width:44px;appearance:none;background:none;border:0;color:white;display:grid;place-items:center;transition:opacity .2s ease}
+.reel-go{flex:1;padding:0 4px;position:relative}
+.reel-go i{display:block;height:2px;width:100%;border-radius:8px;background:#ffffff36;position:relative;transition:background .22s}
+.reel-go i:before{content:'';background:#f9f9ff;position:absolute;inset:0;transform-origin:left center;transform:scaleX(0)}
+.reel-go[aria-current="true"] i:before{transform:scaleX(var(--pos,.26));box-shadow:0 0 9px #eef2ff99}
+.reel-go.watched i:before{transform:scaleX(1)}
+.reel-go:hover i{background:#ffffff80}
+.reel-go:active{opacity:.6}
+.reel-switch{grid-area:pause;justify-self:end;width:44px;height:44px;position:relative;padding:0;margin-right:-4px}
+.reel-switch:before{content:"";position:absolute;inset:4px;border:1px solid #ffffff45;border-radius:50%;background:#15161a77;transition:background .3s,border-color .3s}
+.reel-switch:hover:before{background:#22232a;border-color:#fff9}
+.reel-switch:active:before{transform:scale(.94)}
+.reel-switch[hidden]{display:none}
+.reel-switch svg{position:relative;width:16px;height:16px;transition:transform .15s ease}
+.reel-switch.is-paused .stop-bars,.reel-switch:not(.is-paused) .play-arrow{display:none}
+.reel-switch:hover svg{transform:scale(1.13)}
+@media(max-width:1259px){nav .nav-cta{margin-left:auto}nav .nav-burger{margin-left:14px}}
+@media(min-width:761px){
+  html:not(.srok) .vaHero .vaWrap:before{pointer-events:none;position:absolute;inset:-21% -17% -13% -30%;z-index:-1;content:"";background:radial-gradient(ellipse 47% 54% at 54% 51%,#06070aef 34%,#06070ad9 75%,transparent 99%),radial-gradient(ellipse 24% 28% at 73% 76%,#06070bdc 13%,#06070ab9 56%,transparent 96%),radial-gradient(ellipse 20% 28% at 76% 38%,#060709ca 20%,#060709aa 51%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,black 13%,black 86%,transparent 100%),linear-gradient(to right,transparent 0%,black 19%,black 89%,transparent 100%);mask-composite:intersect}
+  .vaHero .vaWrap h1,.vaHero .vaWrap p,.vaHero .vaWrap .offer-note{text-shadow:0 2px 6px #030306a3}
+  html:not(.srok) .vaHero .vaWrap h1 em{text-shadow:none}
+}
+@media(min-width:761px) and (max-width:1160px){
+  html:not(.srok) .vaHero .vaBtns a{gap:7px;font-size:clamp(11px,1.2vw,14px)}
+  .vaHero .vaBtns .offer-note{font-size:11px}
+  .support-reel{left:5%}
+  .reel-panel{width:85%;grid-template-columns:52px 1fr 52px}
+}
+@media(min-width:761px) and (max-width:980px){
+  html:not(.srok) .vaHero .vaBtns svg{width:15px;height:15px}
+  html:not(.srok) .vaHero .vaBtns a{gap:4px}
+  .vaHero .system-name{letter-spacing:.12em;font-size:10px;gap:8px}
+  .vaHero .vaBtns .offer-note{font-size:10.4px}
+  .reel-caption strong{font-size:16px}
+  .reel-panel{width:91%}
+}
+
+@media (max-width:760px), (min-width:761px) and (max-width:960px) and (orientation:portrait){
+  nav{padding:3px 6px 3px 15px;top:11px;width:calc(100vw - 32px);max-width:640px;border-radius:13px;border-color:#ffffff20}
+  nav .nav-logo{font-size:clamp(12.5px,3.55vw,16px);letter-spacing:.085em}
+  nav .nav-cta{display:none}
+  nav .nav-burger{margin:0 0 0 auto;gap:6px}
+  nav .nav-burger span{height:1px}
+  .nav-mobile{top:69px;width:calc(100vw - 32px);max-width:640px;max-height:calc(100dvh - 82px)}
+  html:not(.srok) .vaHero{--gutter:clamp(16px,5.4vw,25px);--phoneWidth:min(100vw - var(--gutter)*2,525px);--frame:min(106vw,52svh,632px);padding:75px 0 max(env(safe-area-inset-bottom),24px);min-height:100svh;background:radial-gradient(ellipse 75% 34% at 75% 17%,#353b47,#090a0d 85%,#060609)}
+  html:not(.srok) .vaHero::before{background:linear-gradient(to bottom,transparent 17%,#06060917 36%,#050508a1 55%,#05050738 88%)}
+  html:not(.srok) .vaHero:after{background:linear-gradient(133deg,transparent 10%,#ebf3ff13 18%,transparent 29%)}
+  .vaHero .wrap{width:var(--phoneWidth);display:flex;flex-direction:column;justify-content:center;align-items:center;margin:auto}
+  .support-reel{width:var(--frame);max-width:none;left:0;align-self:center;order:0;margin:-6px 0 0}
+  .support-reel .film-stage{aspect-ratio:1.55;left:0}
+  .support-reel .film-stage:before{inset:-5% 0}
+  .support-reel :is(video, noscript img){width:100%;height:auto;aspect-ratio:1;left:0;top:50%;transform:translateY(-50%);mask-image:linear-gradient(to bottom,transparent 0%,black 18%,black 74%,transparent 100%)}
+  .reel-panel{width:var(--phoneWidth);margin-top:0;grid-template-columns:48px 1fr 48px;grid-template-areas:"counter shot pause" "bars bars bars";grid-template-rows:44px 12px}
+  .reel-caption strong{font-size:clamp(14px,3.81vw,19px);font-weight:500;letter-spacing:-.025em}
+  .reel-caption span{display:none}
+  .reel-strip:not([hidden]){margin:0 -3px}
+  .reel-go{padding:0 3px}
+  .cut-number{font-size:10px;gap:6px}
+  .reel-switch:before{inset:6px}
+  .reel-switch{margin-right:-6px}
+  .vaHero .system-name{gap:9px;min-height:44px;font-size:clamp(9.4px,2.52vw,12px);letter-spacing:.139em;align-self:start;margin-top:12px}
+  .vaHero .system-name svg{width:30px}
+  html:not(.srok) .vaHero .vaWrap:before{display:none}
+  html:not(.srok) .vaHero .vaWrap{order:1;max-width:none;display:flex;flex-direction:column;align-items:flex-start}
+  html:not(.srok) .vaHero .vaWrap>*{order:0;max-width:100%}
+  html:not(.srok) .vaHero h1.vaTitle{font-size:min(11.13vw,64px);line-height:1.015;letter-spacing:-.05em;margin:2px 0 0}
+  html:not(.srok) .vaHero h1.vaTitle em{letter-spacing:-.043em}
+  html:not(.srok) .vaHero .vaSub,html:not(.srok) .vaHero .vaSupport{max-width:100%;font-size:clamp(13.5px,3.64vw,17.5px);line-height:1.43;margin-top:15px;letter-spacing:-.01em}
+  html:not(.srok) .vaHero .vaSupport{margin-top:8px}
+  html:not(.srok) .vaHero .vaBtns {grid-template-columns:1.12fr 1fr;gap:7px 8px;width:100%;margin-top:22px}
+  html:not(.srok) .vaHero .vaBtns a {font-size:clamp(11.3px,3.18vw,15px);font-weight:600;gap:5px;min-height:51px;line-height:1.2;padding:10px 6px;letter-spacing:-.02em}
+  html:not(.srok) .vaHero .vaBtns .btn-primary svg{display:none}
+  html:not(.srok) .vaHero .vaBtns svg{width:16px;height:16px}
+  html:not(.srok) .vaHero .vaBtns .offer-note{font-size:clamp(10px,2.78vw,13px);line-height:1.35;max-width:100%}
+  html:not(.srok) .typefirst .vaHero .vaWrap{display:contents}
+  html:not(.srok) .typefirst .vaHero .system-name{order:-2;margin-top:0}
+  html:not(.srok) .typefirst .vaHero h1.vaTitle{order:-1;align-self:flex-start;z-index:3}
+  html:not(.srok) .typefirst .vaHero .support-reel{margin:10px 0 0}
+  .typefirst .support-reel :is(video, noscript img){mask-image:linear-gradient(to bottom,transparent 4%,black 23%,black 74%,transparent 98%)}
+  .typefirst .vaHero .vaSupport,.typefirst .vaHero .vaSub{align-self:flex-start}
+}
+@media (max-width:760px) and (max-height:780px){
+  html:not(.srok) .vaHero{--frame:min(104vw,46svh);padding:68px 0 15px}
+  .vaHero .system-name{margin-top:2px}
+  .support-reel{margin-top:-2px}
+  html:not(.srok) .vaHero .vaSub,html:not(.srok) .vaHero .vaSupport{font-size:clamp(13px,3.5vw,14px);line-height:1.37;margin-top:9px}
+  html:not(.srok) .vaHero .vaSupport{margin-top:6px}
+  html:not(.srok) .vaHero .vaBtns{margin-top:14px;row-gap:6px}
+  html:not(.srok) .vaHero .vaBtns a{min-height:47px}
+  html:not(.srok) .vaHero h1.vaTitle{font-size:min(11vw,6.45svh,50px)}
+  nav{top:8px;padding-block:0}
+}
+@media (max-width:760px) and (max-height:635px){
+  html:not(.srok) .vaHero{--frame:38svh;padding-top:62px;padding-bottom:10px}
+  html:not(.srok) .vaHero .vaBtns a{min-height:44px;font-size:11px}
+  html:not(.srok) .vaHero .vaBtns {row-gap:5px;margin-top:11px}
+  html:not(.srok) .vaHero .vaSub,html:not(.srok) .vaHero .vaSupport{font-size:12.5px;margin-top:6px}
+  html:not(.srok) .vaHero h1.vaTitle{font-size:min(10.85vw,38px)}
+  .vaHero .system-name{margin-top:0}
+}
+@media(max-width:360px){html:not(.srok) .vaHero .vaBtns svg{display:none}.reel-caption strong{font-size:13px}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .vaHero *,.vaHero *:before,.vaHero *:after{transition:none!important;animation:none!important}
+  html:not(.srok) .vaHero:after{opacity:.5}
+  .reel-caption:not([aria-hidden=true]){opacity:1;transform:none}
+}
+
+@media (min-width:761px) and (max-width:1100px){
+  html:not(.srok) .vaHero .vaWrap:before{background:radial-gradient(ellipse 52% 55% at 51% 52%,#06070aef 34%,#06070ad9 75%,transparent 100%),radial-gradient(ellipse 29% 26% at 76% 74%,#06070bf6 15%,#06070aca 68%,transparent 98%)}
+  html:not(.srok) .vaHero .vaBtns .offer-note {font-size:10.4px}
+}
+@media(min-width:761px) and (max-height:790px) {
+  html:not(.srok) .vaHero{padding-block:89px 19px}
+  .support-reel{width:min(51.5vw,86svh,712px)}
+  nav{padding-block:7px;top:15px}
+}
+@media (max-width:760px), (min-width:761px) and (max-width:960px) and (orientation:portrait){
+  .vaHero .support-reel :is(video, noscript img){--v-mask:linear-gradient(to bottom,transparent 1%,black 21%,black 70%,transparent 91%);mask-image:var(--v-mask),linear-gradient(to right,transparent 0%,black clamp(0px,(100vw - var(--frame) + 10px)*.65,11%),black 92%,transparent 100%);mask-composite:intersect}
+  .typefirst .vaHero .support-reel video {--v-mask:linear-gradient(to bottom,transparent 14%,#0002 17%,#000d 24%,black 29%,black 73%,transparent 92%);mask-image:var(--v-mask),linear-gradient(to right,transparent 0%,black clamp(0px,(100vw - var(--frame) + 10px)*.65,11%),black 92%,transparent 100%);mask-composite:intersect}
+  html:not(.srok) .typefirst .vaHero{background:radial-gradient(ellipse 77% 33% at 81% 38%,#353b47,#090a0d 85%,#060609)}
+  .vaHero .reel-panel{grid-template-rows:44px 20px;align-items:center;margin-top:-3%}
+  .reel-strip:not([hidden]){margin:0 -3px -15px;z-index:1}
+  .reel-go{align-items:flex-start;padding-top:12px}
+  .vaHero .system-name{margin-top:15px}
+  html:not(.srok) .typefirst .vaHero .vaSub{margin-top:20px}
+  html:not(.srok) .vaHero .vaBtns{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:10px;row-gap:7px}
+  html:not(.srok) .vaHero .vaBtns a {padding-inline:7px;font-size:clamp(12.5px,3.54vw,16px);min-height:53px}
+  html:not(.srok) .vaHero .vaBtns svg{display:none}
+  html:not(.srok) .vaHero .vaBtns a span{display:inline-block;text-wrap:balance}
+  html:not(.srok) .vaHero .vaBtns .offer-note{font-size:clamp(10px,2.9vw,13px)}
+  .vaHero .vaWrap .vaBtns{z-index:3}
+  .vaHero .vaSub,.vaHero .vaSupport{position:relative}
+  .reel-caption strong{font-size:clamp(13px,3.72vw,19px)}
+  .cut-number{font-variant-numeric:tabular-nums}
+  .support-reel .film-stage:focus-visible {outline-offset:-20px}
+}
+@media(max-height:780px) and (max-width:760px){
+  .vaHero .system-name{margin-top:7px}
+  html:not(.srok) .vaHero .vaBtns a{min-height:45px;padding-block:7px;font-size:12px}
+  html:not(.srok) .vaHero .vaBtns{row-gap:5px}
+  html:not(.srok) .vaHero .vaBtns .offer-note{font-size:10px}
+  .vaHero .reel-panel{margin-top:-6%;grid-template-rows:44px 15px}
+  html:not(.srok) .typefirst .vaHero .vaSub{margin-top:12px}
+  html:not(.srok) .typefirst .vaHero .support-reel{margin-top:5px}
+}
+@media(max-height:635px) and (max-width:760px){
+  html:not(.srok) .vaHero .vaBtns a {min-height:44px;font-size:11.5px}
+  .vaHero .reel-panel{margin-top:-8%}
+  .vaHero .reel-caption strong{font-size:13px}
+}
+@media (min-width:550px) and (max-width:960px) and (orientation:portrait) {
+  html:not(.srok) .vaHero{--frame:min(92vw,53svh,665px)}
+  html:not(.srok) .vaHero .vaBtns .offer-note {font-size:12.5px}
+  html:not(.srok) .vaHero .vaBtns a {font-size:15px}
+  .vaHero .reel-panel{margin-top:-2%}
+}
+
+.cta-detail {display:none}
+@media (max-width:760px), (min-width:761px) and (max-width:960px) and (orientation:portrait){
+  .vaHero .reel-panel{grid-template-rows:44px 18px}
+  .vaHero .reel-strip:not([hidden]){margin:-1px -3px 0}
+  .reel-go{padding:0 3px;display:grid;align-items:center}
+  .reel-go i{pointer-events:none}
+  .vaHero .reel-strip {width:auto;align-self:center}
+  .vaHero .reel-switch {z-index:3}
+  .reel-strip .reel-go:last-of-type{margin-right:0}
+  html:not(.srok) .vaHero .vaBtns {display:flex;flex-direction:column;align-items:stretch;gap:9px}
+  html:not(.srok) .vaHero .vaBtns .btn-primary,html:not(.srok) .vaHero .vaBtns .btn-secondary{flex:none;min-height:56px;width:100%;justify-content:space-between;align-items:center;padding:9px 17px;text-align:left;font-size:clamp(14px,3.54vw,16px)}
+  html:not(.srok) .vaHero .vaBtns svg,html:not(.srok) .vaHero .vaBtns .btn-primary svg{display:block;width:21px;height:21px;order:1}
+  html:not(.srok) .vaHero .vaBtns a span {text-wrap:pretty}
+  html:not(.srok) .vaHero .vaBtns .cta-pair{display:flex;flex-direction:column;gap:3px}
+  html:not(.srok) .vaHero .vaBtns .cta-pair .cta-detail {display:block;font:500 clamp(11px,2.79vw,13px)/1.2 Montserrat,sans-serif;letter-spacing:0;color:#363941}
+  html:not(.srok) .vaHero .vaBtns .btn-secondary .cta-pair .cta-detail{color:#c3c4cd}
+  html:not(.srok) .vaHero .vaBtns .offer-note {display:none}
+  html:not(.srok) .vaHero .vaWrap .vaBtns a:active{transform:scale(.987)}
+  .vaHero .reel-panel {width:min(var(--phoneWidth),520px)}
+  .vaHero .reel-caption{align-self:center}
+  html:not(.srok) .typefirst .vaHero .vaSub{margin-top:16px}
+  .vaHero .reel-switch:before{inset:5px}
+  .vaHero .reel-caption strong {text-wrap:balance;line-height:1.16}
+  .vaHero .support-reel :is(video, noscript img){--v-mask:linear-gradient(to bottom,transparent 1%,black 21%,black 71%,#0002 81%,transparent 87%)}
+  .typefirst .vaHero .support-reel :is(video, noscript img){--v-mask:linear-gradient(to bottom,transparent 15%,#0002 18%,#000d 24%,black 29%,black 72%,#0003 82%,transparent 90%)}
+  .typefirst .vaHero .system-name{position:relative;z-index:2}
+  .vaHero .film-stage {touch-action:pan-y pinch-zoom}
+  .vaHero .vaWrap .system-name{position:relative;z-index:3}
+}
+@media(max-height:780px) and (max-width:760px){
+  html:not(.srok) .vaHero{--frame:min(100vw,44svh);padding-bottom:12px;padding-top:61px}
+  html:not(.srok) .vaHero .vaBtns {gap:6px}
+  html:not(.srok) .vaHero .vaBtns .btn-primary,html:not(.srok) .vaHero .vaBtns .btn-secondary {min-height:46px;padding:6px 15px;font-size:13px}
+  html:not(.srok) .vaHero .vaBtns .cta-pair {gap:2px}
+  html:not(.srok) .vaHero .vaBtns .cta-pair .cta-detail {font-size:10.5px}
+  .vaHero .reel-panel{grid-template-rows:44px 12px;margin-top:-3%}
+  html:not(.srok) .typefirst .vaHero .vaSub{margin-top:12px}
+  html:not(.srok) .vaHero .vaBtns{margin-top:13px}
+}
+@media(max-height:635px) and (max-width:760px){
+  html:not(.srok) .vaHero{--frame:min(96vw,35svh);padding-top:56px;padding-bottom:6px}
+  html:not(.srok) .vaHero .vaBtns {margin-top:9px;gap:5px}
+  html:not(.srok) .typefirst .vaHero .vaSub{margin-top:9px}
+  html:not(.srok) .vaHero .vaBtns .btn-primary,html:not(.srok) .vaHero .vaBtns .btn-secondary {min-height:44px;padding:5px 13px;font-size:12.5px}
+  .vaHero .reel-panel{grid-template-rows:44px 8px;margin-top:-6%}
+  .vaHero .system-name {margin-top:0}
+  html:not(.srok) .typefirst .vaHero .support-reel{margin-top:0}
+}
+@media(max-width:760px) and (orientation:landscape) {
+  html:not(.srok) .vaHero {--frame:min(55vw,315px)}
+  html:not(.srok) .vaHero h1.vaTitle{font-size:42px}
+}
+
+@media (min-width:400px) and (max-width:760px) and (min-height:781px) and (max-height:879px){
+  html:not(.srok) .vaHero{--frame:min(100vw,47svh);padding:67px 0 16px}
+  html:not(.srok) .vaHero h1.vaTitle{font-size:min(10.8vw,46px)}
+  html:not(.srok) .vaHero .vaSub,html:not(.srok) .vaHero .vaSupport{font-size:14.5px}
+  html:not(.srok) .vaHero .vaBtns {gap:7px;margin-top:16px}
+  html:not(.srok) .vaHero .vaBtns .btn-primary,html:not(.srok) .vaHero .vaBtns .btn-secondary{min-height:52px;padding-block:7px}
+}
+@media(min-width:420px) and (max-width:760px) and (min-height:635px) and (max-height:685px){
+  html:not(.srok) .vaHero{--frame:41svh}
+  html:not(.srok) .vaHero .vaSub,html:not(.srok) .vaHero .vaSupport{font-size:13px}
+}
+@media(min-width:550px) and (max-width:760px) and (min-height:880px) and (max-height:980px){
+  html:not(.srok) .vaHero{--frame:48svh}
+  html:not(.srok) .vaHero .vaSub,html:not(.srok) .vaHero .vaSupport{font-size:16px}
+  html:not(.srok) .vaHero h1.vaTitle{font-size:55px}
+}
+@media (max-width:760px), (min-width:761px) and (max-width:960px) and (orientation:portrait){
+  .support-reel .reel-switch:focus-visible {outline-offset:-1px;border-radius:50%}
+  .support-reel .reel-go:focus-visible {outline-offset:-6px}
+  .support-reel .reel-caption[aria-hidden=true] {visibility:hidden}
+}
+
+/* Follow the same type scale and spacing on the linked example. */
+.support360 .feedback-labels span:nth-child(2){padding-left:0;text-align:right}
+.support360 .support360-invite .btn-primary{display:inline-flex;min-height:54px;gap:11px;font-size:15px;letter-spacing:-.014em;text-transform:none;padding-inline:24px;line-height:1.25;font-weight:600;align-items:center}
+.support360-invite .btn-arrow{width:19px;height:19px}
+.support360-invite .btn-primary:before{animation:none}
+.support360 h2 em{margin-left:0;font-size:1.06em}
+.support360 .feedback-example p {font-size:clamp(14px,1.12vw,16px)}
+.support360-review figcaption a {padding-block:12px}
+@media(min-width:1200px){
+  .support360{padding:53px 0 42px;row-gap:25px;align-content:center;min-height:100svh}
+  .support360 .support360-steps li{padding-block:14px 15px}
+  .support360 .support360-steps li:before{top:11px}
+  .support360 .support360-steps li:last-child{padding-bottom:0}
+  .support360 .support360-steps p,.feedback-example p{line-height:1.53}
+  .support360 .feedback-example{margin-top:22px}
+  .support360 .section-label{margin-bottom:20px}
+  .support360 h2{font-size:clamp(48px,4.2vw,58px)}
+}
+@media(min-width:761px) and (max-width:900px) and (orientation:portrait){
+  .support360{width:min(calc(100vw - 50px),525px)}
+}
+@media(max-width:760px){.support360{width:min(calc(100vw - clamp(16px,5.4vw,25px)*2),525px)}.support360 .support360-invite .btn-primary{font-size:14px}}
+nav .nav-logo {color:#eef0f5;-webkit-text-fill-color:currentColor;background:none}
+.vaHero {overflow:clip}
+.vaHero .film-stage video{isolation:auto}
+
+.support360-review figcaption a{display:inline-flex;align-items:center;min-height:44px}
+@media(min-width:1200px){.support360{scroll-margin-top:44px}}

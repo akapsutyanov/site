@@ -95,19 +95,40 @@ html:not(.srok) .vaHero .vaSub { max-width:min(535px,62vw) }
 .srok .vaSupport { display:none }
 .support360 {
   width:min(90%,1180px); margin:auto; padding:clamp(56px,7vw,100px) 0;
-  display:grid; grid-template-columns:40% 1fr; column-gap:7%;
-  grid-template-areas:"intro steps" "invite steps"; grid-template-rows:auto 1fr;
+  display:grid; grid-template-columns:44% 1fr; column-gap:7%;
+  grid-template-areas:"intro steps" "invite review"; align-items:start; row-gap:32px;
 }
 .support360-intro { grid-area:intro }
 .support360 .section-label { margin-bottom:28px }
-.support360 h2 { font:400 clamp(42px,4.7vw,67px)/.98 'Cormorant Garamond',serif; letter-spacing:-.04em }
+.support360 h2 { font:400 clamp(42px,4.5vw,63px)/.98 'Cormorant Garamond',serif; letter-spacing:-.04em }
 .support360 h2 em {
   display:block; position:relative; width:2.55em; margin:.05em 0 .11em -.12em;
-  font-size:1.95em; line-height:1.19; text-align:center; letter-spacing:-.06em;
+  font-size:1.5em; line-height:1.19; text-align:center; letter-spacing:-.06em;
   color:var(--ink); background:var(--chrome-shine); background-clip:text; -webkit-background-clip:text; -webkit-text-fill-color:transparent;
 }
 .support360 h2 svg { position:absolute; inset:.12em 0 auto; width:100%; pointer-events:none; color:var(--c2) }
-.support360-intro p { font-size:clamp(16px,1.3vw,19px); line-height:1.6; max-width:38ch; color:#d5d5d8; text-wrap:pretty }
+.vaSupport b { color:#eee; font-weight:600 }
+.feedback-example { margin-top:30px }
+.feedback-example figcaption { color:var(--ink2); font:500 10px/1.5 Montserrat,sans-serif; text-transform:uppercase; letter-spacing:.16em }
+.feedback-example h3 { margin:8px 0 10px; font:500 clamp(20px,1.58vw,24px)/1.25 Montserrat,sans-serif; letter-spacing:-.03em; text-wrap:balance }
+.feedback-example p { font-size:clamp(14px,1.05vw,16px); line-height:1.65; color:var(--ink2); text-wrap:pretty }
+.feedback-labels { display:grid; grid-template-columns:1fr 1fr; margin:21px 0 8px; color:var(--ink2); font:500 12px/1.5 Montserrat,sans-serif }
+.feedback-labels span:nth-child(2) { padding-left:10px }
+.feedback-example video { display:block; width:100%; height:auto; aspect-ratio:32/9; border-radius:8px; background:#101012 }
+.feedback-example video:not([controls]) { cursor:pointer }
+.feedback-play:not([hidden]) {
+  display:flex; align-items:center; gap:9px; width:100%; min-height:46px;
+  background:none; color:var(--ink); font:500 13px/1.45 Montserrat,sans-serif;
+  border:none; border-bottom:1px solid var(--edge); cursor:pointer; padding:0;
+}
+.feedback-play svg { width:13px; height:13px }
+.feedback-play small { color:var(--ink2); margin-left:auto; font-size:12px }
+.feedback-play:hover span { text-decoration:underline; text-underline-offset:4px }
+.support360-review { grid-area:review; border-left:1px solid #67676b; padding-left:20px; align-self:center }
+.support360-review blockquote { font:italic 400 clamp(21px,1.7vw,25px)/1.18 'Cormorant Garamond',serif; color:var(--ink) }
+.support360-review figcaption { margin-top:10px; font-size:12px; line-height:1.6; color:var(--ink2) }
+.support360-review a { color:inherit; text-underline-offset:3px; text-decoration:underline }
+.support360-review a:hover { color:white }
 .support360-steps { grid-area:steps; list-style:none; counter-reset:milestone; align-self:start }
 .support360-steps li { position:relative; padding:22px 0 24px clamp(46px,4.5vw,68px); counter-increment:milestone; border-top:1px solid var(--edge) }
 .support360-steps li::before {
@@ -117,15 +138,15 @@ html:not(.srok) .vaHero .vaSub { max-width:min(535px,62vw) }
 .support360-steps li:last-child { padding-bottom:0 }
 .support360-steps h3 { font:500 clamp(17px,1.42vw,21px)/1.35 Montserrat,sans-serif; letter-spacing:-.025em; text-wrap:balance }
 .support360-steps p { margin-top:9px; font-size:clamp(14px,1.05vw,16px); line-height:1.65; color:var(--ink2); text-wrap:pretty }
-.support360-invite { grid-area:invite; margin-top:30px; width:fit-content; text-align:center; align-self:start }
+.support360-invite { grid-area:invite; width:fit-content; text-align:center; align-self:start }
 .support360-invite .btn-primary { min-height:50px; border-radius:9px; background:var(--chrome-grad); color:#101011; font-size:11px; padding:16px 24px; letter-spacing:.04em; justify-content:center }
 .support360-invite p { margin-top:12px; color:var(--ink2); font-size:12px; line-height:1.5 }
 @media(max-width:900px) {
-  .support360 { width:min(calc(100% - 44px),640px); grid-template-columns:1fr; grid-template-areas:"intro" "steps" "invite"; grid-template-rows:auto; row-gap:30px }
+  .support360 { width:min(calc(100% - 44px),640px); grid-template-columns:1fr; grid-template-areas:"intro" "steps" "review" "invite"; grid-template-rows:auto; row-gap:30px }
   .support360 .section-label { margin-bottom:20px }
   .support360 h2 { font-size:clamp(37px,11vw,56px) }
-  .support360 h2 em { font-size:1.75em }
-  .support360-intro p { max-width:52ch }
+  .support360 h2 em { font-size:1.45em }
+  .feedback-example { margin-top:24px }
   .support360-invite { margin-top:0 }
   .vaHero .vaBtns a { padding-inline:14px }
 }

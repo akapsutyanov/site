@@ -50,17 +50,17 @@
   const source = dialog.querySelector('.media-dialog-source');
   let previousOverflow = '';
   document.addEventListener('click', event => {
-    const link = event.target.closest('a.media-launch, a.student-photo');
+    const link = event.target.closest('a.media-launch, a.student-photo, a[data-gallery-photo]');
     if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    const photo = link.classList.contains('student-photo');
+    const photo = !link.classList.contains('media-launch');
     dialog.classList.toggle('is-photo', photo);
     dialog.classList.toggle('is-portrait', !photo && link.dataset.portrait === 'true');
     title.textContent = link.getAttribute('aria-label');
     stage.replaceChildren();
     if (photo) {
       const img = document.createElement('img');
-      img.src = link.href; img.alt = link.querySelector('img').alt;
+      img.src = link.href; img.alt = link.querySelector('img')?.alt || title.textContent;
       stage.append(img);
       source.hidden = true;
     } else {
