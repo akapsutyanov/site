@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T13:10:38Z",
+ "updated": "2026-12-20T13:44:35Z",
  "count": 180,
  "items": [
+  {
+   "id": "hh/140817585",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Разработчик-оператор ИИ-агентов (PHP+Go)\n🏢 Форвард-Транс · Москва",
+   "link": "https://hh.ru/vacancy/140817585?tech_source=api",
+   "date": "2026-12-20T16:15:05+0300"
+  },
   {
    "id": "hh/140620682",
    "source": "hh",
@@ -553,14 +561,6 @@
    "text": "Senior Sales Operations Manager / Эксперт по рекомпозиции системы продаж через ИИ\n🏢 BGS Group · Санкт-Петербург",
    "link": "https://hh.ru/vacancy/140712213?tech_source=api",
    "date": "2026-12-18T16:48:48+0300"
-  },
-  {
-   "id": "hh/140712014",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Бизнес-архитектор по ИИ\n🏢 Северсталь · Москва",
-   "link": "https://hh.ru/vacancy/140712014?tech_source=api",
-   "date": "2026-12-18T16:46:27+0300"
   },
   {
    "id": "comeinreels/1898",
