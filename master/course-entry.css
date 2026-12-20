@@ -1,5 +1,6 @@
 .vaHero .vaBtns a { padding-inline:24px; font-size:11px; letter-spacing:.04em; }
-.vaHero .offer-note { max-width:490px; font-size:13px; text-wrap:pretty; }
+.vaHero .vaBtns { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:stretch; width:min(100%,550px) }
+.vaHero .vaBtns .offer-note { text-align:center; text-wrap:balance; margin:0; color:#c8c8cb; line-height:1.45 }
 .vaHero .vaSub { max-width:485px; text-wrap:pretty; }
 .vaHero .story-link { display:none }
 .srok .vaHero .story-link { display:inline-block; color:#e7e7e9; margin-top:17px; font-size:14px; text-decoration:underline; text-underline-offset:5px }
@@ -63,7 +64,7 @@ body .fit-list .no-item, body .footer-disclaimer { color:#a5a5aa; }
   .vaHero .vaTitle { text-wrap:balance; }
 }
 @media(max-width:700px) and (max-height:680px){
-  .vaHero { min-height:100svh; padding-top:168px; padding-bottom:30px; }
+  .vaHero { min-height:100svh; padding-top:144px; padding-bottom:30px; }
   .vaHero .workshop-marks { display:none; }
 }
 @media(min-width:701px) and (max-width:1120px) {
@@ -72,4 +73,69 @@ body .fit-list .no-item, body .footer-disclaimer { color:#a5a5aa; }
       linear-gradient(0deg,#060608,transparent 28%);
   }
   html:not(.srok) .vaHero .vaSub, html:not(.srok) .vaHero .offer-note { max-width:min(465px,59vw); color:#e4e4e6; }
+}
+
+/* Мастерская и сопровождение в Мастер-группе */
+@media(min-width:1121px) {
+  html:not(.srok) .metal-backdrop::after {
+    background:linear-gradient(90deg,#060608 0%,#060608e8 27%,#060608a8 50%,transparent 73%),
+      linear-gradient(0deg,#060608,#06060880 11%,transparent 36%);
+  }
+}
+html:not(.srok) .vaHero h1.vaTitle { font-size:clamp(50px,5.25vw,75px); max-width:100%; text-wrap:balance }
+html:not(.srok) .vaHero .vaSub { max-width:min(535px,62vw) }
+.vaHero .vaSupport {
+  max-width:min(510px,60vw); margin-top:14px; color:var(--ink2);
+  font-size:clamp(14px,1.08vw,16px); line-height:1.6; text-wrap:pretty;
+}
+.vaSupport a { display:block; font-size:1.05em; font-weight:600; margin-bottom:5px; width:fit-content }
+.vaSupport a span { display:inline-block; margin-left:.3em }
+.vaSupport a,.plan-role a { color:var(--ink); text-decoration:underline; text-decoration-color:#ffffff6b; text-underline-offset:4px }
+.vaSupport a:hover,.plan-role a:hover { color:white; text-decoration-color:white }
+.srok .vaSupport { display:none }
+.support360 {
+  width:min(90%,1180px); margin:auto; padding:clamp(56px,7vw,100px) 0;
+  display:grid; grid-template-columns:40% 1fr; column-gap:7%;
+  grid-template-areas:"intro steps" "invite steps"; grid-template-rows:auto 1fr;
+}
+.support360-intro { grid-area:intro }
+.support360 .section-label { margin-bottom:28px }
+.support360 h2 { font:400 clamp(42px,4.7vw,67px)/.98 'Cormorant Garamond',serif; letter-spacing:-.04em }
+.support360 h2 em {
+  display:block; position:relative; width:2.55em; margin:.05em 0 .11em -.12em;
+  font-size:1.95em; line-height:1.19; text-align:center; letter-spacing:-.06em;
+  color:var(--ink); background:var(--chrome-shine); background-clip:text; -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+}
+.support360 h2 svg { position:absolute; inset:.12em 0 auto; width:100%; pointer-events:none; color:var(--c2) }
+.support360-intro p { font-size:clamp(16px,1.3vw,19px); line-height:1.6; max-width:38ch; color:#d5d5d8; text-wrap:pretty }
+.support360-steps { grid-area:steps; list-style:none; counter-reset:milestone; align-self:start }
+.support360-steps li { position:relative; padding:22px 0 24px clamp(46px,4.5vw,68px); counter-increment:milestone; border-top:1px solid var(--edge) }
+.support360-steps li::before {
+  content:counter(milestone,decimal-leading-zero); position:absolute; left:0; top:19px;
+  color:var(--ink3); font:italic 400 30px/1 'Cormorant Garamond',serif;
+}
+.support360-steps li:last-child { padding-bottom:0 }
+.support360-steps h3 { font:500 clamp(17px,1.42vw,21px)/1.35 Montserrat,sans-serif; letter-spacing:-.025em; text-wrap:balance }
+.support360-steps p { margin-top:9px; font-size:clamp(14px,1.05vw,16px); line-height:1.65; color:var(--ink2); text-wrap:pretty }
+.support360-invite { grid-area:invite; margin-top:30px; width:fit-content; text-align:center; align-self:start }
+.support360-invite .btn-primary { min-height:50px; border-radius:9px; background:var(--chrome-grad); color:#101011; font-size:11px; padding:16px 24px; letter-spacing:.04em; justify-content:center }
+.support360-invite p { margin-top:12px; color:var(--ink2); font-size:12px; line-height:1.5 }
+@media(max-width:900px) {
+  .support360 { width:min(calc(100% - 44px),640px); grid-template-columns:1fr; grid-template-areas:"intro" "steps" "invite"; grid-template-rows:auto; row-gap:30px }
+  .support360 .section-label { margin-bottom:20px }
+  .support360 h2 { font-size:clamp(37px,11vw,56px) }
+  .support360 h2 em { font-size:1.75em }
+  .support360-intro p { max-width:52ch }
+  .support360-invite { margin-top:0 }
+  .vaHero .vaBtns a { padding-inline:14px }
+}
+@media(max-width:700px) {
+  html:not(.srok) .vaHero h1.vaTitle { font-size:clamp(30px,9.3vw,51px) }
+  html:not(.srok) .vaHero .vaSub, .vaHero .vaSupport { max-width:100%; font-size:14px; line-height:1.5 }
+  .vaHero .vaSupport { margin-top:14px }
+  .vaHero .vaBtns a { padding-inline:7px; font-size:clamp(9px,2.52vw,11px) }
+  .vaHero .vaBtns .offer-note { font-size:clamp(10px,2.9vw,12px) }
+  .support360-steps li { padding:19px 0 20px 36px }
+  .support360-steps li::before { top:18px; font-size:24px }
+  .support360-invite, .support360-invite .btn-primary { width:100% }
 }

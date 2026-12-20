@@ -70,14 +70,14 @@ let sending = false;
 const sourceTags = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']
   .map(k => params.get(k)).filter(Boolean);
 const placement = params.get('entry');
-const entry = ['hero','pricing','floatingCta','excursion','cabinet','contact','anketa_intro'].includes(placement) ? placement : '';
+const entry = ['hero','outcomes','pricing','floatingCta','excursion','cabinet','contact','anketa_intro'].includes(placement) ? placement : '';
 function record(goal, fields) {
   window.courseGoal?.(goal, { route: kind(), entry: entry || 'other', ...fields });
 }
 function hideError(id) { get(id)?.classList.remove('show'); }
 function showError(id) { get(id)?.classList.add('show'); }
 function label() {
-  btn.textContent = isTour() ? 'Оставить заявку на экскурсию' : 'Отправить анкету →';
+  btn.textContent = isTour() ? 'Записаться на разбор' : 'Отправить анкету →';
 }
 
 function showSuccess(payload) {
@@ -86,7 +86,7 @@ function showSuccess(payload) {
   document.querySelector('.form-header').hidden = true;
   if (isTour()) {
     get('tourOffer').hidden = true;
-    get('okTitle').textContent = 'Заявка на экскурсию отправлена';
+    get('okTitle').textContent = 'Заявка на разбор отправлена';
     const otherTime = payload.slot === 'Договориться в Telegram';
     get('slotSummary').textContent = otherTime ? 'Подберём время в переписке.' : 'Желаемое время — ' + payload.slot + '.';
     const chatTime = otherTime ? 'Другое время — напишу, договоримся' : payload.slot.replace(/ \d{4},/, ',');

@@ -412,17 +412,17 @@ body {
       <div><dt>Полная программа</dt><dd>от 29&nbsp;990&nbsp;₽</dd></div>
     </dl>
     <a class="course-link" href="/master/" data-course-link data-goal="anketa_site" data-position="intro" target="_blank" rel="noopener">Посмотреть программу на сайте <span aria-hidden="true">↗</span></a>
-    <p class="form-gift">После анкеты получишь приглашение в закрытый Telegram-канал <strong>«За&nbsp;кадром»</strong> и сможешь выбрать время бесплатной экскурсии по обучению.</p>
-    <p class="tour-shortcut"><a href="/anketa/?from=excursion&amp;utm_source=anketa_intro" data-position="anketa_intro" target="_blank" rel="noopener">Сразу записаться на экскурсию</a> · 25 минут</p>
+    <p class="form-gift">После анкеты получишь приглашение в закрытый Telegram-канал <strong>«За&nbsp;кадром»</strong> и сможешь записаться на бесплатный разбор твоего старта в ИИ.</p>
+    <p class="tour-shortcut"><a href="/anketa/?from=excursion&amp;utm_source=anketa_intro" data-position="anketa_intro" target="_blank" rel="noopener">Сразу записаться на разбор</a> · 25 минут</p>
   </section>
   <script>
   (function() {
     var from = new URLSearchParams(location.search).get('from') || '';
     if (from === 'excursion') {
-      document.title = 'Бесплатная экскурсия по обучению | AI — Новый уровень';
-      document.querySelector('.form-title').textContent = 'Когда тебе удобно?';
-      document.querySelector('.form-sub').textContent = 'За 25 минут покажу кабинет и пример урока. Время встречи подтвержу в Telegram.';
-      document.querySelector('.form-eyebrow').innerHTML = '<div class="eyebrow-dot"></div> Бесплатная экскурсия с Александром';
+      document.title = 'Бесплатный разбор твоего старта в ИИ | AI — Новый уровень';
+      document.querySelector('.form-title').textContent = 'Разберём твой старт в ИИ';
+      document.querySelector('.form-sub').textContent = 'За 25 минут выберем направление и идею для первой работы. Покажу, как устроена мастерская. Время встречи подтвержу в Telegram.';
+      document.querySelector('.form-eyebrow').innerHTML = '<div class="eyebrow-dot"></div> Бесплатный разбор с Александром';
     } else if (from === 'bonus') {
       document.querySelector('.form-eyebrow').innerHTML = '<div class="eyebrow-dot"></div> Предзапись на обучение';
     }
@@ -534,7 +534,7 @@ body {
     <h2 class="success-title" id="okTitle">Спасибо за <span class="gold-text">ответы!</span></h2>
     <div id="excursionConfirmation" hidden>
       <p class="success-sub" id="slotSummary"></p>
-      <p class="success-sub">Я свяжусь с тобой в Telegram. Можно написать мне сразу — сообщение уже готово.</p>
+      <p class="success-sub">На встрече разберём твой старт в ИИ и проведём экскурсию по мастерской. Я свяжусь с тобой в Telegram. Можно написать мне сразу — сообщение уже готово.</p>
       <a class="tg-btn" id="tgBtn" data-goal="excursion_telegram" href="https://t.me/newhndrx" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
         Написать Александру
@@ -546,9 +546,9 @@ body {
       <a class="tg-btn" id="communityInvite" data-goal="community_click" href="https://t.me/+OTZs0pFRdZ1mZGRi" target="_blank" rel="noopener noreferrer">Вступить в «За&nbsp;кадром»</a>
     </div>
     <div class="tour-offer training-only" id="tourOffer">
-      <h3>Хочешь посмотреть урок?</h3>
-      <p class="success-sub">За 25 минут покажу кабинет ученика, открою урок и подскажу, с какого задания начать. Созвон бесплатный.</p>
-      <button id="offerTour" type="button" class="btn-submit" aria-expanded="false" aria-controls="followup">Выбрать время экскурсии</button>
+      <h3>Хочешь разобрать свой старт в ИИ?</h3>
+      <p class="success-sub">За 25 минут вместе выберем направление и идею для первой работы. Покажу мастерскую изнутри. Разбор бесплатный.</p>
+      <button id="offerTour" type="button" class="btn-submit" aria-expanded="false" aria-controls="followup">Выбрать время разбора</button>
       <div id="followup" hidden></div>
       <p class="same-contact">Имя и Telegram уже есть в анкете.</p>
     </div>
@@ -564,6 +564,6 @@ body {
 
 <script src="/assets/course-actions.js?v=1214" defer></script>
 <script src="/assets/lead-ping.js?v=1214" defer></script>
-<script src="/assets/anketa-flow.js?v=1214" defer></script>
+<script src="/assets/anketa-flow.js?v=360-1" defer></script>
 </body>
 </html>
