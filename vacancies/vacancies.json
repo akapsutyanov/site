@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T09:50:11Z",
+ "updated": "2026-12-21T10:32:02Z",
  "count": 166,
  "items": [
+  {
+   "id": "hh/140887132",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI-дизайнер (создание видеороликов с помощью нейросетей)\n🏢 C. S. · Санкт-Петербург",
+   "link": "https://hh.ru/vacancy/140887132?tech_source=api",
+   "date": "2026-12-21T12:59:07+0300"
+  },
   {
    "id": "hh/140883875",
    "source": "hh",
@@ -473,14 +481,6 @@
    "text": "Lead AI Creative Producer (видеокреативы и плееблы)\n🏢 Хайкор Геймз · Москва",
    "link": "https://hh.ru/vacancy/140571029?tech_source=api",
    "date": "2026-12-19T18:25:04+0300"
-  },
-  {
-   "id": "hh/140570981",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Motion Designer / AI Creative (рекламные креативы для игр)\n🏢 Хайкор Геймз · Москва",
-   "link": "https://hh.ru/vacancy/140570981?tech_source=api",
-   "date": "2026-12-19T18:20:57+0300"
   },
   {
    "id": "comeinlena/6771",
