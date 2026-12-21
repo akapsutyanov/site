@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T08:04:11Z",
+ "updated": "2026-12-21T08:38:27Z",
  "count": 166,
  "items": [
+  {
+   "id": "hh/140410743",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "ИИ - креатор (создание мультфильмов и анимационного контента)\n🏢 Лазерный Доктор · Санкт-Петербург",
+   "link": "https://hh.ru/vacancy/140410743?tech_source=api",
+   "date": "2026-12-21T11:15:28+0300"
+  },
   {
    "id": "hh/139277142",
    "source": "hh",
@@ -529,14 +537,6 @@
    "text": "Project Manager (разметка данных для обучения нейросетей)\n🏢 СБЕР · Псков",
    "link": "https://hh.ru/vacancy/139917575?tech_source=api",
    "date": "2026-12-19T13:43:45+0300"
-  },
-  {
-   "id": "hh/140547914",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI SEO/GEO-специалист\n🏢 Веб-Центр · Брянск",
-   "link": "https://hh.ru/vacancy/140547914?tech_source=api",
-   "date": "2026-12-19T12:39:17+0300"
   },
   {
    "id": "comeinlena/6769",
