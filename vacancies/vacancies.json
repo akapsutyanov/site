@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-20T23:48:15Z",
+ "updated": "2026-12-21T07:29:52Z",
  "count": 166,
  "items": [
+  {
+   "id": "hh/140865885",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Разработчик ИИ агентов\n🏢 СБЕР · Москва",
+   "link": "https://hh.ru/vacancy/140865885?tech_source=api",
+   "date": "2026-12-21T10:01:30+0300"
+  },
+  {
+   "id": "hh/140473913",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Al-тренер нейросети и операторов\n🏢 Квалитет Трейд · Нижний Новгород",
+   "link": "https://hh.ru/vacancy/140473913?tech_source=api",
+   "date": "2026-12-21T09:19:37+0300"
+  },
+  {
+   "id": "hh/140100657",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер по продажам курсов (ИИ/IT/мягкие навыки)\n🏢 xHuman Sales · Москва",
+   "link": "https://hh.ru/vacancy/140100657?tech_source=api",
+   "date": "2026-12-21T07:50:08+0300"
+  },
   {
    "id": "hh/140660268",
    "source": "hh",
@@ -521,30 +545,6 @@
    "text": "Менеджер по B2B-продажам (SEO и AI-продвижение)\n🏢 King System AI · Москва",
    "link": "https://hh.ru/vacancy/140143208?tech_source=api",
    "date": "2026-12-19T10:00:59+0300"
-  },
-  {
-   "id": "hh/140536698",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI-инженер\n🏢 ЛОГИКА КОДА · Нижний Новгород",
-   "link": "https://hh.ru/vacancy/140536698?tech_source=api",
-   "date": "2026-12-19T09:46:39+0300"
-  },
-  {
-   "id": "hh/140141995",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по продажам обучения нейросетям (GPT/AI агенты/ПРОМТы)\n🏢 xHuman Sales · Ростов-на-Дону",
-   "link": "https://hh.ru/vacancy/140141995?tech_source=api",
-   "date": "2026-12-19T09:45:49+0300"
-  },
-  {
-   "id": "hh/140141509",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по продажам обучения нейросетям (AI / GPT / ПРОМТы)\n🏢 xHuman Sales · Москва",
-   "link": "https://hh.ru/vacancy/140141509?tech_source=api",
-   "date": "2026-12-19T09:39:57+0300"
   },
   {
    "id": "dnative_job/11728",
