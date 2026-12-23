@@ -1458,6 +1458,7 @@ section[id]{scroll-margin-top:120px}
 
 <link rel="stylesheet" href="/master/course-entry.css?v=360-4">
 <link rel="stylesheet" href="/master/reel360/reel.css?v=4">
+<link rel="stylesheet" href="/master/chroma/cinema.css">
 <script>
   (function () {
     const params = new URLSearchParams(location.search);
@@ -1524,30 +1525,24 @@ section[id]{scroll-margin-top:120px}
 <!-- плавающая кнопка (появляется при скролле) -->
 <a href="/anketa/?from=excursion&amp;utm_source=master_float" class="floating-cta" id="floatingCta">Разобрать мой старт в ИИ →</a>
 
-<!-- Сопровождение 360° · киноплёнка -->
+<!-- Сопровождение 360° · Кино -->
 <section class="vaHero" data-enter id="course">
-  <div class="wrap">
-  <div class="support-reel" data-visual>
-    <div class="film-stage" role="group" aria-roledescription="Киноплёнка" aria-label="Сопровождение 360°. От создания героя до трёх роликов для портфолио." tabindex="0" aria-describedby="reel-help">
-      <noscript><picture><source media="(max-width:760px), (max-width:960px) and (orientation:portrait)" srcset="/master/reel360/portrait.jpg"><img src="/master/reel360/poster.jpg" alt="Плёнка с кадрами работ вокруг знака 360°"></picture></noscript>
-      <video id="reel360" width="1560" height="900" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true" data-still="/master/reel360/poster.jpg" data-wide="/master/reel360/movie.mp4" data-square="/master/reel360/portrait.mp4" data-small="/master/reel360/portrait.jpg"></video>
-    </div>
-    <span id="reel-help" class="reel-sr">Потяни в сторону или нажми стрелку влево либо вправо, чтобы повернуть плёнку. Пробел ставит её на паузу.</span>
-    <div class="reel-panel">
-      <div aria-hidden="true" class="cut-number"><span class="reel-count">01</span><i></i>04</div>
-      <div class="reel-captions"><div class="reel-caption" aria-hidden="false"><strong>Создашь своего героя</strong><span>Покажем, как сохранить его внешность от сцены к сцене.</span></div><div class="reel-caption" aria-hidden="true"><strong>Оживишь сцену</strong><span>Вместе найдём кадры, которые замедляют сюжет.</span></div><div class="reel-caption" aria-hidden="true"><strong>Сделаешь рекламу по брифу</strong><span>Потренируешься на задаче от виртуального клиента.</span></div><div class="reel-caption" aria-hidden="true"><strong>Соберёшь портфолио</strong><span>Подготовишь три работы и предложение для клиента.</span></div></div>
-      <div class="reel-strip" hidden role="group" aria-label="Этапы работы">
-
-      <button type="button" class="reel-go" aria-current="true" aria-label="1. Создашь своего героя" aria-controls="reel360"><i></i></button>
-      <button type="button" class="reel-go" aria-current="false" aria-label="2. Оживишь сцену" aria-controls="reel360"><i></i></button>
-      <button type="button" class="reel-go" aria-current="false" aria-label="3. Сделаешь рекламу по брифу" aria-controls="reel360"><i></i></button>
-      <button type="button" class="reel-go" aria-current="false" aria-label="4. Соберёшь портфолио" aria-controls="reel360"><i></i></button>
-
-      </div>
-      <button class="reel-switch is-paused" aria-label="Запустить вращение" title="Запустить вращение" aria-controls="reel360" type="button" hidden>
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="stop-bars" d="M6 4h4v16H6zm8 0h4v16h-4z"/><path class="play-arrow" d="M7 4 20 12 7 20z"/></svg>
-    </button></div>
+  <div class="chroma-backfilm" aria-hidden="true">
+    <video id="chromaBackground" muted loop playsinline disablepictureinpicture preload="none"
+           poster="/master/chroma/story.jpg" data-wide="/master/chroma/story-wide.mp4" data-phone="/master/chroma/story-phone.mp4"></video>
   </div>
+  <div class="wrap">
+    <div class="chroma-movie-action">
+      <a class="chroma-watch chroma-cue" id="chromaOpen" href="/master/chroma/film.mp4" aria-label="Смотреть трейлер со звуком, 1 минута 58 секунд">
+        <span class="chroma-playglass"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 4.82C6.6 3.57 7.95 2.8 9 3.48l11.18 7.17c1 .64 1 2.06 0 2.70L9 20.52c-1.05.68-2.4-.09-2.4-1.34Z"/></svg></span>
+        <span class="chroma-listen">Смотреть трейлер</span>
+        <span class="chroma-duration">01:58</span>
+      </a>
+      <button type="button" class="chroma-freeze off" aria-controls="chromaBackground" aria-label="Запустить фон" hidden>
+        <svg class="chroma-bars" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+        <svg class="chroma-tri" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.2 7.3A8.6 8.6 0 1 0 20.6 13h-2.2a6.4 6.4 0 1 1-1.1-4.1L14 12h8V4z"/></svg>
+      </button>
+    </div>
 
   <div class="vaWrap hero-text">
     <a class="system-name" href="#outcomes" data-goal="support_360_click" data-position="hero">
@@ -2811,7 +2806,23 @@ document.querySelectorAll('.module-header').forEach(function(header) {
 <script src="/assets/course-actions.js?v=1214" defer></script>
 <script src="/master/feedback-example.js?v=1" defer></script>
 <script src="/assets/lead-ping.js?v=1214" defer></script>
-<script src="/master/reel360/reel.js?v=4" defer></script>
+<dialog id="chromaCinema" aria-labelledby="chromaTitle">
+  <div class="chroma-player">
+    <div class="chroma-head">
+      <div id="chromaTitle">AI — Новый Уровень <span>Трейлер · 01:58</span></div>
+      <button type="button" class="chroma-close" autofocus aria-label="Закрыть трейлер">
+        <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <video controls playsinline preload="none" width="1920" height="1080" aria-label="Трейлер AI — Новый Уровень"></video>
+    <div class="chroma-end" hidden>
+      <button type="button">Смотреть ещё раз</button>
+      <a href="/anketa/?from=excursion&amp;utm_source=master_hero" data-position="trailer_end" target="_blank" rel="noopener">Разобрать мой старт в ИИ ↗</a>
+    </div>
+    <a class="chroma-fallback" href="/master/chroma/film.mp4" hidden>Открыть файл трейлера</a>
+  </div>
+</dialog>
+<script src="/master/chroma/cinema.js" defer></script>
 <script>
 document.querySelectorAll('#program .module-card').forEach(card => {
  const header = card.querySelector('.module-header');

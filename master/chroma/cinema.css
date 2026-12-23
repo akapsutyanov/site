@@ -1,0 +1,77 @@
+/* Сопровождение 360° — фоновый монтаж */
+.chroma-watch,.chroma-freeze {display:flex;align-items:center;color:#fff;cursor:pointer;background:none;border:0;text-align:left;padding:0;isolation:isolate;line-height:1;font-family:Montserrat,sans-serif}
+.chroma-watch .chroma-listen {font-size:clamp(14px,1.14vw,17px);font-weight:550;letter-spacing:-.02em;line-height:1.35}
+.chroma-watch .chroma-duration{font-size:12px;letter-spacing:.045em;font-weight:450;color:#e3e5ee;font-variant-numeric:tabular-nums}
+.chroma-playglass,.chroma-freeze{display:grid;place-items:center;border-radius:50%;border:1px solid #ffffff85;box-shadow:inset 0 1px 5px #ffffff18,0 6px 24px #02050833;background:linear-gradient(130deg,#ffffff32,#ffffff06),#0b11185e;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:color .25s,background-color .25s,border-color .25s,transform .28s}
+.chroma-playglass{width:clamp(52px,4.6vw,72px);aspect-ratio:1}
+.chroma-playglass svg,.chroma-freeze svg{width:35%;height:auto;display:block}
+.chroma-watch:hover .chroma-playglass,.chroma-freeze:hover,.chroma-watch:focus-visible .chroma-playglass{color:#090c11;background-color:white;transform:scale(1.055)}
+.chroma-freeze{width:42px;height:42px;border-color:#fff5}
+.chroma-freeze .chroma-tri,.chroma-freeze.off .chroma-bars{display:none}
+.chroma-freeze.off .chroma-tri{display:block}
+html:not(.srok) body.typefirst .vaHero{background:#050609}
+html:not(.srok) .vaHero::before,html:not(.srok) .vaHero::after{display:none}
+html:not(.srok) body .vaHero .vaWrap:before{display:none}
+html:not(.srok) .vaHero .wrap{z-index:2}
+.chroma-backfilm{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.chroma-backfilm video{display:block;position:absolute;left:28%;top:4%;width:89%;max-width:none;height:96%;object-fit:cover;object-position:50% 38%}
+.chroma-backfilm:after{position:absolute;content:"";inset:0;background:
+linear-gradient(90deg,#050609 0%,#050609 28.1%,rgba(5,6,9,.92) 35%,rgba(5,6,9,.65) 45%,rgba(5,6,9,.16) 58%,transparent 72%),
+linear-gradient(180deg,#050609 4%,rgba(5,6,9,.49) 13%,transparent 32%,transparent 59%,rgba(5,6,9,.48) 78%,#050609 102%)}
+.chroma-movie-action{display:flex;align-items:center;justify-content:space-between;align-self:end;grid-area:1/2;width:min(78%,465px);justify-self:end;padding:0 12px 9px 0;z-index:3;gap:14px}
+.chroma-cue{display:grid;grid-template-columns:auto auto;grid-template-rows:1fr 1fr;gap:0 17px;text-shadow:0 2px 6px #0005}
+.chroma-cue .chroma-playglass{grid-row:span 2}
+.chroma-cue .chroma-listen{align-self:end;margin-bottom:2px}
+.chroma-cue .chroma-duration{align-self:start;margin-top:4px}
+@media(min-width:761px) and (max-width:1100px){
+  .chroma-movie-action{width:88%}
+}
+@media(max-width:760px),(min-width:761px) and (max-width:960px) and (orientation:portrait){
+  .chroma-movie-action{order:-3;width:100%;padding:0;height:var(--stillH);align-items:end;align-self:center;margin-bottom:7px}
+  html:not(.srok) body.typefirst .vaHero .wrap{margin:0 auto auto}
+  html:not(.srok) body.typefirst .vaHero{--stillH:clamp(155px,min(81vw,calc(100svh - 530px)),420px)}
+  .chroma-backfilm{height:calc(var(--stillH) + 171px)}
+  .chroma-backfilm video{width:100%;left:0;top:52px;height:calc(100% - 52px);object-position:50% 28%}
+  .chroma-backfilm:after{background:linear-gradient(180deg,#050609 0%,#050609 11%,#05060963 21%,transparent 34%,transparent 54%,#05060999 73%,#050609 96%)}
+  .chroma-cue{gap:0 11px}
+  .chroma-cue .chroma-playglass{width:45px}
+  .chroma-cue .chroma-listen{font-size:14px;margin-bottom:0}
+  .chroma-cue .chroma-duration{margin-top:3px;font-size:11px}
+  .chroma-freeze{width:39px;height:39px}
+  html:not(.srok) body.typefirst .vaHero .system-name{margin:4px 0 0}
+  .chroma-backfilm video{mask-image:linear-gradient(to bottom,transparent,#000 16%);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 16%)}
+}
+.chroma-freeze:hover{transform:none}
+.chroma-freeze .chroma-tri{width:44%}
+a.chroma-watch {text-decoration:none;color:#fff}
+#chromaCinema:not([open]), #chromaCinema [hidden], .chroma-freeze[hidden] {display:none!important}
+html:has(#chromaCinema[open]) {overflow:hidden}
+#chromaCinema {position:fixed;inset:0;background:transparent;color:#fff;border:0;margin:auto;padding:0;overflow:visible;max-height:100dvh;max-width:100vw;font:500 14px/1.35 Montserrat,sans-serif}
+#chromaCinema::backdrop {background:#020307f5;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.chroma-player {width:94vw;width:min(94vw,calc((100dvh - 138px)*1.77778),1680px);position:relative}
+.chroma-head,.chroma-end,#chromaTitle {display:flex;align-items:center}
+.chroma-head {position:absolute;bottom:100%;width:100%;justify-content:space-between;padding:0 0 12px;font-size:15px;letter-spacing:.01em}
+#chromaTitle {gap:16px}
+#chromaTitle span {color:#bac0ca;font-size:12px}
+#chromaCinema button {cursor:pointer;font:inherit;background:#101217;color:white;border:1px solid #ffffff45}
+#chromaCinema .chroma-close {padding:0;width:42px;height:42px;min-height:0;border-radius:50%;display:grid;place-items:center}
+#chromaCinema video {width:100%;height:auto;max-height:100dvh;display:block;object-fit:contain;aspect-ratio:16/9;background:#000;border-radius:10px}
+.chroma-end,.chroma-fallback {position:absolute;top:100%;left:0;right:0;text-align:center;padding-top:12px}
+.chroma-end {justify-content:center;gap:14px}
+.chroma-end a,.chroma-end button {padding:12px 15px;min-height:42px;line-height:1.22;border-radius:8px;white-space:normal;text-decoration:none}
+.chroma-end a {background:#f4f4f6;color:#111;font-weight:600}
+.chroma-fallback {color:white;text-decoration:underline}
+#chromaCinema button:hover {background:#34373d}
+@media (max-width:600px){
+  #chromaTitle {display:block;font-size:14px}
+  #chromaTitle span {display:block;margin-top:3px}
+  .chroma-end {gap:8px;font-size:12px}
+  .chroma-end a,.chroma-end button {padding:10px;display:grid;align-items:center;min-height:55px}
+}
+@media (max-height:520px) and (orientation:landscape){
+  .chroma-player {width:min(100vw,177.778dvh)}
+  .chroma-head {top:6px;right:6px;bottom:auto;width:auto;z-index:3}
+  #chromaTitle {display:none}
+  #chromaCinema .chroma-close {background:#060709ad}
+  .chroma-end,.chroma-fallback {bottom:30%;top:auto}
+}
