@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T22:37:51Z",
+ "updated": "2026-12-23T23:10:37Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/140660268",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI-креатор / Нейрокреатор / Видеомейкер\n🏢 China-line · Забайкальск",
+   "link": "https://hh.ru/vacancy/140660268?tech_source=api",
+   "date": "2026-12-24T01:15:33+0300"
+  },
   {
    "id": "hh/141060193",
    "source": "hh",
@@ -449,14 +457,6 @@
    "text": "Python Developer AI team (в офис, г. Йошкар-Ола)\n🏢 TravelLine · Йошкар-Ола",
    "link": "https://hh.ru/vacancy/141042335?tech_source=api",
    "date": "2026-12-23T10:56:37+0300"
-  },
-  {
-   "id": "hh/140024297",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по продажам IT и ИИ-решений (B2B)\n🏢 Telecoma · Красноярск",
-   "link": "https://hh.ru/vacancy/140024297?tech_source=api",
-   "date": "2026-12-23T10:52:33+0300"
   },
   {
    "id": "work_editor/6914",
