@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-23T07:39:49Z",
+ "updated": "2026-12-23T08:13:51Z",
  "count": 163,
  "items": [
+  {
+   "id": "hh/141042646",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Руководитель отдела маркетинга (с фокусом на внедрение ИИ инструментов)\n🏢 Группа компаний ВЕКТОР (ООО Арбелос) · Краснодар",
+   "link": "https://hh.ru/vacancy/141042646?tech_source=api",
+   "date": "2026-12-23T11:05:14+0300"
+  },
+  {
+   "id": "hh/139277142",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Врач-нутрициолог для обучения нейросетей\n🏢 Яндекс Крауд · Липецк",
+   "link": "https://hh.ru/vacancy/139277142?tech_source=api",
+   "date": "2026-12-23T11:04:16+0300"
+  },
+  {
+   "id": "hh/141042436",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Продюсер ИИ-контента (AI CONTENT PRODUCER)\n🏢 АльфаПартс · Краснодар",
+   "link": "https://hh.ru/vacancy/141042436?tech_source=api",
+   "date": "2026-12-23T10:58:26+0300"
+  },
+  {
+   "id": "hh/141042335",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Python Developer AI team (в офис, г. Йошкар-Ола)\n🏢 TravelLine · Йошкар-Ола",
+   "link": "https://hh.ru/vacancy/141042335?tech_source=api",
+   "date": "2026-12-23T10:56:37+0300"
+  },
+  {
+   "id": "hh/140024297",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Менеджер по продажам IT и ИИ-решений (B2B)\n🏢 Telecoma · Красноярск",
+   "link": "https://hh.ru/vacancy/140024297?tech_source=api",
+   "date": "2026-12-23T10:52:33+0300"
+  },
+  {
+   "id": "hh/141041618",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI-инженер по автоматизации видеоконтента\n🏢 Игнатьев Алексей Михайлович · Чебаркуль",
+   "link": "https://hh.ru/vacancy/141041618?tech_source=api",
+   "date": "2026-12-23T10:39:15+0300"
+  },
   {
    "id": "hh/141040413",
    "source": "hh",
@@ -499,14 +547,6 @@
    "date": "2026-12-22T11:03:57+0300"
   },
   {
-   "id": "hh/139277142",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Врач-нутрициолог для обучения нейросетей\n🏢 Яндекс Крауд · Липецк",
-   "link": "https://hh.ru/vacancy/139277142?tech_source=api",
-   "date": "2026-12-22T11:03:47+0300"
-  },
-  {
    "id": "smm_top_vacancy/1785",
    "source": "telegram",
    "channel": "smm_top_vacancy",
@@ -545,46 +585,6 @@
    "text": "Менеджер по B2B-продажам (SEO и AI-продвижение)\n🏢 King System AI · Москва",
    "link": "https://hh.ru/vacancy/140143208?tech_source=api",
    "date": "2026-12-22T10:00:59+0300"
-  },
-  {
-   "id": "hh/140958552",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Владелец продукта (Финансы + ИИ)\n🏢 Компания БКС · Москва",
-   "link": "https://hh.ru/vacancy/140958552?tech_source=api",
-   "date": "2026-12-22T09:57:10+0300"
-  },
-  {
-   "id": "hh/140536698",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI-инженер\n🏢 ЛОГИКА КОДА · Нижний Новгород",
-   "link": "https://hh.ru/vacancy/140536698?tech_source=api",
-   "date": "2026-12-22T09:46:39+0300"
-  },
-  {
-   "id": "hh/140141995",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по продажам обучения нейросетям (GPT/AI агенты/ПРОМТы)\n🏢 xHuman Sales · Ростов-на-Дону",
-   "link": "https://hh.ru/vacancy/140141995?tech_source=api",
-   "date": "2026-12-22T09:45:49+0300"
-  },
-  {
-   "id": "hh/140141509",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по продажам обучения нейросетям (AI / GPT / ПРОМТы)\n🏢 xHuman Sales · Москва",
-   "link": "https://hh.ru/vacancy/140141509?tech_source=api",
-   "date": "2026-12-22T09:39:57+0300"
-  },
-  {
-   "id": "hh/140954559",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI-инженер/разработчик AI-сервисов\n🏢 АЗС ИРБИС · Казань",
-   "link": "https://hh.ru/vacancy/140954559?tech_source=api",
-   "date": "2026-12-22T09:13:00+0300"
   },
   {
    "id": "smm_top_vacancy/1784",
