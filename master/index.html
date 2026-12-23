@@ -1459,6 +1459,7 @@ section[id]{scroll-margin-top:120px}
 <link rel="stylesheet" href="/master/course-entry.css?v=360-4">
 <link rel="stylesheet" href="/master/reel360/reel.css?v=4">
 <link rel="stylesheet" href="/master/chroma/cinema.css">
+<script src="/master/chroma/cinema.js?v=clean-start-2" defer></script>
 <script>
   (function () {
     const params = new URLSearchParams(location.search);
@@ -1528,8 +1529,21 @@ section[id]{scroll-margin-top:120px}
 <!-- Сопровождение 360° · Кино -->
 <section class="vaHero" data-enter id="course">
   <div class="chroma-backfilm" aria-hidden="true">
-    <video id="chromaBackground" muted loop playsinline disablepictureinpicture preload="none"
+    <video id="chromaBackground" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto"
+           data-phone-at="(max-width:760px), (min-width:761px) and (max-width:960px) and (orientation:portrait)"
+           data-light-wide="/master/chroma/light-wide.mp4" data-light-phone="/master/chroma/light-phone.mp4"
            poster="/master/chroma/story.jpg?v=clean-1080-1" data-wide="/master/chroma/story-wide.mp4?v=clean-1080-1" data-phone="/master/chroma/story-phone.mp4?v=clean-1080-1"></video>
+    <script>
+      // Начинаем загружать фон сразу, пока остальная страница ещё разбирается.
+      (() => {
+        if (document.documentElement.classList.contains('srok') || document.hidden ||
+            matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData) return;
+        const v = document.getElementById('chromaBackground');
+        v.defaultMuted = v.muted = true;
+        v.playsInline = true;
+        v.src = matchMedia(v.dataset.phoneAt).matches ? v.dataset.phone : v.dataset.wide;
+      })();
+    </script>
   </div>
   <div class="wrap">
     <div class="chroma-movie-action">
@@ -2822,7 +2836,6 @@ document.querySelectorAll('.module-header').forEach(function(header) {
     <a class="chroma-fallback" href="/master/chroma/film.mp4?v=clean-1080-1" hidden>Открыть файл трейлера</a>
   </div>
 </dialog>
-<script src="/master/chroma/cinema.js" defer></script>
 <script>
 document.querySelectorAll('#program .module-card').forEach(card => {
  const header = card.querySelector('.module-header');
