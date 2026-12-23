@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T13:21:16Z",
+ "updated": "2026-12-23T13:55:18Z",
  "count": 160,
  "items": [
+  {
+   "id": "hh/141055630",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Ведущий AI-инженер (LLM, AI-агенты) / AI Champion\n🏢 Группа компаний Мать и дитя · Москва",
+   "link": "https://hh.ru/vacancy/141055630?tech_source=api",
+   "date": "2026-12-23T16:42:02+0300"
+  },
   {
    "id": "hh/141054539",
    "source": "hh",
@@ -417,14 +425,6 @@
    "text": "Менеджер по продажам обучения по Нейросетям для детей\n🏢 Квантастика · Москва",
    "link": "https://hh.ru/vacancy/140435052?tech_source=api",
    "date": "2026-12-23T09:33:43+0300"
-  },
-  {
-   "id": "hh/141036396",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Менеджер по продажам на AI продукт\n🏢 ЮгМедиаПродукт · Москва",
-   "link": "https://hh.ru/vacancy/141036396?tech_source=api",
-   "date": "2026-12-23T09:24:21+0300"
   },
   {
    "id": "smmlancer/9067",
