@@ -3,7 +3,7 @@
  --bg:var(--p-bg);--ink:var(--p-ink);--accent:#edc8a9;--soft:var(--p-muted);
  --line:#ffffff2e;--shine:linear-gradient(125deg,#fff 5%,#ececec 40%,#bababc 100%);
  --display:'Cormorant Garamond',Georgia,serif;--body:Montserrat,Arial,sans-serif;
- --edge:clamp(24px,6.1vw,94px);color-scheme:dark;scroll-behavior:smooth
+ --edge:clamp(24px,6.1vw,94px);color-scheme:dark;scroll-behavior:auto
 }
 *{box-sizing:border-box}
 body,h1,h2,p,pre{margin:0}
@@ -12,7 +12,7 @@ img,video{display:block;width:100%;height:auto}
 [hidden]{display:none!important}
 a,button{font:inherit;color:inherit;text-decoration:none;cursor:pointer}
 a:focus-visible,button:focus-visible,textarea:focus-visible,video:focus-visible{outline:3px solid #eead71;outline-offset:3px}
-.skip{position:fixed;top:-180px;left:8px;z-index:100;padding:12px;background:white;color:#131317}
+.skip{position:fixed;top:-180px;left:var(--edge);z-index:100;padding:12px;background:white;color:#131317}
 .skip:focus-visible{top:12px}
 .wrap{width:min(1200px,100% - var(--edge)*2);margin-inline:auto}
 .duo{display:grid;grid-template-columns:1fr 1.04fr;align-items:center;gap:clamp(42px,6vw,104px);padding-block:58px;min-height:100svh}
@@ -175,7 +175,7 @@ footer a{display:flex;align-items:center;min-height:44px}
 .hero .duo{padding-top:112px;padding-bottom:28px}
 .reaction{margin:22px 0 0;border-radius:12px}
 .facts{margin-top:20px;padding-block:13px}
-.lesson .duo{min-height:calc(100svh - 89px)}
+.lesson .duo{position:relative;z-index:1;min-height:calc(100svh - 89px)}
 @media (min-width:901px){
  .hero .player,.voice .player{width:min(100%,max(300px,calc((100svh - 164px)*.5625)));justify-self:end}
  .voice .player{width:min(100%,max(300px,calc((100svh - 146px)*.5625)))}
@@ -208,3 +208,6 @@ footer a{display:flex;align-items:center;min-height:44px}
  .by span{font-size:10px}
 }
 @media (max-width:360px){.nav .by img{display:none}.nav .lesson-nav{font-size:12px}}
+
+#status label{display:block;color:var(--soft);font-size:12px;line-height:1.35}
+textarea{scrollbar-gutter:stable}
