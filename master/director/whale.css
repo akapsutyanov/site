@@ -1,0 +1,110 @@
+/* One full-bleed shot. */
+body.typefirst #scene{
+  --inset:max(6vw,(100vw - 1300px)/2);
+  --foot:clamp(34px,7svh,85px);
+  display:block;min-height:0;padding:0;background:#030609;
+}
+.wh-field{
+  position:relative;isolation:isolate;overflow:hidden;
+  height:clamp(520px,min(96svh,65vw),1100px);
+  --radius:clamp(125px,17vw,330px);
+  --x:32%;--y:42%;--progress:0;
+}
+.wh-media,.wh-media>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.wh-media{z-index:-1;overflow:hidden}
+.wh-media:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#04080ce0 0%,#03070a54 14%,transparent 32%,transparent 65%,#02070bc9 97%,#04070b),radial-gradient(ellipse at left bottom,#02070be6 0%,transparent 50%)}
+.wh-head,.wh-copy,.dc .wh-touch,.wh-backup{position:absolute;left:var(--inset)}
+.wh-head{z-index:2;top:clamp(78px,11svh,135px);right:var(--inset);display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+.wh-head .dc-brow{margin:0;color:white;text-shadow:0 1px 5px #0008}
+.wh-copy{bottom:var(--foot);width:35%;text-shadow:0 1px 20px #0007;pointer-events:none}
+.dc .wh-copy h2{font-size:clamp(43px,min(4.7vw,8svh),85px);line-height:.98;color:#fff;text-wrap:pretty;letter-spacing:-.042em}
+.dc .wh-copy em{display:block;color:#f2f6fa;background:none}
+.dc .wh-tip{margin-top:16px;max-width:38ch;color:#f5f9fe;line-height:1.55}
+.wh-copy,.wh-head{transition:opacity .42s}
+.dc .wh-touch,.wh-backup{bottom:var(--foot);left:auto;right:var(--inset);max-width:34%;z-index:1;display:flex;align-items:center;gap:15px;text-align:left;color:white;font:500 clamp(14px,1.15vw,18px)/1.44 Montserrat,sans-serif;text-decoration:none}
+.dc .wh-touch{position:static;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.dc .wh-touch:active{transform:none}
+.wh-touch:before{content:'';position:absolute;inset:0;cursor:pointer;z-index:1}
+.dc .wh-touch:focus-visible{outline:0}
+.dc .wh-touch:focus-visible .wh-circle{outline:2px solid white;outline-offset:4px}
+.wh-touch .wh-circle,.wh-touch .wh-action{position:relative}
+.wh-action{white-space:pre-line;text-shadow:0 1px 5px #000b}
+.wh-circle{width:clamp(50px,4.6vw,78px);aspect-ratio:1;flex-shrink:0;border-radius:50%;box-shadow:inset 0 0 0 1px #ffffff5e;background:#08182240;backdrop-filter:blur(8px);transition:background .3s,color .3s}
+.wh-circle svg{width:100%;height:100%;display:block}
+.wh-track{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--progress));transform:rotate(-90deg);transform-origin:center}
+.wh-field[data-kind=light] .wh-touch:before{cursor:crosshair}
+.wh-field[data-kind=light] .wh-media{
+  --spread:0;--pan:0;
+  /* Both worlds use the same crop, even on a narrow portrait screen. */
+  --track:50%;
+}
+.wh-field[data-kind=light] .wh-media>*{object-position:var(--track) 50%}
+.wh-portal{
+  --window:calc(var(--radius) + var(--spread) * 165vmax);
+  --light:radial-gradient(circle var(--window) at var(--x) var(--y),transparent 0% 64%,#0001 68%,#0008 79%,#000e 92%,#000 100%);
+  -webkit-mask-image:var(--light);
+  mask-image:var(--light);
+}
+.wh-field.in-motion .wh-copy{opacity:0}
+.wh-field.in-motion .wh-action{opacity:.72}
+.wh-field.is-done .wh-copy{animation:wh-reveal .6s both}
+@keyframes wh-reveal{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
+@media(hover:hover) and (pointer:fine){
+ .wh-touch:hover .wh-circle{background:#eff9ff;color:#06090e}
+ .wh-field.in-motion .wh-touch:hover .wh-circle{background:#020a10a6;color:#fff}
+}
+@media(min-width:901px) and (aspect-ratio > 1/1){
+ .dc .wh-touch{position:absolute;inset:0;max-width:none;width:100%;height:100%;padding:0 var(--inset) var(--foot);align-items:end;justify-content:end}
+ .wh-action{display:flex;align-items:center;min-height:clamp(50px,4.6vw,78px);max-width:23vw}
+}
+@media(max-width:900px),(max-aspect-ratio:1/1){
+ body.typefirst #scene{--inset:6vw;--foot:35px}
+ .wh-field{height:clamp(620px,min(94svh,122vw + 205px),1030px);display:flex;flex-direction:column;justify-content:space-between;gap:0;padding:72px var(--inset) var(--foot)}
+ .wh-media{inset:168px 0 72px;height:auto;mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 20%,#000 80%,transparent)}
+ .wh-media:after{display:none}
+ .wh-head,.wh-copy,.dc .wh-touch,.wh-backup{position:static;width:100%;max-width:none;flex:none}
+ .wh-copy{margin:7px 0 auto;min-height:100px}
+ .dc .wh-copy h2{font-size:clamp(38px,7.3vw,60px)}
+ .dc .wh-copy em{display:inline}
+ .dc .wh-tip{font-size:14px;max-width:38ch;margin-top:8px}
+ .wh-field.in-motion .wh-copy{opacity:.52}
+ .wh-field .wh-touch:before{inset:0;width:auto;height:auto}
+ .wh-field .wh-touch{justify-content:center;align-self:stretch}
+ .wh-head{z-index:2}
+ .wh-head .dc-brow:after{width:40px}
+ .wh-field[data-kind=light] .wh-media{--radius:clamp(102px,29vw,220px);--x:27%;--y:45%;--track:calc(29% + var(--pan) * 23%)}
+}
+@media(max-width:580px){
+ .wh-field{height:clamp(595px,min(94svh,110vw + 325px),880px);padding-top:68px;--foot:29px}
+ .wh-media{inset:250px 0 84px}
+
+ .wh-field[data-kind=light] .wh-media{
+    /* Ease into a wider crop as the camera reveals the keyboard. */
+    --push:calc(var(--pan) * max(0px, (100% - 334px - 75vw) / 2));
+    top:calc(225px + var(--push));bottom:calc(109px + var(--push));
+ }
+ .dc .wh-copy h2{font-size:clamp(35px,10.6vw,52px);line-height:1}
+ .dc .wh-tip{font-size:13px;line-height:1.45}
+ .wh-head .dc-brow{font-size:9px}
+}
+@media(max-width:360px){
+ .wh-media{top:241px;bottom:68px}
+ .wh-field[data-kind=light] .wh-media{top:calc(218px + var(--push));bottom:calc(116px + var(--push))}
+ .wh-field{--foot:20px}
+}
+
+@media(min-width:581px) and (max-width:900px){
+ .wh-media{top:216px}
+}
+@media(min-width:901px) and (max-aspect-ratio:1/1){
+ .wh-media{top:218px}
+}
+@media(min-width:901px) and (min-aspect-ratio:19/10){
+ .wh-field{height:max(560px,49vw)}
+ .wh-copy{width:30%}
+}
+@media(min-width:901px) and (max-width:1190px) and (aspect-ratio > 1/1){
+ .wh-copy{width:31%}
+ .dc .wh-copy h2{font-size:4.5vw}
+ .dc .wh-tip{font-size:13px}
+}
