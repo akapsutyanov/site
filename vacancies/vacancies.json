@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T20:58:52Z",
+ "updated": "2026-12-23T21:31:45Z",
  "count": 190,
  "items": [
+  {
+   "id": "hh/141060193",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "AI-инженер по внедрению ИИ и автоматизации бизнес-процессов\n🏢 А8expo · Москва",
+   "link": "https://hh.ru/vacancy/141060193?tech_source=api",
+   "date": "2026-12-24T00:28:49+0300"
+  },
   {
    "id": "hh/140463577",
    "source": "hh",
@@ -449,14 +457,6 @@
    "text": "Менеджер по продажам IT и ИИ-решений (B2B)\n🏢 Telecoma · Красноярск",
    "link": "https://hh.ru/vacancy/140024297?tech_source=api",
    "date": "2026-12-23T10:52:33+0300"
-  },
-  {
-   "id": "hh/141041618",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "AI-инженер по автоматизации видеоконтента\n🏢 Игнатьев Алексей Михайлович · Чебаркуль",
-   "link": "https://hh.ru/vacancy/141041618?tech_source=api",
-   "date": "2026-12-23T10:39:15+0300"
   },
   {
    "id": "work_editor/6914",
