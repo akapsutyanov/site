@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-24T07:31:21Z",
+ "updated": "2026-12-24T08:05:51Z",
  "count": 161,
  "items": [
+  {
+   "id": "hh/141068766",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Маркетолог (Digital, AI, Retail)\n🏢 ПХ ЛАЗАРЕВСКОЕ · Тула",
+   "link": "https://hh.ru/vacancy/141068766?tech_source=api",
+   "date": "2026-12-24T10:55:28+0300"
+  },
   {
    "id": "hh/138699204",
    "source": "hh",
@@ -11,12 +19,28 @@
    "date": "2026-12-24T10:29:07+0300"
   },
   {
+   "id": "hh/139969393",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Специалист по нейросетям\n🏢 Ларвидж Интернэшнел · Москва",
+   "link": "https://hh.ru/vacancy/139969393?tech_source=api",
+   "date": "2026-12-24T10:26:18+0300"
+  },
+  {
    "id": "hh/141067270",
    "source": "hh",
    "channel": "hh.ru",
    "text": "Менеджер продукта (AI-native стажёр)\n🏢 UCar<>TopDoer · Москва",
    "link": "https://hh.ru/vacancy/141067270?tech_source=api",
    "date": "2026-12-24T10:16:06+0300"
+  },
+  {
+   "id": "hh/139904495",
+   "source": "hh",
+   "channel": "hh.ru",
+   "text": "Контент-продюсер / SMM менеджер (видео, сайт, соцсети, AI)\n🏢 Nexus Hub · Москва",
+   "link": "https://hh.ru/vacancy/139904495?tech_source=api",
+   "date": "2026-12-24T09:49:37+0300"
   },
   {
    "id": "hh/141066274",
@@ -441,30 +465,6 @@
    "text": "Инженер по генеративному ИИ\n🏢 Лента, федеральная розничная сеть · Москва",
    "link": "https://hh.ru/vacancy/141045112?tech_source=api",
    "date": "2026-12-23T12:10:54+0300"
-  },
-  {
-   "id": "hh/140253784",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Инженер внедрения AppSec.AI Gate\n🏢 Swordfish Security · Москва",
-   "link": "https://hh.ru/vacancy/140253784?tech_source=api",
-   "date": "2026-12-23T12:01:48+0300"
-  },
-  {
-   "id": "hh/140074092",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Преподаватель по AI-контенту\n🏢 LENIVINS.AI · Москва",
-   "link": "https://hh.ru/vacancy/140074092?tech_source=api",
-   "date": "2026-12-23T12:00:53+0300"
-  },
-  {
-   "id": "hh/140375233",
-   "source": "hh",
-   "channel": "hh.ru",
-   "text": "Head of SMM / Growth-маркетолог (Бьюти + ИИ)\n🏢 Glow · Москва",
-   "link": "https://hh.ru/vacancy/140375233?tech_source=api",
-   "date": "2026-12-23T11:58:15+0300"
   },
   {
    "id": "comeinlena/6784",
