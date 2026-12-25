@@ -3,6 +3,16 @@
   'use strict';
   const orbit = document.querySelector('#outcomes .dc-orbit');
   if (!orbit) return;
+  if ('IntersectionObserver' in window) {
+    const prepare = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      prepare.disconnect();
+      start();
+    }, {rootMargin:'150px 0px'});
+    prepare.observe(orbit);
+  } else start();
+
+  function start() {
   const canvas = orbit.querySelector('.dc-dust');
   const ctx = canvas.getContext('2d',{alpha:true});
   if (!ctx || !window.Path2D) return;
@@ -175,4 +185,5 @@
   img.src=orbit.querySelector('.dc-figure image').getAttribute('href');
   media.addEventListener('change',refresh);
   document.addEventListener('visibilitychange',refresh);
+  }
 })();

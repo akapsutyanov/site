@@ -37,8 +37,6 @@
   }
   function show(){
     film.src = 'director/worlds.mp4';
-    final.src = 'director/worlds-end.jpg';
-    lens.src = 'director/worlds-start.jpg';
     media.setAttribute('aria-label',shot.description);
     paint('start');
     button.hidden = false;

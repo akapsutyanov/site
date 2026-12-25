@@ -7,7 +7,7 @@
 .srok .metal-backdrop > *, .srok .metal-motion-button, .srok .workshop-marks { display:none }
 .srok .metal-backdrop {
  background-color:#060608;
- background-image:linear-gradient(to top,#060608 0%,transparent 18%),linear-gradient(to right,#060608,transparent 21%,transparent 84%,#060608),url('/mult-skill/media/hero.webp');
+ background-image:linear-gradient(to top,#060608 0%,transparent 18%),linear-gradient(to right,#060608,transparent 21%,transparent 84%,#060608),url('/master/chroma/srok-cover.webp');
  background-size:min(60vw,90svh,950px) min(60vw,90svh,950px);
  background-repeat:no-repeat;
  background-position:calc(50% + min(26vw,395px)) bottom;

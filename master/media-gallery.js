@@ -4,7 +4,7 @@
   const videos = [...document.querySelectorAll('video.media-preview')];
   const inView = new Set();
   let modalOpen = false;
-  const canAnimate = () => !reduce.matches && !(connection && connection.saveData) && !document.hidden && !modalOpen;
+  const canAnimate = () => !reduce.matches && !connection?.saveData && !['slow-2g','2g'].includes(connection?.effectiveType) && !document.hidden && !modalOpen;
   function sync(video) {
     if (!inView.has(video) || !canAnimate()) { video.pause(); return; }
     if (!video.getAttribute('src')) { video.src = video.dataset.src; video.load(); }

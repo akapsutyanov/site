@@ -134,6 +134,27 @@ function openOffer() {
 }
 get('offerTour').addEventListener('click', openOffer);
 
+const errorFields = {
+  'slot-error':'slot', 'name-error':'name', 'tg-error':'telegram',
+  'ig-error':'instagram', 'email-error':'email', 'who-error':'who',
+  'goal-error':'goal', 'block-error':'block', 'consent-error':'dataConsent'
+};
+function fieldError(id, invalid) {
+  if (!get(id)) return;
+  if (invalid) showError(id);
+  else hideError(id);
+  const fields = form.querySelectorAll('input[name="' + errorFields[id] + '"]');
+  for (const field of fields) {
+    if (invalid) {
+      field.setAttribute('aria-invalid','true');
+      field.setAttribute('aria-describedby',id);
+    } else {
+      field.removeAttribute('aria-invalid');
+      if (field.id !== 'dataConsent') field.removeAttribute('aria-describedby');
+    }
+  }
+}
+
 function readForm() {
   const values = new FormData(form);
   const text = key => String(values.get(key) || '').trim();
@@ -156,11 +177,15 @@ function readForm() {
     'block-error': isFull && !blocks.length,
     'consent-error': !followUp && !get('dataConsent').checked
   };
-  Object.entries(checks).forEach(([id, invalid]) => invalid ? showError(id) : hideError(id));
+  Object.entries(checks).forEach(([id, invalid]) => fieldError(id,invalid));
   const error = Object.keys(checks).find(id => checks[id]);
   if (error) {
     record('course_form_error', {field:error.replace('-error','')});
-    get(error).scrollIntoView({behavior:'smooth',block:'center'});
+    const field = form.querySelector('input[name="' + errorFields[error] + '"]');
+    field?.focus({preventScroll:true});
+    const area = field?.closest('.q-block,.data-consent') || get(error);
+    area.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+      block:area.offsetHeight > window.innerHeight * .8 ? 'start' : 'center'});
     return null;
   }
 
@@ -185,7 +210,10 @@ function readForm() {
   };
 }
 
-form.addEventListener('input', () => {
+form.addEventListener('input', event => {
+  const name = event.target.name;
+  const id = Object.keys(errorFields).find(k => errorFields[k] === name);
+  if (id && event.target.hasAttribute('aria-invalid')) fieldError(id,false);
   if (!started && !isTour()) {
     started = true;
     record('anketa_start');

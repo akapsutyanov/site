@@ -9,6 +9,7 @@ if (isExcursion) document.documentElement.classList.add('excursion');
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Запись на AI — Новый Уровень 2027 | Александр Капустьянов</title>
 <meta name="description" content="Заполни анкету на обучение AI-контенту и получи приглашение в «За кадром» — закрытый Telegram-канал нашего комьюнити.">
+<link rel="canonical" href="https://neurocreator2.ru/anketa/">
 <meta name="theme-color" content="#060608">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
@@ -26,8 +27,9 @@ if (isExcursion) document.documentElement.classList.add('excursion');
 <meta name="twitter:title" content="Запись на AI — Новый Уровень 2027">
 <meta name="twitter:description" content="Заполни анкету на обучение AI-контенту и получи приглашение в «За кадром» — закрытый Telegram-канал нашего комьюнити.">
 <meta name="twitter:image" content="https://neurocreator2.ru/anketa/og-image.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="preload" href="/master/director/0b00fbd6ed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/master/director/d81372bae1.woff2" as="font" type="font/woff2" crossorigin>
+<link href="/master/director/fonts.css" rel="stylesheet">
 <style>
 :root {
   --bg:        #060608;
@@ -366,7 +368,7 @@ body {
 .excursion #submit-error.show { margin-bottom: 12px; }
 
 </style>
-<link rel="stylesheet" href="/assets/anketa-flow.css?v=1214">
+<link rel="stylesheet" href="/assets/anketa-flow.css?v=360-4">
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     if (['neurocreator2.ru', 'www.neurocreator2.ru'].includes(location.hostname)) {
@@ -374,16 +376,16 @@ body {
         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
         for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.fetchPriority="low",k.src=r,a.parentNode.insertBefore(k,a)
     })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=110333069', 'ym');
 
     ym(110333069, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:false});
     }
 </script>
-<noscript><div><img src="https://mc.yandex.ru/watch/110333069" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
 </head>
 <body>
+<noscript><div><img src="https://mc.yandex.ru/watch/110333069" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 
 <div class="bg-canvas">
   <div class="blob blob-1"></div>
@@ -391,7 +393,7 @@ body {
   <div class="blob blob-3"></div>
 </div>
 
-<div class="page-wrap">
+<div class="page-wrap" role="main">
 
   <div class="preview-only" id="previewNote" hidden>Предпросмотр · данные никуда не отправляются</div>
   <div class="form-header">
@@ -450,7 +452,8 @@ body {
       <label class="q-label" for="telegram">Твой ник в Telegram</label>
       <div class="q-hint training-only">Чтобы я мог прислать тебе материалы</div>
       <input class="q-input ym-disable-keys ym-hide-content" type="text" id="telegram" name="telegram" autocapitalize="off" spellcheck="false" placeholder="@username" autocomplete="off">
-      <div class="error-msg" id="tg-error">Введи ник, например @username. Нет ника? <a class="consent-link" data-goal="contact_help" href="https://t.me/newhndrx" target="_blank" rel="noopener">Напиши Александру</a></div>
+      <div class="error-msg" id="tg-error">Введи ник, например @username, или ссылку t.me/username.</div>
+      <div class="telegram-help">Нет ника? <a class="consent-link" data-goal="contact_help" href="https://t.me/newhndrx" target="_blank" rel="noopener">Напиши Александру</a></div>
     </div>
 
     <!-- Q3: INSTAGRAM -->
@@ -474,9 +477,9 @@ body {
     <!-- Q5: КТО ТЫ -->
     <div class="q-block training-only">
       <div class="q-num">Вопрос 05</div>
-      <div class="q-label">Кто ты сейчас?</div>
+      <div class="q-label" id="whoTitle">Кто ты сейчас?</div>
       <div class="q-hint">Выбери что подходит тебе больше всего</div>
-      <div class="q-options" id="whoOptions">
+      <div class="q-options" id="whoOptions" role="group" aria-labelledby="whoTitle">
         <label class="q-option">
           <input type="radio" name="who" value="Новичок">
           <div class="custom-check"><div class="custom-check-inner"></div></div>
@@ -499,8 +502,8 @@ body {
     <!-- Q6: ЦЕЛЬ -->
     <div class="q-block training-only">
       <div class="q-num">Вопрос 06</div>
-      <div class="q-label">Что для тебя сейчас самое важное?</div>
-      <div class="q-options" id="goalOptions">
+      <div class="q-label" id="goalTitle">Что для тебя сейчас самое важное?</div>
+      <div class="q-options" id="goalOptions" role="group" aria-labelledby="goalTitle">
         <label class="q-option checkbox-type">
           <input type="checkbox" name="goal" value="Научиться работать с ИИ с нуля">
           <div class="custom-check"><div class="custom-check-inner"></div></div>
@@ -533,8 +536,8 @@ body {
     <!-- Q7: ЧТО МЕШАЕТ -->
     <div class="q-block training-only">
       <div class="q-num">Вопрос 07</div>
-      <div class="q-label">Что сейчас мешает тебе развиваться?</div>
-      <div class="q-options" id="blockOptions">
+      <div class="q-label" id="blockTitle">Что сейчас мешает тебе развиваться?</div>
+      <div class="q-options" id="blockOptions" role="group" aria-labelledby="blockTitle">
         <label class="q-option checkbox-type">
           <input type="checkbox" name="block" value="Не знаю с чего начать">
           <div class="custom-check"><div class="custom-check-inner"></div></div>
@@ -576,7 +579,7 @@ body {
           <div class="option-text">Другое</div>
         </label>
         <div class="other-field" id="otherField">
-          <input class="q-input ym-disable-keys ym-hide-content" type="text" id="otherText" placeholder="Напиши своё..." style="margin-top:0;">
+          <input class="q-input ym-disable-keys ym-hide-content" type="text" id="otherText" aria-label="Что ещё мешает" placeholder="Напиши своё..." style="margin-top:0;">
         </div>
       </div>
       <div class="error-msg" id="block-error">Пожалуйста, выбери хотя бы один вариант</div>
@@ -634,6 +637,6 @@ body {
 
 <script src="/assets/course-actions.js?v=1214" defer></script>
 <script src="/assets/lead-ping.js?v=1214" defer></script>
-<script src="/assets/anketa-flow.js?v=360-1" defer></script>
+<script src="/assets/anketa-flow.js?v=360-4" defer></script>
 </body>
 </html>

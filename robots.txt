@@ -3,3 +3,5 @@ Disallow: /quiz/
 Disallow: /quiz
 Disallow: /dashboard/
 Disallow: /dashboard
+
+Sitemap: https://neurocreator2.ru/sitemap.xml

@@ -12,10 +12,12 @@
   const link = document.getElementById('chromaOpen');
   const small = matchMedia(background.dataset.phoneAt);
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  let frozen = motion.matches || !!navigator.connection?.saveData;
+  const saveTraffic = () => navigator.connection?.saveData ||
+    ['slow-2g','2g'].includes(navigator.connection?.effectiveType);
+  let frozen = motion.matches || !!saveTraffic();
   let visible = true;
   let blocked = false;
-  let lite = false;
+  let lite = saveTraffic() || navigator.connection?.effectiveType === '3g';
   let waitTimer;
   let resumeAt = 0;
 
@@ -125,7 +127,7 @@
   document.addEventListener('keydown', onGesture, true);
   small.addEventListener('change', sync);
   motion.addEventListener('change', () => {
-    frozen = motion.matches;
+    frozen = motion.matches || !!saveTraffic();
     sync();
   });
   document.addEventListener('visibilitychange', sync);
