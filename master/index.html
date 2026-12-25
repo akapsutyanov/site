@@ -49,6 +49,7 @@
 <meta name="twitter:description" content="Онлайн-курс Александра Капустьянова для начинающих. За 6 недель создашь три ИИ-ролика для портфолио. Примеры работ, программа, тарифы и бесплатный разбор старта.">
 <meta name="twitter:image" content="https://neurocreator2.ru/master/og-image.jpg">
 <link rel="preload" href="/master/director/0b00fbd6ed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/master/director/6438d7b8ea.woff2" media="(min-width:961px)" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/master/director/d81372bae1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/master/director/3170a883f1.woff2" as="font" type="font/woff2" crossorigin>
 <script>
@@ -63,7 +64,9 @@
     cover.rel = 'preload';
     cover.as = 'image';
     cover.fetchPriority = 'high';
-    cover.href = story ? '/master/chroma/srok-cover.webp' : '/master/chroma/cover.webp';
+    const phone = matchMedia('(max-width:760px), (min-width:761px) and (max-width:960px) and (orientation:portrait)');
+    cover.href = story ? '/master/chroma/srok-cover.webp'
+      : phone.matches ? '/master/chroma/phone-cover.webp' : '/master/chroma/cover.webp';
     document.head.append(cover);
   })();
 </script>
@@ -1497,7 +1500,7 @@ section[id]{scroll-margin-top:120px}
 </style>
 <!-- При изменении стилей запустить python3 .github/scripts/landing-css.py -->
 <link rel="stylesheet" href="/master/landing.css?v=2aee1aeef2b6">
-<script src="/master/chroma/cinema.js?v=360-3" defer></script>
+<script src="/master/chroma/cinema.js?v=360-4" defer></script>
 
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
@@ -1564,22 +1567,25 @@ section[id]{scroll-margin-top:120px}
 <section class="vaHero" data-enter id="course">
   <div class="chroma-backfilm" aria-hidden="true">
     <noscript><style>.chroma-backfilm video{background:center/cover url(/master/chroma/cover.webp)}</style></noscript>
-    <video id="chromaBackground" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto"
+    <video id="chromaBackground" width="1024" height="640" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto"
            data-phone-at="(max-width:760px), (min-width:761px) and (max-width:960px) and (orientation:portrait)"
            data-light-wide="/master/chroma/low-wide.mp4" data-light-phone="/master/chroma/low-phone.mp4"
-           data-cover-src="/master/chroma/cover.webp" data-wide="/master/chroma/light-wide.mp4" data-phone="/master/chroma/light-phone.mp4"></video>
+           data-cover-wide="/master/chroma/cover.webp" data-cover-phone="/master/chroma/phone-cover.webp"
+           data-wide="/master/chroma/light-wide.mp4" data-phone="/master/chroma/light-phone.mp4"></video>
     <script>
       // Начинаем загружать фон сразу, пока остальная страница ещё разбирается.
       (() => {
         if (document.documentElement.classList.contains('srok')) return;
         const v = document.getElementById('chromaBackground');
-        v.poster = v.dataset.coverSrc;
+        const phone = matchMedia(v.dataset.phoneAt).matches;
+        if (phone) { v.width = 624; v.height = 540; }
+        v.poster = phone ? v.dataset.coverPhone : v.dataset.coverWide;
         if (document.hidden || matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData ||
             ['slow-2g','2g'].includes(navigator.connection?.effectiveType)) return;
         v.defaultMuted = v.muted = true;
         v.playsInline = true;
         const lite = navigator.connection?.effectiveType === '3g';
-        v.src = matchMedia(v.dataset.phoneAt).matches
+        v.src = phone
           ? (lite ? v.dataset.lightPhone : v.dataset.phone)
           : (lite ? v.dataset.lightWide : v.dataset.wide);
       })();

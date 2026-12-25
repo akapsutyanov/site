@@ -125,7 +125,12 @@
   }
   document.addEventListener('click', onGesture, true);
   document.addEventListener('keydown', onGesture, true);
-  small.addEventListener('change', sync);
+  small.addEventListener('change', () => {
+    background.width = small.matches ? 624 : 1024;
+    background.height = small.matches ? 540 : 640;
+    background.poster = small.matches ? background.dataset.coverPhone : background.dataset.coverWide;
+    sync();
+  });
   motion.addEventListener('change', () => {
     frozen = motion.matches || !!saveTraffic();
     sync();
