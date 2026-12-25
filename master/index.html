@@ -1504,7 +1504,24 @@ section[id]{scroll-margin-top:120px}
 
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
-    if (['neurocreator2.ru', 'www.neurocreator2.ru'].includes(location.hostname)) {
+    // Проверки команды. Отметка действует на лендинге и в обеих анкетах.
+    window.ncTestVisit = (() => {
+      const url = new URL(location.href);
+      const flag = url.searchParams.get('nc_test');
+      const key = 'nc.course.exclude';
+      let excluded = flag === '1';
+      try {
+        if (flag === '1') localStorage.setItem(key, '1');
+        if (flag === '0') localStorage.removeItem(key);
+        excluded = localStorage.getItem(key) === '1';
+        if (flag === '1' || flag === '0') {
+          url.searchParams.delete('nc_test');
+          history.replaceState(history.state, '', url.href);
+        }
+      } catch {} // При запрете хранилища учитываем хотя бы флаг этой ссылки.
+      return excluded || navigator.webdriver || /Chrome-Lighthouse/.test(navigator.userAgent);
+    })();
+    if (!window.ncTestVisit && ['neurocreator2.ru', 'www.neurocreator2.ru'].includes(location.hostname)) {
     (function(m,e,t,r,i,k,a){
         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
@@ -1519,52 +1536,52 @@ section[id]{scroll-margin-top:120px}
 </head>
 <body class="typefirst">
 <noscript><div><img src="https://mc.yandex.ru/watch/110333069" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<a class="skip-preview" href="#course">Перейти к содержанию</a>
+<a data-action-name="К содержанию" class="skip-preview" href="#course">Перейти к содержанию</a>
 
 <div class="bg-glow"></div>
 
 <!-- NAV -->
-<nav>
-  <a href="#course" class="nav-logo">AI — Новый Уровень 2027</a>
+<nav data-area="Меню">
+  <a data-action-name="Логотип" href="#course" class="nav-logo">AI — Новый Уровень 2027</a>
   <ul class="nav-links">
-    <li><a href="#scene">За кадром</a></li>
-    <li><a href="#works">Работы</a></li>
-    <li><a href="#author">Автор</a></li>
-    <li><a href="#forwho">Маршрут</a></li>
-    <li><a href="#program">Программа</a></li>
-    <li><a href="#results">Результаты</a></li>
-    <li><a href="#cases">Кейсы</a></li>
-    <li><a href="#reviews">Отзывы</a></li>
-    <li><a href="#pricing">Тарифы</a></li>
-    <li><a href="#faq">FAQ</a></li>
-    <li><a href="#contact">Контакт</a></li>
+    <li><a data-action-name="За кадром" href="#scene">За кадром</a></li>
+    <li><a data-action-name="Работы" href="#works">Работы</a></li>
+    <li><a data-action-name="Автор" href="#author">Автор</a></li>
+    <li><a data-action-name="Маршрут" href="#forwho">Маршрут</a></li>
+    <li><a data-action-name="Программа" href="#program">Программа</a></li>
+    <li><a data-action-name="Результаты" href="#results">Результаты</a></li>
+    <li><a data-action-name="Кейсы" href="#cases">Кейсы</a></li>
+    <li><a data-action-name="Отзывы" href="#reviews">Отзывы</a></li>
+    <li><a data-action-name="Тарифы" href="#pricing">Тарифы</a></li>
+    <li><a data-action-name="FAQ" href="#faq">FAQ</a></li>
+    <li><a data-action-name="Контакт" href="#contact">Контакт</a></li>
   </ul>
-  <a href="#pricing" class="nav-cta">Начать</a>
-  <button class="nav-burger" id="navBurger" aria-label="Меню" aria-expanded="false" aria-controls="navMobile">
+  <a data-action-name="Начать" href="#pricing" class="nav-cta">Начать</a>
+  <button data-action-name="Меню" class="nav-burger" id="navBurger" aria-label="Меню" aria-expanded="false" aria-controls="navMobile">
     <span></span><span></span><span></span>
   </button>
 </nav>
 <!-- выпадающее мобильное меню -->
-<div class="nav-mobile" id="navMobile" role="navigation" aria-label="Разделы курса">
-  <a href="#outcomes">Сопровождение 360°</a><a href="#scene">За кадром</a>
-  <a href="#works">Работы</a>
-  <a href="#author">Автор</a>
-  <a href="#forwho">Маршрут</a>
-  <a href="#program">Программа</a>
-  <a href="#results">Результаты</a>
-  <a href="#cases">Кейсы</a>
-  <a href="#reviews">Отзывы</a>
-  <a href="#pricing">Тарифы</a>
-  <a href="#faq">FAQ</a>
-  <a href="#contact">Контакт</a>
+<div data-area="Мобильное меню" class="nav-mobile" id="navMobile" role="navigation" aria-label="Разделы курса">
+  <a data-action-name="Сопровождение 360°" href="#outcomes">Сопровождение 360°</a><a data-action-name="За кадром" href="#scene">За кадром</a>
+  <a data-action-name="Работы" href="#works">Работы</a>
+  <a data-action-name="Автор" href="#author">Автор</a>
+  <a data-action-name="Маршрут" href="#forwho">Маршрут</a>
+  <a data-action-name="Программа" href="#program">Программа</a>
+  <a data-action-name="Результаты" href="#results">Результаты</a>
+  <a data-action-name="Кейсы" href="#cases">Кейсы</a>
+  <a data-action-name="Отзывы" href="#reviews">Отзывы</a>
+  <a data-action-name="Тарифы" href="#pricing">Тарифы</a>
+  <a data-action-name="FAQ" href="#faq">FAQ</a>
+  <a data-action-name="Контакт" href="#contact">Контакт</a>
 </div>
 
 <!-- плавающая кнопка (появляется при скролле) -->
-<a href="/anketa/?from=excursion&amp;utm_source=master_float" class="floating-cta" id="floatingCta">Разобрать мой старт в ИИ →</a>
+<a data-area="Плавающая кнопка" data-action-name="Запись" href="/anketa/?from=excursion&amp;utm_source=master_float" class="floating-cta" id="floatingCta">Разобрать мой старт в ИИ →</a>
 
 <main>
 <!-- Сопровождение 360° · Кино -->
-<section class="vaHero" data-enter id="course">
+<section data-block="01 · Первый экран" class="vaHero" data-enter id="course">
   <div class="chroma-backfilm" aria-hidden="true">
     <noscript><style>.chroma-backfilm video{background:center/cover url(/master/chroma/cover.webp)}</style></noscript>
     <video id="chromaBackground" width="1024" height="640" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto"
@@ -1593,19 +1610,19 @@ section[id]{scroll-margin-top:120px}
   </div>
   <div class="wrap">
     <div class="chroma-movie-action">
-      <a class="chroma-watch chroma-cue" id="chromaOpen" href="/master/chroma/film.mp4?v=clean-1080-1" aria-label="Смотреть трейлер со звуком, 1 минута 58 секунд">
+      <a data-action-name="Трейлер" class="chroma-watch chroma-cue" id="chromaOpen" href="/master/chroma/film.mp4?v=clean-1080-1" aria-label="Смотреть трейлер со звуком, 1 минута 58 секунд">
         <span class="chroma-playglass"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 4.82C6.6 3.57 7.95 2.8 9 3.48l11.18 7.17c1 .64 1 2.06 0 2.70L9 20.52c-1.05.68-2.4-.09-2.4-1.34Z"/></svg></span>
         <span class="chroma-listen">Смотреть трейлер</span>
         <span class="chroma-duration">01:58</span>
       </a>
-      <button type="button" class="chroma-freeze off" aria-controls="chromaBackground" aria-label="Запустить фон" hidden>
+      <button data-action-name="Фоновое видео" type="button" class="chroma-freeze off" aria-controls="chromaBackground" aria-label="Запустить фон" hidden>
         <svg class="chroma-bars" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
         <svg class="chroma-tri" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.2 7.3A8.6 8.6 0 1 0 20.6 13h-2.2a6.4 6.4 0 1 1-1.1-4.1L14 12h8V4z"/></svg>
       </button>
     </div>
 
   <div class="vaWrap hero-text">
-    <a class="system-name" href="#outcomes" data-goal="support_360_click" data-position="hero">
+    <a data-action-name="Система 360°" class="system-name" href="#outcomes" data-goal="support_360_click" data-position="hero">
       <svg width="35" height="22" viewBox="0 0 42 26" fill="none" aria-hidden="true"><g transform="rotate(-16 21 13)" stroke="currentColor">
        <ellipse cx="21" cy="13" rx="19" ry="7" stroke-width="1.25"/><ellipse cx="21" cy="13" rx="19" ry="7" stroke-opacity=".5" transform="rotate(34 21 13)"/><circle cx="7.5" cy="18" r="2.6" stroke="none" fill="#fff"/></g></svg>
       Система сопровождения 360°</a>
@@ -1613,22 +1630,22 @@ section[id]{scroll-margin-top:120px}
     <p class="vaSub">За <b>6 недель</b> научишься создавать рекламу и мультфильмы с&nbsp;ИИ.</p>
     <p class="vaSupport">Свой черновик ты сможешь сверить с примерами из уроков, доработать с куратором или разобрать лично со мной.</p>
     <div class="vaBtns">
-      <a href="/anketa/?from=excursion&amp;utm_source=master_hero" class="btn-primary" data-position="hero" aria-describedby="startNote"><span class="cta-pair"><span>Разобрать мой старт в ИИ</span><span class="cta-detail" aria-hidden="true">Бесплатно · 25 минут с Александром</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" class="btn-arrow"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a>
-      <a href="https://app.neurocreator2.ru/tour?utm_source=master&amp;utm_medium=hero" target="_blank" rel="noopener" class="btn-secondary" data-position="hero" aria-describedby="demoNote"><svg aria-hidden="true" viewBox="0 0 24 24" class="btn-play"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M9.6 7.8v8.4L16.8 12Z" fill="currentColor"/></svg><span class="cta-pair"><span>Посмотреть кабинет</span><span class="cta-detail" aria-hidden="true">Демо за минуту без регистрации</span></span></a>
+      <a data-action-name="Запись" href="/anketa/?from=excursion&amp;utm_source=master_hero" class="btn-primary" data-position="hero" aria-describedby="startNote"><span class="cta-pair"><span>Разобрать мой старт в ИИ</span><span class="cta-detail" aria-hidden="true">Бесплатно · 25 минут с Александром</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" class="btn-arrow"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a>
+      <a data-action-name="Демо-кабинет" href="https://app.neurocreator2.ru/tour?utm_source=master&amp;utm_medium=hero" target="_blank" rel="noopener" class="btn-secondary" data-position="hero" aria-describedby="demoNote"><svg aria-hidden="true" viewBox="0 0 24 24" class="btn-play"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M9.6 7.8v8.4L16.8 12Z" fill="currentColor"/></svg><span class="cta-pair"><span>Посмотреть кабинет</span><span class="cta-detail" aria-hidden="true">Демо за минуту без регистрации</span></span></a>
       <span class="offer-note" id="startNote">Бесплатно · 25 минут с Александром</span>
       <span class="offer-note" id="demoNote">Демо за минуту без регистрации</span>
     </div>
   </div>
   </div>
   <!-- Отдельный вход с мультсериала сохраняет свою обложку и ссылку на тариф. -->
-  <a class="dc-cue" href="#outcomes" data-goal="support_360_click" data-position="cue">Как работает 360° <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 2v19M4 13l8 8 8-8"/></svg></a>
+  <a data-action-name="Как работает 360°" class="dc-cue" href="#outcomes" data-goal="support_360_click" data-position="cue">Как работает 360° <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 2v19M4 13l8 8 8-8"/></svg></a>
   <template id="srokIntro">
     <div class="metal-backdrop" aria-hidden="true"></div>
     <div class="vaWrap">
       <div class="vaBadge"><i></i><span>От автора мультсериала «Срок»</span></div>
       <h1 class="vaTitle">Свой мультсериал<br><em>с нуля</em></h1>
       <p class="vaSub">Придумай персонажа и собери <b>первую серию с нейросетями</b>. На примере «Срока» покажу, как сделать героя узнаваемым в каждой сцене и оживить диалог.</p>
-      <a class="story-link" href="#multiki" data-goal="cartoon_details">Что входит в тариф «Мультики» ↓</a>
+      <a data-action-name="Тариф Мультики" class="story-link" href="#multiki" data-goal="cartoon_details">Что входит в тариф «Мультики» ↓</a>
     </div>
   </template>
   <script>
@@ -1644,7 +1661,7 @@ section[id]{scroll-margin-top:120px}
 </section>
 
 <!-- Система обучения 360° -->
-<section id="outcomes" class="dc dc-support" aria-labelledby="support-title">
+<section data-block="02 · Сопровождение 360°" id="outcomes" class="dc dc-support" aria-labelledby="support-title">
   <div class="dc-wrap dc-orbit-layout">
     <div class="dc-top">
       <div class="dc-brow">Как устроено обучение</div>
@@ -1667,19 +1684,19 @@ section[id]{scroll-margin-top:120px}
       <div class="dc-hint"><svg viewBox="0 0 44 14" width="44" height="14" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 2 1 7l5 5M1 7h13m16 0h13M38 2l5 5-5 5"/><circle cx="22" cy="7" r="3"/></svg>Потяни орбиту или выбери этап</div>
     </div>
     <div class="dc-steps">
-      <div><button type="button"><span>01</span>С чего начать</button><p>Выбери, что хочешь снять. Для первого мультфильма хватит одного героя и одной сцены. Придумаешь, чего герой хочет, что ему мешает и чем всё закончится.</p></div>
-      <div><button type="button"><span>02</span>Если застрял</button><p>Собрал красивые кадры, но герой везде разный? Вернись к карте персонажа и сверь лицо, одежду и свет. В мастер-группе и VIP можно нажать «Я застрял». Виртуальный наставник подскажет следующий шаг.</p></div>
-      <div><button type="button"><span>03</span>Как доработать черновик</button><p>На Базовом ты сверяешь свой ролик с примерами из уроков. В мастер-группе куратор покажет, где сменить план или сократить паузу. В VIP я ещё и лично разберу твой ролик.</p></div>
-      <div><button type="button"><span>04</span>Как понять заказчика</button><p>До съёмки выясни, кто увидит ролик и что зритель должен запомнить. В мастер-группе и VIP можно потренироваться на задании от виртуального клиента.</p></div>
-      <div><button type="button"><span>05</span>Что показать клиенту</button><p>В полной программе ты соберёшь три ролика в портфолио. К каждому добавишь короткую историю о задаче, своём решении и результате. В «Мультиках» сосредоточишься на своём первом мультфильме.</p></div>
+      <div><button data-action-name="С чего начать" type="button"><span>01</span>С чего начать</button><p>Выбери, что хочешь снять. Для первого мультфильма хватит одного героя и одной сцены. Придумаешь, чего герой хочет, что ему мешает и чем всё закончится.</p></div>
+      <div><button data-action-name="Если застрял" type="button"><span>02</span>Если застрял</button><p>Собрал красивые кадры, но герой везде разный? Вернись к карте персонажа и сверь лицо, одежду и свет. В мастер-группе и VIP можно нажать «Я застрял». Виртуальный наставник подскажет следующий шаг.</p></div>
+      <div><button data-action-name="Доработка черновика" type="button"><span>03</span>Как доработать черновик</button><p>На Базовом ты сверяешь свой ролик с примерами из уроков. В мастер-группе куратор покажет, где сменить план или сократить паузу. В VIP я ещё и лично разберу твой ролик.</p></div>
+      <div><button data-action-name="Запрос заказчика" type="button"><span>04</span>Как понять заказчика</button><p>До съёмки выясни, кто увидит ролик и что зритель должен запомнить. В мастер-группе и VIP можно потренироваться на задании от виртуального клиента.</p></div>
+      <div><button data-action-name="Показ клиенту" type="button"><span>05</span>Что показать клиенту</button><p>В полной программе ты соберёшь три ролика в портфолио. К каждому добавишь короткую историю о задаче, своём решении и результате. В «Мультиках» сосредоточишься на своём первом мультфильме.</p></div>
     </div>
 
   <figure class="support360-review">
     <blockquote>«Всегда можно задать вопрос и получить понятное объяснение, что очень помогает в обучении».</blockquote>
-    <figcaption>Рустам · <a href="review-4.jpg" data-gallery-photo aria-label="Отзыв Рустама о поддержке на курсе" data-goal="support_review_click">Прочитать отзыв целиком</a></figcaption>
+    <figcaption>Рустам · <a data-action-name="Отзыв о поддержке" href="review-4.jpg" data-gallery-photo aria-label="Отзыв Рустама о поддержке на курсе" data-goal="support_review_click">Прочитать отзыв целиком</a></figcaption>
   </figure>
   <div class="support360-invite">
-    <a class="btn-primary" href="/anketa/?from=excursion&amp;utm_source=master_support" data-position="outcomes">Разобрать мой старт в ИИ<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" class="btn-arrow"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a>
+    <a data-action-name="Запись" class="btn-primary" href="/anketa/?from=excursion&amp;utm_source=master_support" data-position="outcomes">Разобрать мой старт в ИИ<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" class="btn-arrow"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a>
     <p>Бесплатно · 25 минут с Александром</p>
   </div>
   </div>
@@ -1687,7 +1704,7 @@ section[id]{scroll-margin-top:120px}
 
 <div class="divider"></div>
 
-<section id="scene" class="dc" aria-labelledby="wh-title">
+<section data-block="03 · Два мира" id="scene" class="dc" aria-labelledby="wh-title">
   <div class="wh-field" data-kind="light">
     <div class="wh-media" aria-hidden="true">
       <video playsinline muted disablepictureinpicture preload="none" width="1440" height="810" data-poster="director/worlds-peek.jpg"></video>
@@ -1701,7 +1718,7 @@ section[id]{scroll-margin-top:120px}
       <h2 id="wh-title">Где кончается <em>океан?</em></h2>
       <p class="wh-tip" hidden></p>
     </div>
-    <button class="wh-touch" type="button" hidden>
+    <button data-action-name="Интерактивная сцена" class="wh-touch" type="button" hidden>
       <span class="wh-circle" aria-hidden="true">
         <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
           <circle class="wh-track" cx="24" cy="24" r="23" pathLength="1"/>
@@ -1710,7 +1727,7 @@ section[id]{scroll-margin-top:120px}
       </span>
       <span class="wh-action"></span>
     </button>
-    <a class="wh-backup" href="director/worlds.mp4">Посмотреть сцену с китом</a>
+    <a data-action-name="Видео с китом" class="wh-backup" href="director/worlds.mp4">Посмотреть сцену с китом</a>
   </div>
 </section>
 
@@ -1746,7 +1763,7 @@ section[id]{scroll-margin-top:120px}
 </div>
 
 <!-- VIDEO WORKS -->
-<section class="works-section" id="works">
+<section data-block="04 · Примеры работ" class="works-section" id="works">
   <div class="section-label reveal">Примеры работ</div>
   <h2 class="section-title reveal">Вот что ты научишься<br><em>создавать</em></h2>
   <div class="works-grid reveal">
@@ -1756,7 +1773,7 @@ section[id]{scroll-margin-top:120px}
         <img class="media-poster" data-cover="video-previews/mbvNwBooC7Sd9M5zKfgSUt.webp" alt="" loading="lazy" decoding="async">
         <noscript><img class="media-poster" src="video-previews/mbvNwBooC7Sd9M5zKfgSUt.webp" alt="" loading="lazy" decoding="async"></noscript>
         <video class="media-preview" data-src="video-previews/mbvNwBooC7Sd9M5zKfgSUt.mp4" preload="none" muted loop playsinline aria-hidden="true" tabindex="-1"></video>
-        <a class="media-launch" href="https://kinescope.io/mbvNwBooC7Sd9M5zKfgSUt" data-video-id="mbvNwBooC7Sd9M5zKfgSUt" data-portrait="false" aria-label="AI-ролик · Видеореклама" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
+        <a data-action-name="AI-ролик · Видеореклама" class="media-launch" href="https://kinescope.io/mbvNwBooC7Sd9M5zKfgSUt" data-video-id="mbvNwBooC7Sd9M5zKfgSUt" data-portrait="false" aria-label="AI-ролик · Видеореклама" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
       </div>
       <div class="work-caption">AI-ролик · Видеореклама</div>
     </div>
@@ -1766,7 +1783,7 @@ section[id]{scroll-margin-top:120px}
         <img class="media-poster" data-cover="video-previews/f2iyp4d4qGjRXbzoFCgpMt.webp" alt="" loading="lazy" decoding="async">
         <noscript><img class="media-poster" src="video-previews/f2iyp4d4qGjRXbzoFCgpMt.webp" alt="" loading="lazy" decoding="async"></noscript>
         <video class="media-preview" data-src="video-previews/f2iyp4d4qGjRXbzoFCgpMt.mp4" preload="none" muted loop playsinline aria-hidden="true" tabindex="-1"></video>
-        <a class="media-launch" href="https://kinescope.io/f2iyp4d4qGjRXbzoFCgpMt" data-video-id="f2iyp4d4qGjRXbzoFCgpMt" data-portrait="false" aria-label="AI-ролик · Кинематограф" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
+        <a data-action-name="AI-ролик · Кинематограф" class="media-launch" href="https://kinescope.io/f2iyp4d4qGjRXbzoFCgpMt" data-video-id="f2iyp4d4qGjRXbzoFCgpMt" data-portrait="false" aria-label="AI-ролик · Кинематограф" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
       </div>
       <div class="work-caption">AI-ролик · Кинематограф</div>
     </div>
@@ -1776,7 +1793,7 @@ section[id]{scroll-margin-top:120px}
         <img class="media-poster" data-cover="video-previews/6zicv4scTHmkpDanm4rHyc.webp" alt="" loading="lazy" decoding="async">
         <noscript><img class="media-poster" src="video-previews/6zicv4scTHmkpDanm4rHyc.webp" alt="" loading="lazy" decoding="async"></noscript>
         <video class="media-preview" data-src="video-previews/6zicv4scTHmkpDanm4rHyc.mp4" preload="none" muted loop playsinline aria-hidden="true" tabindex="-1"></video>
-        <a class="media-launch" href="https://kinescope.io/6zicv4scTHmkpDanm4rHyc" data-video-id="6zicv4scTHmkpDanm4rHyc" data-portrait="false" aria-label="AI-ролик · Арт-контент" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
+        <a data-action-name="AI-ролик · Арт-контент" class="media-launch" href="https://kinescope.io/6zicv4scTHmkpDanm4rHyc" data-video-id="6zicv4scTHmkpDanm4rHyc" data-portrait="false" aria-label="AI-ролик · Арт-контент" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
       </div>
       <div class="work-caption">AI-ролик · Арт-контент</div>
     </div>
@@ -1786,7 +1803,7 @@ section[id]{scroll-margin-top:120px}
         <img class="media-poster" data-cover="video-previews/4YJVTQ8njWVBW56QSTtrcj.webp" alt="" loading="lazy" decoding="async">
         <noscript><img class="media-poster" src="video-previews/4YJVTQ8njWVBW56QSTtrcj.webp" alt="" loading="lazy" decoding="async"></noscript>
         <video class="media-preview" data-src="video-previews/4YJVTQ8njWVBW56QSTtrcj.mp4" preload="none" muted loop playsinline aria-hidden="true" tabindex="-1"></video>
-        <a class="media-launch" href="https://kinescope.io/4YJVTQ8njWVBW56QSTtrcj" data-video-id="4YJVTQ8njWVBW56QSTtrcj" data-portrait="false" aria-label="AI-ролик · Анимация" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
+        <a data-action-name="AI-ролик · Анимация" class="media-launch" href="https://kinescope.io/4YJVTQ8njWVBW56QSTtrcj" data-video-id="4YJVTQ8njWVBW56QSTtrcj" data-portrait="false" aria-label="AI-ролик · Анимация" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
       </div>
       <div class="work-caption">AI-ролик · Анимация</div>
     </div>
@@ -1798,7 +1815,7 @@ section[id]{scroll-margin-top:120px}
 <div class="divider"></div>
 
 <!-- АВТОР -->
-<section id="author" class="dc" aria-labelledby="author-name">
+<section data-block="05 · Автор" id="author" class="dc" aria-labelledby="author-name">
   <div class="dc-wrap ap-set">
     <svg aria-hidden="true" width="0" height="0" style="position:absolute">
       <defs>
@@ -1812,7 +1829,7 @@ section[id]{scroll-margin-top:120px}
       <h2 id="author-name">Александр<br><em>Капустьянов</em></h2>
     </div>
 
-    <a class="ap-stage" href="/master/chroma/film.mp4?v=clean-1080-1" aria-label="Смотреть трейлер Александра, 1 минута 58 секунд" aria-haspopup="dialog">
+    <a data-action-name="Трейлер" class="ap-stage" href="/master/chroma/film.mp4?v=clean-1080-1" aria-label="Смотреть трейлер Александра, 1 минута 58 секунд" aria-haspopup="dialog">
       <span class="ap-frame">
         <img style="filter:url(#ap-blue-key)" src="director/portrait-alex.webp" width="1254" height="1254" alt="Александр Капустьянов" loading="lazy" decoding="async" draggable="false">
         <canvas aria-hidden="true"></canvas>
@@ -1844,7 +1861,7 @@ section[id]{scroll-margin-top:120px}
 
 <div class="divider"></div>
 
-<section class="dc dc-route" id="forwho" aria-labelledby="dc-route-title">
+<section data-block="06 · Маршруты" class="dc dc-route" id="forwho" aria-labelledby="dc-route-title">
   <div class="dc-wrap">
     <div class="dc-intro">
       <div>
@@ -1856,26 +1873,26 @@ section[id]{scroll-margin-top:120px}
     <div class="dc-stories">
       <article class="dc-story" data-path="cartoon">
         <video playsinline muted preload="none" data-poster="director/bunny.jpg" src="director/bunny.mp4" aria-hidden="true"></video>
-        <button type="button" aria-expanded="false" aria-controls="story-cartoon"><span>Мультфильм</span></button>
+        <button data-action-name="Мультфильм" type="button" aria-expanded="false" aria-controls="story-cartoon"><span>Мультфильм</span></button>
         <div id="story-cartoon" class="dc-story-copy">
           <p>В «Сроке» Миша кладёт зайца в папину сумку. Сначала придумаем для твоего героя один такой жест. Затем соберём первую сцену, добавим голос и звук.</p>
-          <a data-goal="route_message" data-position="cartoon" href="https://t.me/newhndrx?text=Саша,%20привет!%20Хочу%20создать%20свой%20мультфильм.%20С%20чего%20мне%20начать%3F" target="_blank" rel="noopener">Обсудить мультфильм в Telegram <span aria-hidden="true">↗</span></a>
+          <a data-action-name="Telegram · мультфильм" data-goal="route_message" data-position="cartoon" href="https://t.me/newhndrx?text=Саша,%20привет!%20Хочу%20создать%20свой%20мультфильм.%20С%20чего%20мне%20начать%3F" target="_blank" rel="noopener">Обсудить мультфильм в Telegram <span aria-hidden="true">↗</span></a>
         </div>
       </article>
       <article class="dc-story" data-path="commercial">
         <video playsinline muted preload="none" data-poster="director/brand.jpg" src="director/brand.mp4" aria-hidden="true"></video>
-        <button type="button" aria-expanded="false" aria-controls="story-commercial"><span>Реклама</span></button>
+        <button data-action-name="Реклама" type="button" aria-expanded="false" aria-controls="story-commercial"><span>Реклама</span></button>
         <div id="story-commercial" class="dc-story-copy">
           <p>Как показать часы, которые ведут героя по ночному городу? Выберем одну функцию продукта, придумаем вокруг неё сюжет и соберём ролик для бренда.</p>
-          <a data-goal="route_message" data-position="commercial" href="https://t.me/newhndrx?text=Саша,%20привет!%20Хочу%20снять%20рекламу%20для%20бренда.%20С%20чего%20мне%20начать%3F" target="_blank" rel="noopener">Обсудить рекламу в Telegram <span aria-hidden="true">↗</span></a>
+          <a data-action-name="Telegram · реклама" data-goal="route_message" data-position="commercial" href="https://t.me/newhndrx?text=Саша,%20привет!%20Хочу%20снять%20рекламу%20для%20бренда.%20С%20чего%20мне%20начать%3F" target="_blank" rel="noopener">Обсудить рекламу в Telegram <span aria-hidden="true">↗</span></a>
         </div>
       </article>
       <article class="dc-story" data-path="blog">
         <video playsinline muted preload="none" data-poster="director/blog.jpg" src="director/blog.mp4" aria-hidden="true"></video>
-        <button type="button" aria-expanded="false" aria-controls="story-blog"><span>Для блога</span></button>
+        <button data-action-name="Для блога" type="button" aria-expanded="false" aria-controls="story-blog"><span>Для блога</span></button>
         <div id="story-blog" class="dc-story-copy">
           <p>Что бы рассказал твой пёс, если бы вёл блог? Возьмём один случай из твоей жизни, сменим рассказчика и соберём короткую историю для Reels.</p>
-          <a data-goal="route_message" data-position="blog" href="https://t.me/newhndrx?text=Саша,%20привет!%20Хочу%20сделать%20ролик%20для%20своего%20блога.%20С%20чего%20мне%20начать%3F" target="_blank" rel="noopener">Обсудить ролик в Telegram <span aria-hidden="true">↗</span></a>
+          <a data-action-name="Telegram · блог" data-goal="route_message" data-position="blog" href="https://t.me/newhndrx?text=Саша,%20привет!%20Хочу%20сделать%20ролик%20для%20своего%20блога.%20С%20чего%20мне%20начать%3F" target="_blank" rel="noopener">Обсудить ролик в Telegram <span aria-hidden="true">↗</span></a>
         </div>
       </article>
     </div>
@@ -1885,7 +1902,7 @@ section[id]{scroll-margin-top:120px}
 <div class="divider"></div>
 
 <!-- STUDENT WORKS — local silent previews, full videos on Kinescope -->
-<section class="student-works" id="student-works">
+<section data-block="07 · Работы учеников" class="student-works" id="student-works">
   <div class="sw-head">
     <div class="section-label reveal">Работы учеников</div>
     <h2 class="section-title reveal">Сделано руками<br><em>наших студентов</em></h2>
@@ -1898,7 +1915,7 @@ section[id]{scroll-margin-top:120px}
         <img class="media-poster" data-cover="video-previews/3sUuKLpgcMeP6HochRXvch.webp" alt="" loading="lazy" decoding="async">
         <noscript><img class="media-poster" src="video-previews/3sUuKLpgcMeP6HochRXvch.webp" alt="" loading="lazy" decoding="async"></noscript>
         <video class="media-preview" data-src="video-previews/3sUuKLpgcMeP6HochRXvch.mp4" preload="none" muted loop playsinline aria-hidden="true" tabindex="-1"></video>
-        <a class="media-launch" href="https://kinescope.io/3sUuKLpgcMeP6HochRXvch" data-video-id="3sUuKLpgcMeP6HochRXvch" data-portrait="true" aria-label="Работа ученика · Reels / Shorts" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
+        <a data-action-name="Работа ученика · Reels и Shorts" class="media-launch" href="https://kinescope.io/3sUuKLpgcMeP6HochRXvch" data-video-id="3sUuKLpgcMeP6HochRXvch" data-portrait="true" aria-label="Работа ученика · Reels / Shorts" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
         <div class="sw-cap"><span class="sw-tag">Reels / Shorts</span><span class="sw-name">Работа ученика</span></div>
       </div>
 
@@ -1906,7 +1923,7 @@ section[id]{scroll-margin-top:120px}
         <img class="media-poster" data-cover="video-previews/bAbndx1F8dGVWM3a2Ak5V5.webp" alt="" loading="lazy" decoding="async">
         <noscript><img class="media-poster" src="video-previews/bAbndx1F8dGVWM3a2Ak5V5.webp" alt="" loading="lazy" decoding="async"></noscript>
         <video class="media-preview" data-src="video-previews/bAbndx1F8dGVWM3a2Ak5V5.mp4" preload="none" muted loop playsinline aria-hidden="true" tabindex="-1"></video>
-        <a class="media-launch" href="https://kinescope.io/bAbndx1F8dGVWM3a2Ak5V5" data-video-id="bAbndx1F8dGVWM3a2Ak5V5" data-portrait="false" aria-label="Работа ученика · Кинематограф" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
+        <a data-action-name="Работа ученика · Кинематограф" class="media-launch" href="https://kinescope.io/bAbndx1F8dGVWM3a2Ak5V5" data-video-id="bAbndx1F8dGVWM3a2Ak5V5" data-portrait="false" aria-label="Работа ученика · Кинематограф" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
         <div class="sw-cap"><span class="sw-tag">Кинематограф</span><span class="sw-name">Работа ученика</span></div>
       </div>
 
@@ -1914,7 +1931,7 @@ section[id]{scroll-margin-top:120px}
         <img class="media-poster" data-cover="video-previews/iRmXYfYsXdZgRKpdj87vZe.webp" alt="" loading="lazy" decoding="async">
         <noscript><img class="media-poster" src="video-previews/iRmXYfYsXdZgRKpdj87vZe.webp" alt="" loading="lazy" decoding="async"></noscript>
         <video class="media-preview" data-src="video-previews/iRmXYfYsXdZgRKpdj87vZe.mp4" preload="none" muted loop playsinline aria-hidden="true" tabindex="-1"></video>
-        <a class="media-launch" href="https://kinescope.io/iRmXYfYsXdZgRKpdj87vZe" data-video-id="iRmXYfYsXdZgRKpdj87vZe" data-portrait="true" aria-label="Работа ученика · AI-аватар" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
+        <a data-action-name="Работа ученика · AI-аватар" class="media-launch" href="https://kinescope.io/iRmXYfYsXdZgRKpdj87vZe" data-video-id="iRmXYfYsXdZgRKpdj87vZe" data-portrait="true" aria-label="Работа ученика · AI-аватар" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
         <div class="sw-cap"><span class="sw-tag">AI-аватар</span><span class="sw-name">Работа ученика</span></div>
       </div>
 
@@ -1922,22 +1939,22 @@ section[id]{scroll-margin-top:120px}
         <img class="media-poster" data-cover="video-previews/wce72cpDs4au9GCw5C4fTz.webp" alt="" loading="lazy" decoding="async">
         <noscript><img class="media-poster" src="video-previews/wce72cpDs4au9GCw5C4fTz.webp" alt="" loading="lazy" decoding="async"></noscript>
         <video class="media-preview" data-src="video-previews/wce72cpDs4au9GCw5C4fTz.mp4" preload="none" muted loop playsinline aria-hidden="true" tabindex="-1"></video>
-        <a class="media-launch" href="https://kinescope.io/wce72cpDs4au9GCw5C4fTz" data-video-id="wce72cpDs4au9GCw5C4fTz" data-portrait="true" aria-label="Работа ученика · Клип" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
+        <a data-action-name="Работа ученика · Клип" class="media-launch" href="https://kinescope.io/wce72cpDs4au9GCw5C4fTz" data-video-id="wce72cpDs4au9GCw5C4fTz" data-portrait="true" aria-label="Работа ученика · Клип" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть</span></a>
         <div class="sw-cap"><span class="sw-tag">Клип</span><span class="sw-name">Работа ученика</span></div>
       </div>
 
     </div>
   </div>
-  <div class="sw-controls"><button class="sw-pause" type="button" aria-pressed="false">Ⅱ Остановить ленту</button></div>
+  <div class="sw-controls"><button data-action-name="Пауза ленты" class="sw-pause" type="button" aria-pressed="false">Ⅱ Остановить ленту</button></div>
   <div class="student-photos reveal">
     <h3>Фотоработы студентов</h3>
     <p>Образы, свет и детали. Нажми на фотографию, чтобы рассмотреть крупнее.</p>
     <div class="student-photo-grid">
-      <a class="student-photo" href="student-works/portrait-01-large.webp" aria-label="Открыть фотоработу 1" target="_blank" rel="noopener"><img src="student-works/portrait-01.webp" alt="Портрет в голубом образе с объёмной причёской" width="640" height="853" loading="lazy" decoding="async"></a>
-      <a class="student-photo" href="student-works/portrait-02-large.webp" aria-label="Открыть фотоработу 2" target="_blank" rel="noopener"><img src="student-works/portrait-02.webp" alt="Портрет в белых очках с леденцом на голубом фоне" width="640" height="853" loading="lazy" decoding="async"></a>
-      <a class="student-photo" href="student-works/portrait-03-large.webp" aria-label="Открыть фотоработу 3" target="_blank" rel="noopener"><img src="student-works/portrait-03.webp" alt="Портрет в голубом пальто на тёмно-синем фоне" width="640" height="853" loading="lazy" decoding="async"></a>
-      <a class="student-photo" href="student-works/work-04-v2-large.webp" aria-label="Открыть фотоработу 4" target="_blank" rel="noopener"><img src="student-works/work-04-v2.webp" alt="Руки с украшением на розовом фоне с отверстиями в форме сердец" width="640" height="1147" loading="lazy" decoding="async"></a>
-      <a class="student-photo" href="student-works/portrait-05-v2-large.webp" aria-label="Открыть фотоработу 5" target="_blank" rel="noopener"><img src="student-works/portrait-05-v2.webp" alt="Портрет с винтажной причёской и серебряными украшениями в овальной рамке" width="640" height="795" loading="lazy" decoding="async"></a>
+      <a data-action-name="Открыть фотоработу 1" class="student-photo" href="student-works/portrait-01-large.webp" aria-label="Открыть фотоработу 1" target="_blank" rel="noopener"><img src="student-works/portrait-01.webp" alt="Портрет в голубом образе с объёмной причёской" width="640" height="853" loading="lazy" decoding="async"></a>
+      <a data-action-name="Открыть фотоработу 2" class="student-photo" href="student-works/portrait-02-large.webp" aria-label="Открыть фотоработу 2" target="_blank" rel="noopener"><img src="student-works/portrait-02.webp" alt="Портрет в белых очках с леденцом на голубом фоне" width="640" height="853" loading="lazy" decoding="async"></a>
+      <a data-action-name="Открыть фотоработу 3" class="student-photo" href="student-works/portrait-03-large.webp" aria-label="Открыть фотоработу 3" target="_blank" rel="noopener"><img src="student-works/portrait-03.webp" alt="Портрет в голубом пальто на тёмно-синем фоне" width="640" height="853" loading="lazy" decoding="async"></a>
+      <a data-action-name="Открыть фотоработу 4" class="student-photo" href="student-works/work-04-v2-large.webp" aria-label="Открыть фотоработу 4" target="_blank" rel="noopener"><img src="student-works/work-04-v2.webp" alt="Руки с украшением на розовом фоне с отверстиями в форме сердец" width="640" height="1147" loading="lazy" decoding="async"></a>
+      <a data-action-name="Открыть фотоработу 5" class="student-photo" href="student-works/portrait-05-v2-large.webp" aria-label="Открыть фотоработу 5" target="_blank" rel="noopener"><img src="student-works/portrait-05-v2.webp" alt="Портрет с винтажной причёской и серебряными украшениями в овальной рамке" width="640" height="795" loading="lazy" decoding="async"></a>
     </div>
   </div>
   <div class="assignment-link reveal">
@@ -1945,14 +1962,14 @@ section[id]{scroll-margin-top:120px}
       <h3>Попробуешь с телефона?</h3>
       <p>Пришлю в Telegram работу ученика и короткое задание. Можешь попробовать его в своём темпе и задать мне вопросы.</p>
     </div>
-    <a href="https://t.me/newhndrx?text=%D0%A1%D0%B0%D1%88%D0%B0%2C%20%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%AF%20%D0%BF%D0%BE%D0%BA%D0%B0%20%D0%BF%D1%80%D0%B8%D1%81%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D0%B2%D0%B0%D1%8E%D1%81%D1%8C%20%D0%BA%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8E.%20%D0%9F%D1%80%D0%B8%D1%88%D0%BB%D1%91%D1%88%D1%8C%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%3F" target="_blank" rel="noopener" class="btn-primary" data-goal="assignment_click">Получить задание в Telegram</a>
+    <a data-action-name="Задание в Telegram" href="https://t.me/newhndrx?text=%D0%A1%D0%B0%D1%88%D0%B0%2C%20%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%AF%20%D0%BF%D0%BE%D0%BA%D0%B0%20%D0%BF%D1%80%D0%B8%D1%81%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D0%B2%D0%B0%D1%8E%D1%81%D1%8C%20%D0%BA%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8E.%20%D0%9F%D1%80%D0%B8%D1%88%D0%BB%D1%91%D1%88%D1%8C%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%3F" target="_blank" rel="noopener" class="btn-primary" data-goal="assignment_click">Получить задание в Telegram</a>
   </div>
 </section>
 
 <div class="divider"></div>
 
 <!-- RESULTS -->
-<section class="results-section section-light" id="results">
+<section data-block="08 · Результаты" class="results-section section-light" id="results">
   <div class="section-label reveal">Результат обучения</div>
   <h2 class="section-title reveal">Навыки AI-креатора.<br><em>Работы, которые можно показать.</em></h2>
   <p class="section-intro reveal">За 6 недель пройдёшь путь создания коммерческого контента и соберёшь основу для старта в профессии.</p>
@@ -1978,14 +1995,14 @@ section[id]{scroll-margin-top:120px}
 <div class="divider"></div>
 
 <!-- КЕЙСЫ -->
-<section class="cases-section" id="cases">
+<section data-block="09 · Кейсы" class="cases-section" id="cases">
   <div class="section-label reveal">Кейсы</div>
   <h2 class="section-title reveal">Первые работы.<br><em>Первые заказы.</em></h2>
   <p class="section-intro reveal">С чем ученики пришли, какие шаги прошли и что получилось. Их работы и полные отзывы можно посмотреть по ссылке под кейсами.</p>
   <div class="cases-grid reveal">
 
     <div class="case">
-      <div class="case-head"><div class="case-identity"><img class="case-avatar" src="students/alex-yamal.jpg" alt="Сан Саныч — фото из Telegram" width="88" height="88" loading="lazy"><div><div class="case-name">Сан Саныч</div><a class="case-profile" href="https://t.me/AlexYAMAL89" target="_blank" rel="noopener">@AlexYAMAL89 ↗</a></div></div><span class="case-tag">42 года · барбер</span><span class="case-tag">с нуля</span></div>
+      <div class="case-head"><div class="case-identity"><img class="case-avatar" src="students/alex-yamal.jpg" alt="Сан Саныч — фото из Telegram" width="88" height="88" loading="lazy"><div><div class="case-name">Сан Саныч</div><a data-action-name="Профиль 1" class="case-profile" href="https://t.me/AlexYAMAL89" target="_blank" rel="noopener">@AlexYAMAL89 ↗</a></div></div><span class="case-tag">42 года · барбер</span><span class="case-tag">с нуля</span></div>
       <div class="case-ba">
         <div class="case-col"><div class="case-lbl">Было</div><div class="case-txt">Барбер, <b>ни дня не работал с нейросетями</b>. Друзья крутили пальцем у виска: «какой ИИ в 42?». Ни портфолио, ни блога.</div></div>
         <div class="case-arrow">→</div>
@@ -1995,7 +2012,7 @@ section[id]{scroll-margin-top:120px}
     </div>
 
     <div class="case">
-      <div class="case-head"><div class="case-identity"><img class="case-avatar" src="students/andrey.jpg" alt="Андрей — фото из Telegram" width="88" height="88" loading="lazy"><div><div class="case-name">Андрей</div><a class="case-profile" href="https://t.me/andreyinkas" target="_blank" rel="noopener">@andreyinkas ↗</a></div></div><span class="case-tag">первые заказы</span><span class="case-tag">за месяц</span></div>
+      <div class="case-head"><div class="case-identity"><img class="case-avatar" src="students/andrey.jpg" alt="Андрей — фото из Telegram" width="88" height="88" loading="lazy"><div><div class="case-name">Андрей</div><a data-action-name="Профиль 2" class="case-profile" href="https://t.me/andreyinkas" target="_blank" rel="noopener">@andreyinkas ↗</a></div></div><span class="case-tag">первые заказы</span><span class="case-tag">за месяц</span></div>
       <div class="case-ba">
         <div class="case-col"><div class="case-lbl">Было</div><div class="case-txt">«Я не творческий» и «слишком много новой информации». Первому клиенту <b>сказал «я не могу»</b> — побоялся взяться.</div></div>
         <div class="case-arrow">→</div>
@@ -2005,7 +2022,7 @@ section[id]{scroll-margin-top:120px}
     </div>
 
     <div class="case">
-      <div class="case-head"><div class="case-identity"><img class="case-avatar" src="students/mila.jpg" alt="Мила — фото из Telegram" width="88" height="88" loading="lazy"><div><div class="case-name">Мила</div><a class="case-profile" href="https://t.me/Mila_ai_creator" target="_blank" rel="noopener">@Mila_ai_creator ↗</a></div></div><span class="case-tag">33 года · второй декрет</span><span class="case-tag">поиск себя</span></div>
+      <div class="case-head"><div class="case-identity"><img class="case-avatar" src="students/mila.jpg" alt="Мила — фото из Telegram" width="88" height="88" loading="lazy"><div><div class="case-name">Мила</div><a data-action-name="Профиль 3" class="case-profile" href="https://t.me/Mila_ai_creator" target="_blank" rel="noopener">@Mila_ai_creator ↗</a></div></div><span class="case-tag">33 года · второй декрет</span><span class="case-tag">поиск себя</span></div>
       <div class="case-ba">
         <div class="case-col"><div class="case-lbl">Было</div><div class="case-txt">Второй декрет, долгий поиск себя. Самое страшное — деньги: <b>все нейросети платные</b>, за каждую генерацию и каждый токен переживала.</div></div>
         <div class="case-arrow">→</div>
@@ -2021,14 +2038,14 @@ section[id]{scroll-margin-top:120px}
         <div class="pt">Не верь на слово — <em>посмотри сам</em></div>
         <div class="pd">Все отзывы учеников целиком, без нарезок, и их работы — в одной папке. Видео, скрины переписок, готовые ролики.</div>
       </div>
-      <a href="https://t.me/+cC8YPOfV1yI4ZDcy" target="_blank" rel="noopener">Открыть отзывы и работы →</a>
+      <a data-action-name="Отзывы в Telegram" href="https://t.me/+cC8YPOfV1yI4ZDcy" target="_blank" rel="noopener">Открыть отзывы и работы →</a>
     </div>
   </section>
 
 <div class="divider"></div>
 
 <!-- PROGRAM -->
-<section class="program-section section-light" id="program">
+<section data-block="10 · Программа" class="program-section section-light" id="program">
   <div class="section-label reveal">Программа</div>
   <h2 class="section-title reveal">От задачи бренда<br><em>до готового ролика и предложения</em></h2>
   <p class="section-intro reveal">Шесть основных модулей и два углублённых блока — по режиссуре и работе с нейросетями. В каждом шаге есть практика и конкретный результат. Проходи мастерскую по этапам: от первого замысла до работы с клиентами.</p>
@@ -2036,7 +2053,7 @@ section[id]{scroll-margin-top:120px}
 
     <!-- БЛОК 1 -->
     <div class="module-card" data-module="1">
-      <button class="module-header" type="button" aria-expanded="false" aria-controls="module-body-1"><span class="module-illustration"><img src="/master/modules/1.jpg" alt="Мастерская: Идея, задача и первые генерации" width="960" height="536" loading="lazy" decoding="async"></span>
+      <button data-action-name="Идея, задача и первые генерации" class="module-header" type="button" aria-expanded="false" aria-controls="module-body-1"><span class="module-illustration"><img src="/master/modules/1.jpg" alt="Мастерская: Идея, задача и первые генерации" width="960" height="536" loading="lazy" decoding="async"></span>
         <div class="module-header-main"><span class="module-stage">01 · Идея</span>
           <div class="module-title">Идея, задача и первые генерации</div>
           <div class="module-subtitle">Выберешь направление и создашь первые AI-изображения</div>
@@ -2065,7 +2082,7 @@ section[id]{scroll-margin-top:120px}
 
     <!-- БЛОК 2 -->
     <div class="module-card" data-module="2">
-      <button class="module-header" type="button" aria-expanded="false" aria-controls="module-body-2"><span class="module-illustration"><img src="/master/modules/2.jpg" alt="Мастерская: Инструменты и бюджет" width="960" height="536" loading="lazy" decoding="async"></span>
+      <button data-action-name="Инструменты и бюджет" class="module-header" type="button" aria-expanded="false" aria-controls="module-body-2"><span class="module-illustration"><img src="/master/modules/2.jpg" alt="Мастерская: Инструменты и бюджет" width="960" height="536" loading="lazy" decoding="async"></span>
         <div class="module-header-main"><span class="module-stage">02 · Инструменты</span>
           <div class="module-title">Инструменты и бюджет</div>
           <div class="module-subtitle">Подберёшь нейросети под свои задачи и настроишь рабочий набор</div>
@@ -2094,7 +2111,7 @@ section[id]{scroll-margin-top:120px}
 
     <!-- РЕЖИССЕРСКИЙ БЛОК -->
     <div class="module-card" data-module="r1">
-      <button class="module-header" type="button" aria-expanded="false" aria-controls="module-body-r1"><span class="module-illustration"><img src="/master/modules/r1.jpg" alt="Мастерская: Режиссура и визуальный язык" width="960" height="536" loading="lazy" decoding="async"></span>
+      <button data-action-name="Режиссура и визуальный язык" class="module-header" type="button" aria-expanded="false" aria-controls="module-body-r1"><span class="module-illustration"><img src="/master/modules/r1.jpg" alt="Мастерская: Режиссура и визуальный язык" width="960" height="536" loading="lazy" decoding="async"></span>
         <div class="module-header-main"><span class="module-stage">Практикум · Режиссура</span>
           <div class="module-title">Режиссура и визуальный язык</div>
           <div class="module-subtitle">Соберёшь референсы и разработаешь визуальную концепцию</div>
@@ -2123,7 +2140,7 @@ section[id]{scroll-margin-top:120px}
 
     <!-- ТЕХНИЧЕСКИЙ БЛОК -->
     <div class="module-card" data-module="t1">
-      <button class="module-header" type="button" aria-expanded="false" aria-controls="module-body-t1"><span class="module-illustration"><img src="/master/modules/r2.jpg" alt="Мастерская: Управление генерацией" width="960" height="536" loading="lazy" decoding="async"></span>
+      <button data-action-name="Управление генерацией" class="module-header" type="button" aria-expanded="false" aria-controls="module-body-t1"><span class="module-illustration"><img src="/master/modules/r2.jpg" alt="Мастерская: Управление генерацией" width="960" height="536" loading="lazy" decoding="async"></span>
         <div class="module-header-main"><span class="module-stage">Практикум · Генерация</span>
           <div class="module-title">Управление генерацией</div>
           <div class="module-subtitle">Научишься задавать стиль, свет и движение через промпты</div>
@@ -2169,7 +2186,7 @@ section[id]{scroll-margin-top:120px}
 
     <!-- ПРАКТИЧЕСКИЙ БЛОК -->
     <div class="module-card" data-module="p2">
-      <button class="module-header" type="button" aria-expanded="false" aria-controls="module-body-p2"><span class="module-illustration"><img src="/master/modules/3.jpg" alt="Мастерская: Ролики для портфолио" width="960" height="536" loading="lazy" decoding="async"></span>
+      <button data-action-name="Ролики для портфолио" class="module-header" type="button" aria-expanded="false" aria-controls="module-body-p2"><span class="module-illustration"><img src="/master/modules/3.jpg" alt="Мастерская: Ролики для портфолио" width="960" height="536" loading="lazy" decoding="async"></span>
         <div class="module-header-main"><span class="module-stage">03 · Создание роликов</span>
           <div class="module-title">Ролики для портфолио</div>
           <div class="module-subtitle">Пройдёшь путь от изображений и анимации до готовых работ</div>
@@ -2201,7 +2218,7 @@ section[id]{scroll-margin-top:120px}
 
     <!-- БЛОК 4 -->
     <div class="module-card" data-module="4">
-      <button class="module-header" type="button" aria-expanded="false" aria-controls="module-body-4"><span class="module-illustration"><img src="/master/modules/4.jpg" alt="Мастерская: Портфолио и профиль специалиста" width="960" height="536" loading="lazy" decoding="async"></span>
+      <button data-action-name="Портфолио и профиль специалиста" class="module-header" type="button" aria-expanded="false" aria-controls="module-body-4"><span class="module-illustration"><img src="/master/modules/4.jpg" alt="Мастерская: Портфолио и профиль специалиста" width="960" height="536" loading="lazy" decoding="async"></span>
         <div class="module-header-main"><span class="module-stage">04 · Портфолио</span>
           <div class="module-title">Портфолио и профиль специалиста</div>
           <div class="module-subtitle">Оформишь работы так, чтобы клиент понимал твои возможности</div>
@@ -2230,7 +2247,7 @@ section[id]{scroll-margin-top:120px}
 
     <!-- БЛОК 5 -->
     <div class="module-card" data-module="5">
-      <button class="module-header" type="button" aria-expanded="false" aria-controls="module-body-5"><span class="module-illustration"><img src="/master/modules/5.jpg" alt="Мастерская: Поиск клиентов и продажи" width="960" height="536" loading="lazy" decoding="async"></span>
+      <button data-action-name="Поиск клиентов и продажи" class="module-header" type="button" aria-expanded="false" aria-controls="module-body-5"><span class="module-illustration"><img src="/master/modules/5.jpg" alt="Мастерская: Поиск клиентов и продажи" width="960" height="536" loading="lazy" decoding="async"></span>
         <div class="module-header-main"><span class="module-stage">05 · Клиенты</span>
           <div class="module-title">Поиск клиентов и продажи</div>
           <div class="module-subtitle">Подготовишь предложения клиентам и научишься обсуждать стоимость</div>
@@ -2259,7 +2276,7 @@ section[id]{scroll-margin-top:120px}
 
     <!-- БЛОК 6 -->
     <div class="module-card" data-module="6">
-      <button class="module-header" type="button" aria-expanded="false" aria-controls="module-body-6"><span class="module-illustration"><img src="/master/modules/6.jpg" alt="Мастерская: Развитие после первых заказов" width="960" height="536" loading="lazy" decoding="async"></span>
+      <button data-action-name="Развитие после первых заказов" class="module-header" type="button" aria-expanded="false" aria-controls="module-body-6"><span class="module-illustration"><img src="/master/modules/6.jpg" alt="Мастерская: Развитие после первых заказов" width="960" height="536" loading="lazy" decoding="async"></span>
         <div class="module-header-main"><span class="module-stage">06 · Развитие</span>
           <div class="module-title">Развитие после первых заказов</div>
           <div class="module-subtitle">Намётишь дальнейший рост: стоимость услуг, блог и собственные продукты</div>
@@ -2292,26 +2309,26 @@ section[id]{scroll-margin-top:120px}
 <div class="divider"></div>
 
 <!-- LESSON SAMPLE -->
-<section class="section lesson-section" id="lesson">
+<section data-block="11 · Пример урока" class="section lesson-section" id="lesson">
   <div class="section-label reveal">Пример урока</div>
   <h2 class="section-title reveal">Загляни <em>внутрь обучения</em></h2>
   <p class="lesson-sub reveal">Один из уроков курса целиком — посмотри, как подаётся материал, прежде чем записаться.</p>
   <div class="lesson-player reveal">
     <img class="media-poster" src="video-previews/qkuQ8ZcXcUo8v8Cci4PRNu.webp" alt="" loading="lazy" decoding="async">
-        <a class="media-launch" href="https://kinescope.io/qkuQ8ZcXcUo8v8Cci4PRNu" data-video-id="qkuQ8ZcXcUo8v8Cci4PRNu" data-portrait="false" aria-label="Пример урока" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть урок</span></a>
+        <a data-action-name="Пример урока" class="media-launch" href="https://kinescope.io/qkuQ8ZcXcUo8v8Cci4PRNu" data-video-id="qkuQ8ZcXcUo8v8Cci4PRNu" data-portrait="false" aria-label="Пример урока" target="_blank" rel="noopener"><span class="media-play">▶ Смотреть урок</span></a>
   </div>
 </section>
 
 <div class="divider"></div>
 
 <!-- КАБИНЕТ УЧЕНИКА — демо-тур (без упоминания генераций) -->
-<section class="section cab-section" id="cabinet">
+<section data-block="12 · Демо-кабинет" class="section cab-section" id="cabinet">
   <div class="section-label reveal">Кабинет ученика</div>
   <h2 class="section-title reveal">Загляни в кабинет<br><em>до покупки</em></h2>
   <p class="cab-sub reveal">Посмотри, как устроена мастерская изнутри. Демо кабинета займёт минуту и откроется без регистрации.</p>
   <div class="cab-shots reveal">
-    <a href="https://app.neurocreator2.ru/tour?utm_source=master&amp;utm_medium=cabinet_block" target="_blank" rel="noopener" class="cab-shot"><img src="cabinet/cab-home.jpg" alt="Главная кабинета ученика: продолжить урок, ранг, цель недели" width="1600" height="1000" loading="lazy"></a>
-    <a href="https://app.neurocreator2.ru/tour?utm_source=master&amp;utm_medium=cabinet_block" target="_blank" rel="noopener" class="cab-shot"><img src="cabinet/cab-course.jpg" alt="Программа в кабинете: шесть модулей" width="1600" height="1000" loading="lazy"></a>
+    <a data-action-name="Демо · главная" href="https://app.neurocreator2.ru/tour?utm_source=master&amp;utm_medium=cabinet_block" target="_blank" rel="noopener" class="cab-shot"><img src="cabinet/cab-home.jpg" alt="Главная кабинета ученика: продолжить урок, ранг, цель недели" width="1600" height="1000" loading="lazy"></a>
+    <a data-action-name="Демо · уроки" href="https://app.neurocreator2.ru/tour?utm_source=master&amp;utm_medium=cabinet_block" target="_blank" rel="noopener" class="cab-shot"><img src="cabinet/cab-course.jpg" alt="Программа в кабинете: шесть модулей" width="1600" height="1000" loading="lazy"></a>
   </div>
   <div class="cab-grid reveal">
     <div class="cab-card"><b>Уроки и программа</b><span>Шесть модулей, короткие видео, промпты с кнопкой «скопировать». Кабинет помнит, где ты остановился.</span></div>
@@ -2320,8 +2337,8 @@ section[id]{scroll-margin-top:120px}
     <div class="cab-card"><b>Темп и поддержка</b><span>Цель на неделю, напоминания, если выпал из графика, и служба заботы — отвечает живой человек.</span></div>
   </div>
   <div class="cab-ctas reveal">
-    <a class="btn-primary" href="https://app.neurocreator2.ru/tour?utm_source=master&amp;utm_medium=cabinet_block" target="_blank" rel="noopener">Открыть демо-кабинет →</a>
-    <a class="btn-secondary" href="/anketa/?from=excursion&amp;utm_source=master_cabinet">Разобрать мой старт в ИИ</a>
+    <a data-action-name="Открыть демо" class="btn-primary" href="https://app.neurocreator2.ru/tour?utm_source=master&amp;utm_medium=cabinet_block" target="_blank" rel="noopener">Открыть демо-кабинет →</a>
+    <a data-action-name="Запись" class="btn-secondary" href="/anketa/?from=excursion&amp;utm_source=master_cabinet">Разобрать мой старт в ИИ</a>
   </div>
 </section>
 
@@ -2336,23 +2353,23 @@ section[id]{scroll-margin-top:120px}
   Карточек можно сколько угодно — просто копируй <div class="review-card">…</div>.
   Клик по скриншоту открывает его крупно (лайтбокс).
 -->
-<section class="reviews-section section-light" id="reviews">
+<section data-block="13 · Отзывы" class="reviews-section section-light" id="reviews">
   <div class="section-label reveal">Отзывы студентов</div>
   <h2 class="section-title reveal">Реальные отзывы<br><em>из Telegram</em></h2>
   <p class="section-intro reveal">О практике, уроках и поддержке — словами учеников. Нажми на скриншот, чтобы прочитать отзыв крупнее.</p>
 
   <div class="reviews-masonry reveal">
 
-    <div class="review-card"><div class="review-person">A S <span>Telegram</span></div><img src="review-1.jpg" alt="Отзыв A S о практике и понятной подаче материала" width="1290" height="830" loading="lazy" tabindex="0" role="button" aria-label="Увеличить отзыв A S" onerror="reviewFail(this,'review-1.jpg')"></div>
-    <div class="review-card"><div class="review-person">Алиса <span>Telegram</span></div><img src="review-2.jpg" alt="Отзыв Алисы о понятных уроках" width="1290" height="553" loading="lazy" tabindex="0" role="button" aria-label="Увеличить отзыв Алисы" onerror="reviewFail(this,'review-2.jpg')"></div>
-    <div class="review-card"><div class="review-person">Nikita <span>Telegram</span></div><img src="review-3.jpg" alt="Отзыв Nikita о первых работах и поддержке на курсе" width="1290" height="1582" loading="lazy" tabindex="0" role="button" aria-label="Увеличить отзыв Nikita" onerror="reviewFail(this,'review-3.jpg')"></div>
-    <div class="review-card"><div class="review-person">Рустам <span>Telegram</span></div><img src="review-4.jpg" alt="Отзыв Рустама о практике и обратной связи" width="1290" height="2072" loading="lazy" tabindex="0" role="button" aria-label="Увеличить отзыв Рустама" onerror="reviewFail(this,'review-4.jpg')"></div>
+    <div class="review-card"><div class="review-person">A S <span>Telegram</span></div><img data-action-name="Увеличить отзыв 1" src="review-1.jpg" alt="Отзыв A S о практике и понятной подаче материала" width="1290" height="830" loading="lazy" tabindex="0" role="button" aria-label="Увеличить отзыв A S" onerror="reviewFail(this,'review-1.jpg')"></div>
+    <div class="review-card"><div class="review-person">Алиса <span>Telegram</span></div><img data-action-name="Увеличить отзыв 2" src="review-2.jpg" alt="Отзыв Алисы о понятных уроках" width="1290" height="553" loading="lazy" tabindex="0" role="button" aria-label="Увеличить отзыв Алисы" onerror="reviewFail(this,'review-2.jpg')"></div>
+    <div class="review-card"><div class="review-person">Nikita <span>Telegram</span></div><img data-action-name="Увеличить отзыв 3" src="review-3.jpg" alt="Отзыв Nikita о первых работах и поддержке на курсе" width="1290" height="1582" loading="lazy" tabindex="0" role="button" aria-label="Увеличить отзыв Nikita" onerror="reviewFail(this,'review-3.jpg')"></div>
+    <div class="review-card"><div class="review-person">Рустам <span>Telegram</span></div><img data-action-name="Увеличить отзыв 4" src="review-4.jpg" alt="Отзыв Рустама о практике и обратной связи" width="1290" height="2072" loading="lazy" tabindex="0" role="button" aria-label="Увеличить отзыв Рустама" onerror="reviewFail(this,'review-4.jpg')"></div>
 
   </div>
 </section>
 
 <!-- TOOLS -->
-<section class="tools-section reveal" id="tools">
+<section data-block="14 · Инструменты" class="tools-section reveal" id="tools">
   <div class="section-label">Стек инструментов</div>
   <h2 class="section-title">Профессиональный<br><em>AI-стек</em></h2>
   <div class="tools-strip">
@@ -2374,11 +2391,11 @@ section[id]{scroll-margin-top:120px}
 <div class="divider"></div>
 
 <!-- PRICING -->
-<section class="pricing-section" id="pricing">
+<section data-block="15 · Тарифы" class="pricing-section" id="pricing">
   <div class="section-label reveal">Тарифы</div>
   <h2 class="section-title reveal">Выбери свой<br><em>формат обучения</em></h2>
-  <p class="tour-help reveal">Сомневаешься, какой формат подойдёт? <a href="/anketa/?from=excursion&amp;utm_source=master_pricing" data-position="pricing">Запишись на бесплатный разбор</a></p>
-  <article class="plan-card cartoon-plan reveal" id="multiki" aria-labelledby="cartoonTitle">
+  <p class="tour-help reveal">Сомневаешься, какой формат подойдёт? <a data-action-name="Запись" href="/anketa/?from=excursion&amp;utm_source=master_pricing" data-position="pricing">Запишись на бесплатный разбор</a></p>
+  <article data-block="Тариф · Мультики" class="plan-card cartoon-plan reveal" id="multiki" aria-labelledby="cartoonTitle">
     <div class="cartoon-cover" role="img" aria-label="Герои мультсериала «Срок» — Вика, муж и жена">
       <img src="/srok-4/previews/asset-04.webp" alt="" width="680" height="380" loading="lazy" decoding="async">
       <img src="/srok-4/previews/asset-02.webp" alt="" width="680" height="380" loading="lazy" decoding="async">
@@ -2388,16 +2405,16 @@ section[id]{scroll-margin-top:120px}
       <h3 id="cartoonTitle" class="plan-name">Мультики</h3>
       <p class="plan-role">Короткий маршрут по системе 360°. Придумай своего героя и сними с ним короткую историю. Разберём, как сохранить его узнаваемым в разных сценах, оживить кадры и собрать их в мультфильм.</p>
       <div class="plan-price">19&nbsp;990&nbsp;₽</div>
-      <a class="plan-btn plan-btn-secondary" data-goal="cartoon_message" target="_blank" rel="noopener" href="https://t.me/newhndrx?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%A1%D0%B0%D1%88%D0%B0%21%20%D0%9C%D0%B5%D0%BD%D1%8F%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%9C%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D0%BA%D0%B8%C2%BB%20%D0%B7%D0%B0%2019%20990%20%E2%82%BD.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B5%D1%88%D1%8C%2C%20%D0%BA%D0%B0%D0%BA%20%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%3F">Спросить про «Мультики»</a>
+      <a data-action-name="Telegram · Мультики" class="plan-btn plan-btn-secondary" data-goal="cartoon_message" target="_blank" rel="noopener" href="https://t.me/newhndrx?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%A1%D0%B0%D1%88%D0%B0%21%20%D0%9C%D0%B5%D0%BD%D1%8F%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%9C%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D0%BA%D0%B8%C2%BB%20%D0%B7%D0%B0%2019%20990%20%E2%82%BD.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B5%D1%88%D1%8C%2C%20%D0%BA%D0%B0%D0%BA%20%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%3F">Спросить про «Мультики»</a>
     </div>
   </article>
   <h3 class="plan-name reveal">Полная программа «AI — Новый уровень»</h3>
-  <p class="section-intro reveal">В основе всех форматов — <a href="#outcomes" data-goal="support_360_click" data-position="pricing">система сопровождения 360°</a>. На Базовом ты работаешь самостоятельно, в мастер-группе получаешь обратную связь куратора, в VIP ещё и разбираешь проекты лично с Александром.</p>
-  <a class="section-link reveal" href="#cases">Посмотреть результаты учеников →</a>
+  <p class="section-intro reveal">В основе всех форматов — <a data-action-name="Система 360°" href="#outcomes" data-goal="support_360_click" data-position="pricing">система сопровождения 360°</a>. На Базовом ты работаешь самостоятельно, в мастер-группе получаешь обратную связь куратора, в VIP ещё и разбираешь проекты лично с Александром.</p>
+  <a data-action-name="Результаты учеников" class="section-link reveal" href="#cases">Посмотреть результаты учеников →</a>
   <div class="pricing-grid reveal">
 
     <!-- БАЗОВЫЙ -->
-    <div class="plan-card">
+    <div data-block="Тариф · Базовый" class="plan-card">
       <div class="plan-label">Формат 1</div>
       <div class="plan-name">Базовый</div>
       <div class="plan-role"><em>Самостоятельно</em> — материалы и практика в удобном темпе</div>
@@ -2413,12 +2430,12 @@ section[id]{scroll-margin-top:120px}
         <li class="no">Живые разборы и созвоны</li>
       </ul>
       <div class="plan-guarantee"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/master/icons.svg#shield"></use></svg> Возврат денег 7 дней без вопросов</div>
-      <a href="https://t.me/newhndrx?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%F0%9F%91%8B%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D1%8E%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9%C2%BB%20%D0%BD%D0%B0%20%C2%ABAI%20%E2%80%94%20%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%A3%D1%80%D0%BE%D0%B2%D0%B5%D0%BD%D1%8C%202026%C2%BB.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5%2C%20%D1%87%D1%82%D0%BE%20%D0%B2%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%B8%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B9%D0%B4%D1%91%D1%82%20%D0%BB%D0%B8%20%D0%BE%D0%BD%20%D0%BC%D0%BD%D0%B5%3F" target="_blank" rel="noopener" class="plan-btn plan-btn-secondary">Забронировать Базовый</a>
+      <a data-action-name="Telegram · Базовый" href="https://t.me/newhndrx?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%F0%9F%91%8B%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D1%8E%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9%C2%BB%20%D0%BD%D0%B0%20%C2%ABAI%20%E2%80%94%20%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%A3%D1%80%D0%BE%D0%B2%D0%B5%D0%BD%D1%8C%202026%C2%BB.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5%2C%20%D1%87%D1%82%D0%BE%20%D0%B2%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%B8%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B9%D0%B4%D1%91%D1%82%20%D0%BB%D0%B8%20%D0%BE%D0%BD%20%D0%BC%D0%BD%D0%B5%3F" target="_blank" rel="noopener" class="plan-btn plan-btn-secondary">Забронировать Базовый</a>
       <div class="plan-safe">Откроется Telegram с готовым сообщением. <b>Оплата не списывается</b> — сначала разговор</div>
     </div>
 
     <!-- ПРОДВИНУТЫЙ -->
-    <div class="plan-card featured">
+    <div data-block="Тариф · Мастер-группа" class="plan-card featured">
       <div class="plan-badge">Рекомендуем</div>
       <div class="plan-label">Формат 2</div>
       <div class="plan-name">Мастер-группа</div>
@@ -2438,12 +2455,12 @@ section[id]{scroll-margin-top:120px}
         <li class="no">База заказчиков</li>
       </ul>
       <div class="plan-guarantee"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/master/icons.svg#shield"></use></svg> Возврат денег 14 дней без вопросов</div>
-      <a href="https://t.me/newhndrx?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%F0%9F%91%8B%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%C2%AB%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0%C2%BB%20%D0%BD%D0%B0%20%C2%ABAI%20%E2%80%94%20%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%A3%D1%80%D0%BE%D0%B2%D0%B5%D0%BD%D1%8C%202026%C2%BB.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%2C%20%D0%BA%D0%B0%D0%BA%20%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BA%D0%B0%D0%BA%20%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D1%8B%20%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80%D1%8B%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%3F" target="_blank" rel="noopener" class="plan-btn plan-btn-primary">Забронировать Мастер-группу</a>
+      <a data-action-name="Telegram · Мастер-группа" href="https://t.me/newhndrx?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%F0%9F%91%8B%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%C2%AB%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0%C2%BB%20%D0%BD%D0%B0%20%C2%ABAI%20%E2%80%94%20%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%A3%D1%80%D0%BE%D0%B2%D0%B5%D0%BD%D1%8C%202026%C2%BB.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%2C%20%D0%BA%D0%B0%D0%BA%20%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BA%D0%B0%D0%BA%20%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D1%8B%20%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80%D1%8B%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%3F" target="_blank" rel="noopener" class="plan-btn plan-btn-primary">Забронировать Мастер-группу</a>
       <div class="plan-safe">Откроется Telegram с готовым сообщением. <b>Оплата не списывается</b> — сначала разговор</div>
     </div>
 
     <!-- VIP -->
-    <div class="plan-card">
+    <div data-block="Тариф · VIP" class="plan-card">
       <div class="plan-label">Формат 3 · 10 мест</div>
       <div class="plan-name">VIP</div>
       <div class="plan-role"><em>Индивидуально с Александром</em> — работа над проектами и выходом к клиентам</div>
@@ -2465,7 +2482,7 @@ section[id]{scroll-margin-top:120px}
         <li class="yes">Оплата подписки на нейросети</li>
       </ul>
       <div class="plan-guarantee"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/master/icons.svg#shield"></use></svg> Гарантия: не выйдешь на 50К — продолжу бесплатно (при выполнении всех ДЗ и созвонов)</div>
-      <a href="https://t.me/newhndrx?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%F0%9F%91%8B%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%C2%AB%D0%9B%D0%B8%D1%87%D0%BD%D0%BE%D0%B5%20%D1%81%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%C2%BB%20%D0%BD%D0%B0%20%C2%ABAI%20%E2%80%94%20%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%A3%D1%80%D0%BE%D0%B2%D0%B5%D0%BD%D1%8C%202026%C2%BB.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B2%D1%81%D1%91%20%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%BE%20%D0%B8%20%D0%BA%D0%BE%D0%BC%D1%83%20%D0%BF%D0%BE%D0%B4%D1%85%D0%BE%D0%B4%D0%B8%D1%82%3F" target="_blank" rel="noopener" class="plan-btn plan-btn-secondary">Забронировать VIP</a>
+      <a data-action-name="Telegram · VIP" href="https://t.me/newhndrx?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%F0%9F%91%8B%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%C2%AB%D0%9B%D0%B8%D1%87%D0%BD%D0%BE%D0%B5%20%D1%81%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%C2%BB%20%D0%BD%D0%B0%20%C2%ABAI%20%E2%80%94%20%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%A3%D1%80%D0%BE%D0%B2%D0%B5%D0%BD%D1%8C%202026%C2%BB.%20%D0%A0%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%20%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B5%D0%B5%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B2%D1%81%D1%91%20%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%BE%20%D0%B8%20%D0%BA%D0%BE%D0%BC%D1%83%20%D0%BF%D0%BE%D0%B4%D1%85%D0%BE%D0%B4%D0%B8%D1%82%3F" target="_blank" rel="noopener" class="plan-btn plan-btn-secondary">Забронировать VIP</a>
       <div class="plan-safe">Откроется Telegram с готовым сообщением. <b>Оплата не списывается</b> — сначала разговор</div>
     </div>
 
@@ -2483,7 +2500,7 @@ section[id]{scroll-margin-top:120px}
 <div class="divider"></div>
 
 <!-- GUARANTEE -->
-<section class="guarantee-section section-light" id="guarantees">
+<section data-block="16 · Гарантии" class="guarantee-section section-light" id="guarantees">
   <div class="section-label">Гарантии</div>
   <h2 class="section-title">Условия возврата<br><em>и поддержки</em></h2>
   <div class="guarantee-grid">
@@ -2515,43 +2532,43 @@ section[id]{scroll-margin-top:120px}
 <div class="divider"></div>
 
 <!-- FAQ -->
-<section class="section faq-section" id="faq">
+<section data-block="17 · Вопросы" class="section faq-section" id="faq">
   <div class="section-label reveal">Вопросы</div>
   <h2 class="section-title reveal">Частые<br><em>вопросы</em></h2>
   <div class="faq-list reveal">
 
     <div class="faq-item">
-      <button class="faq-q">Подойдёт ли мне, если я новичок и с ИИ на «вы»?<span class="faq-ic">+</span></button>
+      <button data-action-name="Подойдёт ли мне, если я новичок и с ИИ на «вы»?" class="faq-q">Подойдёт ли мне, если я новичок и с ИИ на «вы»?<span class="faq-ic">+</span></button>
       <div class="faq-a"><p>Да. Начинаем с основ и первых генераций, затем переходим к роликам, портфолио и работе с клиентами. В Базовом ты учишься самостоятельно, в Мастер-группе задания проверяет куратор, а в VIP твои работы лично разбирает Александр.</p></div>
     </div>
 
     <div class="faq-item">
-      <button class="faq-q">Сколько времени нужно уделять?<span class="faq-ic">+</span></button>
+      <button data-action-name="Сколько времени нужно уделять?" class="faq-q">Сколько времени нужно уделять?<span class="faq-ic">+</span></button>
       <div class="faq-a"><p>В среднем 3–5 часов в неделю. Уроки короткие и прикладные, всё в записи — смотришь в удобное время. Главное — делать практику, именно на ней строится результат.</p></div>
     </div>
 
     <div class="faq-item">
-      <button class="faq-q">А если не получится — есть гарантия?<span class="faq-ic">+</span></button>
+      <button data-action-name="А если не получится — есть гарантия?" class="faq-q">А если не получится — есть гарантия?<span class="faq-ic">+</span></button>
       <div class="faq-a"><p>В Базовом действует полный возврат в течение 7 дней, в Мастер-группе — 14 дней. В VIP: если при выполнении всех домашних заданий и посещении созвонов не выйдешь на 50К за 2 месяца, Александр продолжит работу бесплатно и проведёт дополнительную стратсессию.</p></div>
     </div>
 
     <div class="faq-item">
-      <button class="faq-q">Можно ли пройти весь курс с телефона?<span class="faq-ic">+</span></button>
+      <button data-action-name="Можно ли пройти весь курс с телефона?" class="faq-q">Можно ли пройти весь курс с телефона?<span class="faq-ic">+</span></button>
       <div class="faq-a"><p>Да, смартфона хватит на весь курс. Уроки смотришь и задания сдаёшь в личном кабинете. Изображения и видео создаёшь прямо с телефона в онлайн-сервисах, где собраны разные нейросети.</p></div>
     </div>
 
     <div class="faq-item">
-      <button class="faq-q">Нужны ли платные подписки на нейросети?<span class="faq-ic">+</span></button>
+      <button data-action-name="Нужны ли платные подписки на нейросети?" class="faq-q">Нужны ли платные подписки на нейросети?<span class="faq-ic">+</span></button>
       <div class="faq-a"><p>Да. Во втором модуле помогаем выбрать подписки под твои задачи и бюджет. На тарифах «Базовый» и «Мастер-группа» ты оплачиваешь их отдельно. В VIP оплату ключевых подписок на время обучения берём на себя.</p></div>
     </div>
 
     <div class="faq-item">
-      <button class="faq-q">Когда старт и как проходит обучение?<span class="faq-ic">+</span></button>
+      <button data-action-name="Когда старт и как проходит обучение?" class="faq-q">Когда старт и как проходит обучение?<span class="faq-ic">+</span></button>
       <div class="faq-a"><p>Основная программа рассчитана на 6 недель. Уроки доступны в записи. В Мастер-группе и VIP есть созвоны и разборы. Ближайший поток стартует 18 января 2027 года. В Базовом доступ к материалам — 3 месяца, в Мастер-группе и VIP — пожизненный доступ к платформе. Условие продления поддержки в VIP оценивается через 2 месяца.</p></div>
     </div>
 
     <div class="faq-item">
-      <button class="faq-q">Как обучение поможет найти первые заказы?<span class="faq-ic">+</span></button>
+      <button data-action-name="Как обучение поможет найти первые заказы?" class="faq-q">Как обучение поможет найти первые заказы?<span class="faq-ic">+</span></button>
       <div class="faq-a"><p>Сначала создаёшь работы и оформляешь портфолио. Затем разбираешь, где искать клиентов, как предлагать услуги, обсуждать задачу и стоимость. В Мастер-группе и VIP дополнительно доступна база вакансий и заказов. Первые заказы уже есть в историях наших учеников; твой срок зависит от практики, качества работ и активности в поиске клиентов.</p></div>
     </div>
 
@@ -2561,7 +2578,7 @@ section[id]{scroll-margin-top:120px}
 <div class="divider"></div>
 
 <!-- PAYMENT METHODS — способы оплаты -->
-<section class="payment-section section-light" id="payment">
+<section data-block="18 · Оплата" class="payment-section section-light" id="payment">
   <div class="section-label reveal">Оплата</div>
   <h2 class="section-title reveal">Способы<br><em>оплаты</em></h2>
   <div class="payment-grid reveal">
@@ -2588,7 +2605,7 @@ section[id]{scroll-margin-top:120px}
       <span class="payment-icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/master/icons.svg#globe"></use></svg></span>
       <div class="payment-name">Внутренняя рассрочка</div>
       <div class="payment-desc">3 платежа от нас — для тех, кто живёт за границей. Первый платёж сейчас, остальные 2 во время обучения.</div>
-      <a href="#contact" class="payment-cta">Оставить заявку →</a>
+      <a data-action-name="Оставить заявку" href="#contact" class="payment-cta">Оставить заявку →</a>
     </div>
 
   </div>
@@ -2597,7 +2614,7 @@ section[id]{scroll-margin-top:120px}
 <div class="divider"></div>
 
 <!-- BONUSES — бонусы -->
-<section class="bonuses-section" id="bonuses">
+<section data-block="19 · Бонусы" class="bonuses-section" id="bonuses">
   <div class="section-label reveal">Подарки</div>
   <h2 class="section-title reveal">Бонусы сразу после<br><em>покупки курса</em></h2>
   <div class="bonuses-grid reveal">
@@ -2644,7 +2661,7 @@ section[id]{scroll-margin-top:120px}
 <div class="divider"></div>
 
 <!-- FIT / NOT FIT -->
-<section class="fit-section">
+<section data-block="20 · Кому подходит" class="fit-section">
   <div class="section-label reveal">Честно о программе</div>
   <h2 class="section-title reveal">Кому подходит —<br><em>кому нет</em></h2>
   <div class="fit-grid reveal">
@@ -2674,7 +2691,7 @@ section[id]{scroll-margin-top:120px}
 <div class="divider"></div>
 
 <!-- ЭКСКУРСИЯ -->
-<section class="exc-section section-light" id="excursion">
+<section data-block="21 · Экскурсия" class="exc-section section-light" id="excursion">
   <div class="section-label reveal">Первый шаг</div>
   <h2 class="section-title reveal">Бесплатный разбор<br><em>твоего старта в ИИ</em></h2>
   <div class="exc-card reveal">
@@ -2685,31 +2702,31 @@ section[id]{scroll-margin-top:120px}
       <span><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/master/icons.svg#chat"></use></svg> В Telegram или Zoom</span>
       <span><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/master/icons.svg#gift"></use></svg> Бесплатно</span>
     </div>
-    <a class="exc-cta" href="/anketa/?from=excursion&amp;utm_source=master_exc">Выбрать время разбора →</a>
+    <a data-action-name="Запись" class="exc-cta" href="/anketa/?from=excursion&amp;utm_source=master_exc">Выбрать время разбора →</a>
   </div>
 </section>
 
 <div class="divider"></div>
 
 <!-- CTA FINAL -->
-<section class="cta-section" id="contact">
+<section data-block="22 · Контакты" class="cta-section" id="contact">
   <h2 class="cta-title reveal">С чего начать<br><em>именно тебе?</em></h2>
   <p class="cta-sub reveal">Можно прийти без опыта и готовой идеи. На <strong>бесплатном разборе с Александром</strong> выберешь первую задачу и узнаешь, как её выполнить. Встреча займёт 25 минут и ни к чему не обязывает.</p>
   <div class="cta-btns reveal">
-    <a href="/anketa/?from=excursion&amp;utm_source=master_final" class="btn-primary">Разобрать мой старт в ИИ →</a>
-    <a href="#pricing" class="btn-secondary">Выбрать тариф</a>
+    <a data-action-name="Запись" href="/anketa/?from=excursion&amp;utm_source=master_final" class="btn-primary">Разобрать мой старт в ИИ →</a>
+    <a data-action-name="Выбрать тариф" href="#pricing" class="btn-secondary">Выбрать тариф</a>
   </div>
-  <p class="cta-tg reveal">Удобнее в переписке? <a href="https://t.me/newhndrx?text=%D0%A1%D0%B0%D1%88%D0%B0%2C%20%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BF%D1%80%D0%BE%D0%B1%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D1%81%D0%B5%D0%B1%D1%8F%20%D0%B2%20%D0%98%D0%98%2C%20%D0%BD%D0%BE%20%D0%BF%D0%BE%D0%BA%D0%B0%20%D0%BD%D0%B5%20%D0%BF%D0%BE%D0%BD%D0%B8%D0%BC%D0%B0%D1%8E%2C%20%D1%81%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BC%D0%BD%D0%B5%20%D0%BB%D1%83%D1%87%D1%88%D0%B5%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C." target="_blank" rel="noopener">Написать в Telegram</a></p>
+  <p class="cta-tg reveal">Удобнее в переписке? <a data-action-name="Написать в Telegram" href="https://t.me/newhndrx?text=%D0%A1%D0%B0%D1%88%D0%B0%2C%20%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BF%D1%80%D0%BE%D0%B1%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D1%81%D0%B5%D0%B1%D1%8F%20%D0%B2%20%D0%98%D0%98%2C%20%D0%BD%D0%BE%20%D0%BF%D0%BE%D0%BA%D0%B0%20%D0%BD%D0%B5%20%D0%BF%D0%BE%D0%BD%D0%B8%D0%BC%D0%B0%D1%8E%2C%20%D1%81%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BC%D0%BD%D0%B5%20%D0%BB%D1%83%D1%87%D1%88%D0%B5%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C." target="_blank" rel="noopener">Написать в Telegram</a></p>
 </section>
 
 <div class="divider"></div>
 
 <!-- FOOTER -->
 </main>
-<footer>
+<footer data-block="Подвал">
   <div class="footer-top">
     <div class="footer-logo">AI — Новый Уровень 2027</div>
-    <div class="footer-copy">© 2026 · ИП Капустьянов Александр Дмитриевич<br>ИНН 780435351766 · ОГРНИП 326784700426091<br><a href="mailto:alexkapustyanov@gmail.com" style="color:inherit;text-underline-offset:3px;">alexkapustyanov@gmail.com</a> · <a href="/privacy/" target="_blank" rel="noopener" style="color:var(--c2);text-decoration:underline;text-underline-offset:3px;">Политика конфиденциальности</a></div>
+    <div class="footer-copy">© 2026 · ИП Капустьянов Александр Дмитриевич<br>ИНН 780435351766 · ОГРНИП 326784700426091<br><a data-action-name="Почта" href="mailto:alexkapustyanov@gmail.com" style="color:inherit;text-underline-offset:3px;">alexkapustyanov@gmail.com</a> · <a data-action-name="Конфиденциальность" href="/privacy/" target="_blank" rel="noopener" style="color:var(--c2);text-decoration:underline;text-underline-offset:3px;">Политика конфиденциальности</a></div>
   </div>
   <div class="footer-disclaimer">
     Доход не гарантирован. Указанные суммы — примеры, результаты индивидуальны и зависят от ваших усилий. Информация на сайте не является публичной офертой.
@@ -2891,7 +2908,7 @@ document.querySelectorAll('.module-header').forEach(function(header) {
 
 </script>
 
-<script src="/assets/course-actions.js?v=1214" defer></script>
+<script src="/assets/course-actions.js?v=360-m1" defer></script>
 <script>
   // Запрашиваем постеры и слои интерактивных сцен по мере приближения к ним.
   (() => {
@@ -2922,20 +2939,20 @@ document.querySelectorAll('.module-header').forEach(function(header) {
 <script src="director/particles.js?v=360-3" defer></script>
 <script src="director/author.js" defer></script>
 <script src="/assets/lead-ping.js?v=1214" defer></script>
-<dialog id="chromaCinema" aria-labelledby="chromaTitle">
+<dialog data-block="Трейлер" id="chromaCinema" aria-labelledby="chromaTitle">
   <div class="chroma-player">
     <div class="chroma-head">
       <div id="chromaTitle">AI — Новый Уровень <span>Трейлер · 01:58</span></div>
-      <button type="button" class="chroma-close" autofocus aria-label="Закрыть трейлер">
+      <button data-action-name="Закрыть трейлер" type="button" class="chroma-close" autofocus aria-label="Закрыть трейлер">
         <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
       </button>
     </div>
     <video controls playsinline preload="none" width="1920" height="1080" aria-label="Трейлер AI — Новый Уровень"></video>
     <div class="chroma-end" hidden>
-      <button type="button">Смотреть ещё раз</button>
-      <a href="/anketa/?from=excursion&amp;utm_source=master_hero" data-position="trailer_end" target="_blank" rel="noopener">Разобрать мой старт в ИИ ↗</a>
+      <button data-action-name="Повторить трейлер" type="button">Смотреть ещё раз</button>
+      <a data-action-name="Запись" href="/anketa/?from=excursion&amp;utm_source=master_hero" data-position="trailer_end" target="_blank" rel="noopener">Разобрать мой старт в ИИ ↗</a>
     </div>
-    <a class="chroma-fallback" href="/master/chroma/film.mp4?v=clean-1080-1" hidden>Открыть файл трейлера</a>
+    <a data-action-name="Файл трейлера" class="chroma-fallback" href="/master/chroma/film.mp4?v=clean-1080-1" hidden>Открыть файл трейлера</a>
   </div>
 </dialog>
 <script>
@@ -2949,10 +2966,10 @@ document.querySelectorAll('#program .module-card').forEach(card => {
  new MutationObserver(update).observe(card,{attributes:true,attributeFilter:['class']}); update();
 });
 if ('ResizeObserver' in window) new ResizeObserver(() => document.querySelectorAll('#program .module-card.open .module-body').forEach(body => {body.style.maxHeight = body.scrollHeight + 'px';})).observe(document.documentElement);
-</script><dialog class="media-dialog" id="mediaDialog" aria-labelledby="mediaDialogTitle">
-  <button class="media-dialog-close" type="button" aria-label="Закрыть просмотр" autofocus>×</button>
+</script><dialog data-block="Галерея" class="media-dialog" id="mediaDialog" aria-labelledby="mediaDialogTitle">
+  <button data-action-name="Закрыть просмотр" class="media-dialog-close" type="button" aria-label="Закрыть просмотр" autofocus>×</button>
   <div class="media-dialog-stage"></div>
-  <div class="media-dialog-footer"><span id="mediaDialogTitle"></span><a class="media-dialog-source" href="https://kinescope.io" target="_blank" rel="noopener">Открыть в Kinescope ↗</a></div>
+  <div class="media-dialog-footer"><span id="mediaDialogTitle"></span><a data-action-name="Открыть в Kinescope" class="media-dialog-source" href="https://kinescope.io" target="_blank" rel="noopener">Открыть в Kinescope ↗</a></div>
 </dialog>
 <script src="/master/media-gallery.js?v=360-3" defer></script>
 </body>

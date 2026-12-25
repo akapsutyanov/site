@@ -371,7 +371,24 @@ body {
 <link rel="stylesheet" href="/assets/anketa-flow.css?v=360-4">
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
-    if (['neurocreator2.ru', 'www.neurocreator2.ru'].includes(location.hostname)) {
+    // Проверки команды. Отметка действует на лендинге и в обеих анкетах.
+    window.ncTestVisit = (() => {
+      const url = new URL(location.href);
+      const flag = url.searchParams.get('nc_test');
+      const key = 'nc.course.exclude';
+      let excluded = flag === '1';
+      try {
+        if (flag === '1') localStorage.setItem(key, '1');
+        if (flag === '0') localStorage.removeItem(key);
+        excluded = localStorage.getItem(key) === '1';
+        if (flag === '1' || flag === '0') {
+          url.searchParams.delete('nc_test');
+          history.replaceState(history.state, '', url.href);
+        }
+      } catch {} // При запрете хранилища учитываем хотя бы флаг этой ссылки.
+      return excluded || navigator.webdriver || /Chrome-Lighthouse/.test(navigator.userAgent);
+    })();
+    if (!window.ncTestVisit && ['neurocreator2.ru', 'www.neurocreator2.ru'].includes(location.hostname)) {
     (function(m,e,t,r,i,k,a){
         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
@@ -396,7 +413,7 @@ body {
 <div class="page-wrap" role="main">
 
   <div class="preview-only" id="previewNote" hidden>Предпросмотр · данные никуда не отправляются</div>
-  <div class="form-header">
+  <div data-block="Вступление" class="form-header">
     <div class="form-eyebrow">
       <div class="eyebrow-dot"></div>
       Старт потока · 18 января 2027
@@ -405,14 +422,14 @@ body {
     <p class="form-sub">Что хочешь создавать с нейросетями? Расскажи о своих целях, и я подскажу в Telegram, с чего начать.</p>
   </div>
 
-  <section class="form-intro training-only" id="formIntro" aria-label="Об обучении">
+  <section data-block="Об обучении" class="form-intro training-only" id="formIntro" aria-label="Об обучении">
     <dl class="course-prices">
       <div><dt>«Мультики»</dt><dd>19&nbsp;990&nbsp;₽</dd></div>
       <div><dt>Полная программа</dt><dd>от 29&nbsp;990&nbsp;₽</dd></div>
     </dl>
-    <a class="course-link" href="/master/" data-course-link data-goal="anketa_site" data-position="intro" target="_blank" rel="noopener">Посмотреть программу на сайте <span aria-hidden="true">↗</span></a>
+    <a data-action-name="Программа · вступление" class="course-link" href="/master/" data-course-link data-goal="anketa_site" data-position="intro" target="_blank" rel="noopener">Посмотреть программу на сайте <span aria-hidden="true">↗</span></a>
     <p class="form-gift">После анкеты получишь приглашение в закрытый Telegram-канал <strong>«За&nbsp;кадром»</strong> и сможешь записаться на бесплатный разбор твоего старта в ИИ.</p>
-    <p class="tour-shortcut"><a href="/anketa/?from=excursion&amp;utm_source=anketa_intro" data-position="anketa_intro" target="_blank" rel="noopener">Сразу записаться на разбор</a> · 25 минут</p>
+    <p class="tour-shortcut"><a data-action-name="Запись" href="/anketa/?from=excursion&amp;utm_source=anketa_intro" data-position="anketa_intro" target="_blank" rel="noopener">Сразу записаться на разбор</a> · 25 минут</p>
   </section>
   <script>
   (function() {
@@ -432,14 +449,14 @@ body {
 
 <form class="form-card" id="mainForm" data-version="full" novalidate>
 
-    <div id="slotBlock" class="q-block excursion-only" role="group" aria-labelledby="slotTitle">
+    <div data-block="Выбор времени" id="slotBlock" class="q-block excursion-only" role="group" aria-labelledby="slotTitle">
       <div class="q-label" id="slotTitle">Время по Москве</div>
       <div class="slot-grid" id="slotPicker"></div>
       <div class="error-msg" id="slot-error" role="alert">Выбери время или вариант «Договориться в Telegram».</div>
     </div>
 
     <!-- Q1: ИМЯ -->
-    <div class="q-block">
+    <div data-block="Имя" class="q-block">
       <div class="q-num">Вопрос 01</div>
       <label class="q-label" for="name">Как тебя зовут?</label>
       <input class="q-input ym-disable-keys ym-hide-content" type="text" id="name" name="name" placeholder="Твоё имя" autocomplete="given-name">
@@ -447,17 +464,17 @@ body {
     </div>
 
     <!-- Q2: TELEGRAM -->
-    <div class="q-block">
+    <div data-block="Telegram" class="q-block">
       <div class="q-num">Вопрос 02</div>
       <label class="q-label" for="telegram">Твой ник в Telegram</label>
       <div class="q-hint training-only">Чтобы я мог прислать тебе материалы</div>
       <input class="q-input ym-disable-keys ym-hide-content" type="text" id="telegram" name="telegram" autocapitalize="off" spellcheck="false" placeholder="@username" autocomplete="off">
       <div class="error-msg" id="tg-error">Введи ник, например @username, или ссылку t.me/username.</div>
-      <div class="telegram-help">Нет ника? <a class="consent-link" data-goal="contact_help" href="https://t.me/newhndrx" target="_blank" rel="noopener">Напиши Александру</a></div>
+      <div class="telegram-help">Нет ника? <a data-action-name="Помощь с Telegram" class="consent-link" data-goal="contact_help" href="https://t.me/newhndrx" target="_blank" rel="noopener">Напиши Александру</a></div>
     </div>
 
     <!-- Q3: INSTAGRAM -->
-    <div class="q-block training-only">
+    <div data-block="Instagram" class="q-block training-only">
       <div class="q-num">Вопрос 03</div>
       <label class="q-label" for="instagram">Твой Instagram</label>
       <div class="q-hint">Ник в Instagram</div>
@@ -466,7 +483,7 @@ body {
     </div>
 
     <!-- Q4: EMAIL -->
-    <div class="q-block training-only">
+    <div data-block="Почта" class="q-block training-only">
       <div class="q-num">Вопрос 04</div>
       <label class="q-label" for="email">Email</label>
       <div class="q-hint">Для дополнительных материалов по обучению</div>
@@ -475,7 +492,7 @@ body {
     </div>
 
     <!-- Q5: КТО ТЫ -->
-    <div class="q-block training-only">
+    <div data-block="Опыт" class="q-block training-only">
       <div class="q-num">Вопрос 05</div>
       <div class="q-label" id="whoTitle">Кто ты сейчас?</div>
       <div class="q-hint">Выбери что подходит тебе больше всего</div>
@@ -500,7 +517,7 @@ body {
     </div>
 
     <!-- Q6: ЦЕЛЬ -->
-    <div class="q-block training-only">
+    <div data-block="Цели" class="q-block training-only">
       <div class="q-num">Вопрос 06</div>
       <div class="q-label" id="goalTitle">Что для тебя сейчас самое важное?</div>
       <div class="q-options" id="goalOptions" role="group" aria-labelledby="goalTitle">
@@ -534,7 +551,7 @@ body {
     </div>
 
     <!-- Q7: ЧТО МЕШАЕТ -->
-    <div class="q-block training-only">
+    <div data-block="Препятствия" class="q-block training-only">
       <div class="q-num">Вопрос 07</div>
       <div class="q-label" id="blockTitle">Что сейчас мешает тебе развиваться?</div>
       <div class="q-options" id="blockOptions" role="group" aria-labelledby="blockTitle">
@@ -588,55 +605,55 @@ body {
 
     <!-- SUBMIT -->
     <div class="submit-wrap">
-      <div class="consent-text" id="consentBlock">
+      <div data-block="Согласие и отправка" class="consent-text" id="consentBlock">
         <label class="data-consent" for="dataConsent">
           <input type="checkbox" id="dataConsent" name="dataConsent" aria-describedby="consent-error">
-          <span>Даю <a href="/consent/" target="_blank" rel="noopener" class="consent-link">согласие на обработку персональных данных</a> для ответа на мою заявку.</span>
+          <span>Даю <a data-action-name="Согласие" href="/consent/" target="_blank" rel="noopener" class="consent-link">согласие на обработку персональных данных</a> для ответа на мою заявку.</span>
         </label>
         <div class="error-msg" id="consent-error" role="alert">Чтобы отправить анкету, отметьте согласие на обработку данных.</div>
-        <p>Как используются данные: <a href="/privacy/" target="_blank" rel="noopener" class="consent-link">политика обработки персональных данных</a>.</p>
+        <p>Как используются данные: <a data-action-name="Политика обработки" href="/privacy/" target="_blank" rel="noopener" class="consent-link">политика обработки персональных данных</a>.</p>
       </div>
-      <div class="error-msg" id="submit-error" role="alert">Не удалось подтвердить отправку. Попробуй ещё раз или <a class="consent-link" href="https://t.me/newhndrx" target="_blank" rel="noopener">напиши Александру</a>.</div>
-      <button type="submit" class="btn-submit" id="submitBtn" disabled>Отправить анкету →</button>
+      <div class="error-msg" id="submit-error" role="alert">Не удалось подтвердить отправку. Попробуй ещё раз или <a data-action-name="Помощь после ошибки" class="consent-link" href="https://t.me/newhndrx" target="_blank" rel="noopener">напиши Александру</a>.</div>
+      <button data-action-name="Отправить анкету" type="submit" class="btn-submit" id="submitBtn" disabled>Отправить анкету →</button>
     </div>
 
-    <noscript>Включи JavaScript для отправки анкеты или <a class="consent-link" href="https://t.me/newhndrx">напиши Александру</a>.</noscript>
+    <noscript>Включи JavaScript для отправки анкеты или <a data-action-name="Связь без JS" class="consent-link" href="https://t.me/newhndrx">напиши Александру</a>.</noscript>
   </form>
 
-  <section class="success-screen" id="successScreen" tabindex="-1" aria-labelledby="okTitle">
+  <section data-block="После отправки" class="success-screen" id="successScreen" tabindex="-1" aria-labelledby="okTitle">
     <h2 class="success-title" id="okTitle">Спасибо за <span class="gold-text">ответы!</span></h2>
-    <div id="excursionConfirmation" hidden>
+    <div data-block="Запись подтверждена" id="excursionConfirmation" hidden>
       <p class="success-sub" id="slotSummary"></p>
       <p class="success-sub">На встрече разберём твой старт в ИИ и проведём экскурсию по мастерской. Я свяжусь с тобой в Telegram. Можно написать мне сразу — сообщение уже готово.</p>
-      <a class="tg-btn" id="tgBtn" data-goal="excursion_telegram" href="https://t.me/newhndrx" target="_blank" rel="noopener">
+      <a data-action-name="Telegram после записи" class="tg-btn" id="tgBtn" data-goal="excursion_telegram" href="https://t.me/newhndrx" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
         Написать Александру
       </a>
-      <p id="afterSlotInvite" class="success-note">Пока ждёшь ответа, можно <a data-goal="community_click" href="https://t.me/+OTZs0pFRdZ1mZGRi" rel="noopener noreferrer" target="_blank" class="consent-link">заглянуть в «За кадром»</a>.</p>
+      <p id="afterSlotInvite" class="success-note">Пока ждёшь ответа, можно <a data-action-name="Канал после записи" data-goal="community_click" href="https://t.me/+OTZs0pFRdZ1mZGRi" rel="noopener noreferrer" target="_blank" class="consent-link">заглянуть в «За кадром»</a>.</p>
     </div>
-    <div class="rewards training-only" id="rewards">
+    <div data-block="Закрытый канал" class="rewards training-only" id="rewards">
       <p class="success-sub">Твоё приглашение в закрытый Telegram-канал готово. Можно вступить прямо сейчас.</p>
-      <a class="tg-btn" id="communityInvite" data-goal="community_click" href="https://t.me/+OTZs0pFRdZ1mZGRi" target="_blank" rel="noopener noreferrer">Вступить в «За&nbsp;кадром»</a>
+      <a data-action-name="Канал после анкеты" class="tg-btn" id="communityInvite" data-goal="community_click" href="https://t.me/+OTZs0pFRdZ1mZGRi" target="_blank" rel="noopener noreferrer">Вступить в «За&nbsp;кадром»</a>
     </div>
-    <div class="tour-offer training-only" id="tourOffer">
+    <div data-block="Предложение экскурсии" class="tour-offer training-only" id="tourOffer">
       <h3>Хочешь разобрать свой старт в ИИ?</h3>
       <p class="success-sub">За 25 минут вместе выберем направление и идею для первой работы. Покажу мастерскую изнутри. Разбор бесплатный.</p>
-      <button id="offerTour" type="button" class="btn-submit" aria-expanded="false" aria-controls="followup">Выбрать время разбора</button>
+      <button data-action-name="Выбрать время после анкеты" data-goal="excursion_click" data-position="after_anketa" id="offerTour" type="button" class="btn-submit" aria-expanded="false" aria-controls="followup">Выбрать время разбора</button>
       <div id="followup" hidden></div>
       <p class="same-contact">Имя и Telegram уже есть в анкете.</p>
     </div>
-    <a href="/master/" data-course-link data-goal="anketa_site" data-position="thanks" target="_blank" rel="noopener" class="course-link">Посмотреть программу на сайте <span aria-hidden="true">↗</span></a>
+    <a data-action-name="Программа · после отправки" href="/master/" data-course-link data-goal="anketa_site" data-position="thanks" target="_blank" rel="noopener" class="course-link">Посмотреть программу на сайте <span aria-hidden="true">↗</span></a>
   </section>
 
-  <footer class="anketa-footer">
-    © 2026 · ИП Капустьянов Александр Дмитриевич<br>ИНН 780435351766 · ОГРНИП 326784700426091<br><a href="mailto:alexkapustyanov@gmail.com" style="color:inherit;text-underline-offset:3px;">alexkapustyanov@gmail.com</a><br>
-    <a href="/privacy/" target="_blank" rel="noopener">Политика конфиденциальности</a> · Информация на сайте не является публичной офертой
+  <footer data-block="Подвал" class="anketa-footer">
+    © 2026 · ИП Капустьянов Александр Дмитриевич<br>ИНН 780435351766 · ОГРНИП 326784700426091<br><a data-action-name="Почта" href="mailto:alexkapustyanov@gmail.com" style="color:inherit;text-underline-offset:3px;">alexkapustyanov@gmail.com</a><br>
+    <a data-action-name="Конфиденциальность" href="/privacy/" target="_blank" rel="noopener">Политика конфиденциальности</a> · Информация на сайте не является публичной офертой
   </footer>
 
 </div>
 
-<script src="/assets/course-actions.js?v=1214" defer></script>
+<script src="/assets/course-actions.js?v=360-m1" defer></script>
 <script src="/assets/lead-ping.js?v=1214" defer></script>
-<script src="/assets/anketa-flow.js?v=360-4" defer></script>
+<script src="/assets/anketa-flow.js?v=360-m1" defer></script>
 </body>
 </html>

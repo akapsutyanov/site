@@ -51,7 +51,16 @@ function buildSlotPicker(){
   }
   box.innerHTML = html + '<label class="slot wide"><input type="radio" name="slot" value="Договориться в Telegram">' +
     '<span class="sh">Договориться в Telegram</span></label>';
-  box.onchange = function() { hideError('slot-error'); record('excursion_slot'); };
+  // Track the seven controls by position, without sending the requested date.
+  box.querySelectorAll('input').forEach((input, i) => {
+    input.dataset.actionName = i === SLOT_TIMES.length * SLOT_DAYS ? 'Договориться в Telegram' :
+      'День ' + (1 + Math.floor(i / SLOT_TIMES.length)) + ' · ' + SLOT_TIMES[i % SLOT_TIMES.length];
+  });
+  box.onchange = function(event) {
+    hideError('slot-error');
+    choice = event.target.closest('.wide') ? 'Договориться в Telegram' : 'Из расписания';
+    record('excursion_slot', {choice});
+  };
 }
 
 const get = id => document.getElementById(id);
@@ -67,16 +76,19 @@ let saved = null;
 let followUp = false;
 let started = false;
 let sending = false;
+let choice = '';
+let contactsStarted = false;
 const sourceTags = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']
   .map(k => params.get(k)).filter(Boolean);
 const placement = params.get('entry');
-const entry = ['hero','outcomes','pricing','floatingCta','excursion','cabinet','contact','anketa_intro'].includes(placement) ? placement : '';
+const entry = ['hero','outcomes','pricing','floatingCta','excursion','cabinet','contact','anketa_intro','trailer_end'].includes(placement) ? placement : '';
 function record(goal, fields) {
-  window.courseGoal?.(goal, { route: kind(), entry: entry || 'other', ...fields });
+  window.courseGoal?.(goal, { route: kind(), entry: followUp ? 'after_anketa' : entry || 'other', ...fields });
 }
 function hideError(id) { get(id)?.classList.remove('show'); }
 function showError(id) { get(id)?.classList.add('show'); }
 function label() {
+  btn.dataset.actionName = isTour() ? 'Записаться на разбор' : 'Отправить анкету';
   btn.textContent = isTour() ? 'Записаться на разбор' : 'Отправить анкету →';
 }
 
@@ -90,9 +102,9 @@ function showSuccess(payload) {
     const otherTime = payload.slot === 'Договориться в Telegram';
     get('slotSummary').textContent = otherTime ? 'Подберём время в переписке.' : 'Желаемое время — ' + payload.slot + '.';
     const chatTime = otherTime ? 'Другое время — напишу, договоримся' : payload.slot.replace(/ \d{4},/, ',');
-    // Keep the assistant's trigger. The spreadsheet also needs the year.
-    const msg = 'Привет! Записался(ась) на экскурсию.' +
-      (payload.name.length <= 120 ? ' Меня зовут ' + payload.name + '.' : '') + ' Удобное время: ' + chatTime;
+    // Keep personal details in the submitted lead, out of tracked outgoing URLs.
+    const msg = 'Привет! Записался(ась) на экскурсию. Удобное время: ' + chatTime;
+    get('tgBtn').dataset.position = followUp ? 'after_anketa' : entry || 'other';
     get('tgBtn').href = 'https://t.me/newhndrx?text=' + encodeURIComponent(msg);
     get('excursionConfirmation').hidden = false;
     get('afterSlotInvite').hidden = followUp;
@@ -112,7 +124,6 @@ function showSuccess(payload) {
 function openOffer() {
   if (!saved || followUp) return;
   followUp = true;
-  record('excursion_open');
   const offer = get('offerTour');
   offer.setAttribute('aria-expanded', 'true');
   offer.hidden = true;
@@ -130,6 +141,7 @@ function openOffer() {
   btn.disabled = false;
   get('slotTitle').tabIndex = -1;
   get('slotTitle').focus({preventScroll:true});
+  record('excursion_open');
   panel.scrollIntoView({block:'nearest'});
 }
 get('offerTour').addEventListener('click', openOffer);
@@ -214,6 +226,10 @@ form.addEventListener('input', event => {
   const name = event.target.name;
   const id = Object.keys(errorFields).find(k => errorFields[k] === name);
   if (id && event.target.hasAttribute('aria-invalid')) fieldError(id,false);
+  if (isExcursion && !contactsStarted && (name === 'name' || name === 'telegram')) {
+    contactsStarted = true;
+    record('excursion_start');
+  }
   if (!started && !isTour()) {
     started = true;
     record('anketa_start');
@@ -226,6 +242,7 @@ form.addEventListener('submit', async event => {
   const payload = readForm();
   if (!payload) return;
   sending = true;
+  record(isTour() ? 'excursion_submit' : 'anketa_submit', isTour() ? {choice} : {});
   btn.disabled = true;
   btn.textContent = 'Отправляю…';
   const fields = [...form.querySelectorAll('input, textarea')];
@@ -245,18 +262,16 @@ form.addEventListener('submit', async event => {
     sending = false;
     fields.forEach(el => { el.disabled = false; });
   }
+  record(isTour() ? 'excursion_saved' : 'anketa_saved', isTour() ? {choice} : {});
   showSuccess(payload);
-  record(isTour() ? 'excursion_saved' : 'anketa_saved');
   if (followUp) record('excursion_after_anketa');
   if (!preview) window.ncPing?.({kind:'anketa', ...payload});
 });
 
-if (isExcursion) {
-  buildSlotPicker();
-  record('excursion_open');
-}
+if (isExcursion) buildSlotPicker();
 label();
 btn.disabled = false;
+record(isExcursion ? 'excursion_open' : 'anketa_open');
 if (preview) {
   get('previewNote').hidden = false;
   if (!isExcursion && params.get('preview') === 'thanks') {
