@@ -21,7 +21,9 @@
   let waitTimer;
   let resumeAt = 0;
 
-  const canRun = () => visible && !document.hidden && !dialog.open && !frozen;
+  const card = document.getElementById('ny-view');
+  const canRun = () => visible && !document.hidden && !dialog.open && !card?.open && !frozen;
+  if(card)new MutationObserver(sync).observe(card,{attributes:true,attributeFilter:['open']});
 
   function paint() {
     toggle.classList.toggle('off', background.paused);

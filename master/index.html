@@ -1500,7 +1500,7 @@ section[id]{scroll-margin-top:120px}
 </style>
 <!-- При изменении стилей запустить python3 .github/scripts/landing-css.py -->
 <link rel="stylesheet" href="/master/landing.css?v=2aee1aeef2b6">
-<script src="/master/chroma/cinema.js?v=360-4" defer></script>
+<script src="/master/chroma/cinema.js?v=360-ny1" defer></script>
 
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
@@ -1533,6 +1533,7 @@ section[id]{scroll-margin-top:120px}
     }
 </script>
 <!-- /Yandex.Metrika counter -->
+<link rel="stylesheet" href="/master/winter/silver.css?v=27-1">
 </head>
 <body class="typefirst">
 <noscript><div><img src="https://mc.yandex.ru/watch/110333069" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
@@ -1542,7 +1543,7 @@ section[id]{scroll-margin-top:120px}
 
 <!-- NAV -->
 <nav data-area="Меню">
-  <a data-action-name="Логотип" href="#course" class="nav-logo">AI — Новый Уровень 2027</a>
+  <a data-action-name="Логотип" href="#course" class="nav-logo">AI — Новый Уровень&nbsp;<span class="ny-year">2<span>0</span>27</span></a>
   <ul class="nav-links">
     <li><a data-action-name="За кадром" href="#scene">За кадром</a></li>
     <li><a data-action-name="Работы" href="#works">Работы</a></li>
@@ -1582,6 +1583,7 @@ section[id]{scroll-margin-top:120px}
 <main>
 <!-- Сопровождение 360° · Кино -->
 <section data-block="01 · Первый экран" class="vaHero" data-enter id="course">
+  <div class="ny-pair" aria-hidden="true"><i></i><i></i></div>
   <div class="chroma-backfilm" aria-hidden="true">
     <noscript><style>.chroma-backfilm video{background:center/cover url(/master/chroma/cover.webp)}</style></noscript>
     <video id="chromaBackground" width="1024" height="640" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto"
@@ -1671,6 +1673,7 @@ section[id]{scroll-margin-top:120px}
     <div class="dc-orbit-box">
       <div class="dc-orbit" role="group" aria-label="Пять этапов сопровождения. Выбирай цифру или вращай орбиту">
         <div class="dc-halo" aria-hidden="true"></div>
+        <div class="ny-glass" aria-hidden="true"><i></i></div>
         <canvas class="dc-dust" aria-hidden="true" width="1000" height="840"></canvas>
         <canvas class="dc-rim" aria-hidden="true" width="1000" height="840"></canvas>
         <svg class="dc-figure" viewBox="290 180 220 310" aria-hidden="true">
@@ -2972,5 +2975,33 @@ if ('ResizeObserver' in window) new ResizeObserver(() => document.querySelectorA
   <div class="media-dialog-footer"><span id="mediaDialogTitle"></span><a data-action-name="Открыть в Kinescope" class="media-dialog-source" href="https://kinescope.io" target="_blank" rel="noopener">Открыть в Kinescope ↗</a></div>
 </dialog>
 <script src="/master/media-gallery.js?v=360-3" defer></script>
+<aside id="ny-gift" data-area="Новогодний подарок" aria-label="Новогодний подарок" hidden>
+  <button type="button" class="ny-make" data-action-name="Открыть подарок" aria-label="Сгенерируй свой подарок" aria-haspopup="dialog" aria-controls="ny-view">
+    <img alt="" src="/master/winter/gift.webp" width="84" height="84" decoding="async">
+    <span><small>Новогодняя открытка</small>Сгенерируй свой подарок</span>
+  </button>
+  <button type="button" class="ny-x" data-action-name="Свернуть подарок" aria-label="Свернуть подарок"></button>
+</aside>
+<dialog id="ny-view" data-block="Новогодняя открытка" aria-label="Твоя новогодняя открытка">
+ <div class="ny-sheet">
+  <div class="ny-stage">
+    <img id="ny-image" alt="" hidden>
+    <div class="ny-message" role="status" aria-live="polite"></div>
+    <button class="ny-x" autofocus type="button" data-action-name="Закрыть открытку" aria-label="Закрыть открытку"></button>
+  </div>
+  <div class="ny-tools">
+   <a class="ny-save" download data-action-name="Сохранить открытку" aria-label="Сохранить открытку в PNG">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 1 1 1h14q1 0 1-1v-3"/></svg>Сохранить
+   </a>
+   <button type="button" class="ny-next" data-action-name="Ещё одну" aria-label="Сгенерировать другую открытку">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v5h-5m5 0A8.3 8.3 0 0 0 5 7M4 19v-5h5m-5 0a8.3 8.3 0 0 0 15 3"/></svg>Ещё одну
+   </button>
+   <button type="button" class="ny-share" hidden data-action-name="Поделиться открыткой" aria-label="Поделиться открыткой" title="Поделиться">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M8 10H5q-1 0-1 1v9q0 1 1 1h14q1 0 1-1v-9q0-1-1-1h-3"/></svg>
+   </button>
+  </div>
+ </div>
+</dialog>
+<script src="/master/winter/cards.js?v=27-1" defer></script>
 </body>
 </html>
