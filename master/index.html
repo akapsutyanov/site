@@ -1534,6 +1534,7 @@ section[id]{scroll-margin-top:120px}
 </script>
 <!-- /Yandex.Metrika counter -->
 <link rel="stylesheet" href="/master/winter/silver.css?v=27-1">
+<link rel="stylesheet" href="/master/mobile-hero-compact.css?v=2" media="(max-width:760px) and (orientation:portrait)">
 </head>
 <body class="typefirst">
 <noscript><div><img src="https://mc.yandex.ru/watch/110333069" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
@@ -1562,6 +1563,16 @@ section[id]{scroll-margin-top:120px}
     <span></span><span></span><span></span>
   </button>
 </nav>
+<script>
+  // Шапка остаётся прозрачной только в начале первого кадра.
+  if (!document.documentElement.classList.contains('srok')) {
+    const nav = document.querySelector('nav[data-area]');
+    const setCover = () => nav.classList.toggle('over-film', window.scrollY < 34);
+    setCover();
+    addEventListener('scroll', setCover, {passive:true});
+    addEventListener('pageshow', setCover);
+  }
+</script>
 <!-- выпадающее мобильное меню -->
 <div data-area="Мобильное меню" class="nav-mobile" id="navMobile" role="navigation" aria-label="Разделы курса">
   <a data-action-name="Сопровождение 360°" href="#outcomes">Сопровождение 360°</a><a data-action-name="За кадром" href="#scene">За кадром</a>
@@ -1614,7 +1625,7 @@ section[id]{scroll-margin-top:120px}
     <div class="chroma-movie-action">
       <a data-action-name="Трейлер" class="chroma-watch chroma-cue" id="chromaOpen" href="/master/chroma/film.mp4?v=clean-1080-1" aria-label="Смотреть трейлер со звуком, 1 минута 58 секунд">
         <span class="chroma-playglass"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 4.82C6.6 3.57 7.95 2.8 9 3.48l11.18 7.17c1 .64 1 2.06 0 2.70L9 20.52c-1.05.68-2.4-.09-2.4-1.34Z"/></svg></span>
-        <span class="chroma-listen">Смотреть трейлер</span>
+        <span class="chroma-listen"><span>Смотреть </span>трейлер</span>
         <span class="chroma-duration">01:58</span>
       </a>
       <button data-action-name="Фоновое видео" type="button" class="chroma-freeze off" aria-controls="chromaBackground" aria-label="Запустить фон" hidden>
@@ -1627,7 +1638,7 @@ section[id]{scroll-margin-top:120px}
     <a data-action-name="Система 360°" class="system-name" href="#outcomes" data-goal="support_360_click" data-position="hero">
       <svg width="35" height="22" viewBox="0 0 42 26" fill="none" aria-hidden="true"><g transform="rotate(-16 21 13)" stroke="currentColor">
        <ellipse cx="21" cy="13" rx="19" ry="7" stroke-width="1.25"/><ellipse cx="21" cy="13" rx="19" ry="7" stroke-opacity=".5" transform="rotate(34 21 13)"/><circle cx="7.5" cy="18" r="2.6" stroke="none" fill="#fff"/></g></svg>
-      Система сопровождения 360°</a>
+      <span><span class="system-prefix">Система сопровождения</span><span class="short-name" hidden>Сопровождение</span> 360°</span></a>
     <h1 class="vaTitle">С нуля до портфолио<br><em>из трёх ИИ-роликов</em></h1>
     <p class="vaSub">За <b>6 недель</b> научишься создавать рекламу и мультфильмы с&nbsp;ИИ.</p>
     <p class="vaSupport">Свой черновик ты сможешь сверить с примерами из уроков, доработать с куратором или разобрать лично со мной.</p>
@@ -3002,6 +3013,6 @@ if ('ResizeObserver' in window) new ResizeObserver(() => document.querySelectorA
   </div>
  </div>
 </dialog>
-<script src="/master/winter/cards.js?v=27-1" defer></script>
+<script src="/master/winter/cards.js?v=27-2" defer></script>
 </body>
 </html>

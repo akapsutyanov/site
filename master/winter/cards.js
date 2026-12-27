@@ -6,6 +6,7 @@
        status=$('.ny-message'), close=$('#ny-view .ny-x'), small=matchMedia('(max-width:760px), (min-width:761px) and (max-width:960px) and (orientation:portrait)'),
        motion=matchMedia('(prefers-reduced-motion: reduce)'), mode=new URLSearchParams(location.search).get('gift');
  if(!gift || !modal || !modal.showModal) return;
+ const cinemaPhone=matchMedia('(max-width:760px) and (orientation:portrait)');
  const ring=$('#outcomes .dc-orbit');
  function light(x,y){
   ring.style.setProperty('--x',x+'%');
@@ -142,7 +143,7 @@
  function place(){
   const narrow=small.matches||innerHeight<=670||innerWidth<=960;
   const r=scene.getBoundingClientRect();
-  const compact=dismissed || (narrow ? scrollY>84 : scrollY>innerHeight*.85);
+  const compact=cinemaPhone.matches && !document.documentElement.classList.contains("srok") || dismissed || (narrow ? scrollY>84 : scrollY>innerHeight*.85);
   const busy=float.classList.contains('show')||(r.top<innerHeight-65 && r.bottom>innerHeight-150);
   gift.classList.toggle('compact',compact);
   gift.classList.toggle('obscured',busy&&!small.matches);
