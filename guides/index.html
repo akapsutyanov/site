@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="canonical" href="https://neurocreator2.ru/guides/">
-<title>Гайды и промпты | AI — Новый Уровень</title>
-<meta name="description" content="Все бесплатные гайды по нейросетям в одном месте: готовые промпты для видео, портретов, товарной съёмки и оживления картин.">
+<title>Гайды по нейросетям для фото и видео | AI — Новый Уровень</title>
+<meta name="description" content="Пошаговые разборы и промпты для видео, мультфильмов, портретов и рекламы с ИИ. Смотри примеры, скачивай кадры и рассчитывай стоимость первого заказа.">
 <meta name="theme-color" content="#060608">
 <link rel="icon" type="image/png" href="../master/favicon.png">
 <meta property="og:type" content="website">
@@ -127,7 +127,22 @@ footer a{color:var(--c3);text-decoration:underline;text-underline-offset:3px}
   .grid{grid-template-columns:1fr}
   .cta{padding:34px 20px}
 }
+
+html{scroll-padding-top:18px}
+.jump{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 20px;margin-top:12px}
+.jump a{font-size:14px;min-height:44px;display:inline-flex;align-items:center;color:#e7c7a6;text-underline-offset:5px}
+#practice h2{font:500 clamp(36px,6vw,54px)/1.04 'Cormorant Garamond',Georgia,serif;letter-spacing:-.03em;margin:0 0 29px}
+#practice .sect-lbl,.g-n{color:#b4b4bb}
+.explore{color:#eeeeed;display:grid;grid-template-columns:24px 70px 1fr 22px;gap:20px;align-items:center;padding:15px 0;border-top:1px solid #2c2d31;text-decoration:none}
+.explore:last-child{border-bottom:1px solid #2c2d31}
+.explore span{font-size:13px;font-weight:500;color:#e7c7a6}
+.explore strong{font:500 clamp(16px,2.4vw,20px)/1.36 Montserrat,sans-serif;letter-spacing:-.02em}
+.explore img{border-radius:4px;object-fit:cover;transition:transform .23s}
+.explore:hover img{transform:scale(1.03)}
+.explore:hover strong{color:#e7c7a6}
+@media(max-width:600px){.explore{grid-template-columns:50px 1fr 17px;gap:12px}.explore img{width:50px;height:50px}.explore span:first-child{display:none}.jump a{font-size:13px}.jump{column-gap:13px}}
 </style>
+<script type="application/ld+json">{"@type":"ItemList","@context":"https://schema.org","name":"Создание изображений и видео с нейросетями","itemListElement":[{"@type":"ListItem","position":1,"url":"https://neurocreator2.ru/guides/obuchenie-neyrosetyam-s-nulya/","name":"Как начать работать с нейросетями с нуля"},{"@type":"ListItem","position":2,"url":"https://neurocreator2.ru/guides/kak-ozhivit-foto/","name":"Как оживить фото в нейросети"},{"@type":"ListItem","position":3,"url":"https://neurocreator2.ru/guides/prompt-dlya-video/","name":"Как написать промпт для видео"},{"@type":"ListItem","position":4,"url":"https://neurocreator2.ru/guides/kak-sdelat-ii-fotosessiyu/","name":"Как сделать ИИ-фотосессию по своему фото"},{"@type":"ListItem","position":5,"url":"https://neurocreator2.ru/guides/kak-sozdat-personazha/","name":"Как сохранить лицо героя в разных сценах"},{"@type":"ListItem","position":6,"url":"https://neurocreator2.ru/guides/kak-sdelat-multfilm/","name":"Как сделать первый мультфильм с нуля"},{"@type":"ListItem","position":7,"url":"https://neurocreator2.ru/guides/kak-sozdat-multserial/","name":"Как создать мультсериал с нейросетями"},{"@type":"ListItem","position":8,"url":"https://neurocreator2.ru/guides/kak-napisat-scenariy-reels/","name":"Как написать сценарий Reels с ИИ"},{"@type":"ListItem","position":9,"url":"https://neurocreator2.ru/guides/reklama-tovara-s-ii/","name":"Как сделать рекламный ролик для товара"},{"@type":"ListItem","position":10,"url":"https://neurocreator2.ru/guides/kak-zarabotat-na-neyrosetyah/","name":"Как найти первый заказ и рассчитать цену"},{"@type":"ListItem","position":11,"url":"https://neurocreator2.ru/guides/novogodnyaya-otkrytka-s-ii/","name":"Как сделать новогоднюю открытку по фото"}]}</script>
 </head>
 <body>
 <div class="bg-glow"></div>
@@ -136,7 +151,8 @@ footer a{color:var(--c3);text-decoration:underline;text-underline-offset:3px}
   <header>
     <div class="eyebrow">AI — Новый Уровень</div>
     <h1>Гайды и <em>промпты</em></h1>
-    <p class="intro">Всё, что я показываю в роликах, — собрано здесь. <b>Готовые промпты, которые можно скопировать и повторить сегодня.</b> Бесплатно, без регистраций.</p>
+    <p class="intro">Как оживить фото, снять рекламу или собрать мультфильм с нуля. <b>Смотри примеры и забирай промпты для своих проектов.</b></p>
+    <p class="jump"><a href="#practice">Разборы по шагам ↓</a><a href="#prompts">К промптам ↓</a></p>
 
     <div class="mclass">
       <a class="mc-thumb" href="../bonus/?from=guides">
@@ -152,18 +168,24 @@ footer a{color:var(--c3);text-decoration:underline;text-underline-offset:3px}
     </div>
   </header>
 
-  <section class="sect">
+  <section class="sect" id="practice" aria-labelledby="breakdowns">
+    <div class="sect-lbl">Практика с ИИ</div>
+    <h2 id="breakdowns">Что хочешь сделать?</h2>
+    <a class="explore" href="/guides/obuchenie-neyrosetyam-s-nulya/"><span>01</span><img src="/master/hero-room-black.jpg" alt="" loading="lazy" decoding="async" width="70" height="52"><strong>Как начать работать с нейросетями с нуля</strong><span aria-hidden="true">↗</span></a>
+    <a class="explore" href="/guides/kak-ozhivit-foto/"><span>02</span><img src="/master/director/blog.jpg" alt="" loading="lazy" decoding="async" width="70" height="52"><strong>Как оживить фото в нейросети</strong><span aria-hidden="true">↗</span></a>
+    <a class="explore" href="/guides/prompt-dlya-video/"><span>03</span><img src="/master/director/worlds-start.jpg" alt="" loading="lazy" decoding="async" width="70" height="52"><strong>Как написать промпт для видео</strong><span aria-hidden="true">↗</span></a>
+    <a class="explore" href="/guides/kak-sdelat-ii-fotosessiyu/"><span>04</span><img src="/looks/hero-black.jpg" alt="" loading="lazy" decoding="async" width="70" height="52"><strong>Как сделать ИИ-фотосессию по своему фото</strong><span aria-hidden="true">↗</span></a>
+    <a class="explore" href="/guides/kak-sozdat-personazha/"><span>05</span><img src="/srok-4/previews/asset-03.webp" alt="" loading="lazy" decoding="async" width="70" height="52"><strong>Как сохранить лицо героя в разных сценах</strong><span aria-hidden="true">↗</span></a>
+    <a class="explore" href="/guides/kak-sdelat-multfilm/"><span>06</span><img src="/svekrov/assets/loc-kitchen-before.webp" alt="" loading="lazy" decoding="async" width="70" height="52"><strong>Как сделать первый мультфильм с нуля</strong><span aria-hidden="true">↗</span></a>
+    <a class="explore" href="/guides/kak-sozdat-multserial/"><span>07</span><img src="/master/director/bunny.jpg" alt="" loading="lazy" decoding="async" width="70" height="52"><strong>Как создать мультсериал с нейросетями</strong><span aria-hidden="true">↗</span></a>
+    <a class="explore" href="/guides/kak-napisat-scenariy-reels/"><span>08</span><img src="/sitcom/poster.jpg" alt="" loading="lazy" decoding="async" width="70" height="52"><strong>Как написать сценарий Reels с ИИ</strong><span aria-hidden="true">↗</span></a>
+    <a class="explore" href="/guides/reklama-tovara-s-ii/"><span>09</span><img src="/magnet/poster.jpg" alt="" loading="lazy" decoding="async" width="70" height="52"><strong>Как сделать рекламный ролик для товара</strong><span aria-hidden="true">↗</span></a>
+    <a class="explore" href="/guides/kak-zarabotat-na-neyrosetyah/"><span>10</span><img src="/master/director/brand.jpg" alt="" loading="lazy" decoding="async" width="70" height="52"><strong>Как найти первый заказ и рассчитать цену</strong><span aria-hidden="true">↗</span></a>
+    <a class="explore" href="/guides/novogodnyaya-otkrytka-s-ii/"><span>11</span><img src="/master/winter/rabbit.webp" alt="" loading="lazy" decoding="async" width="70" height="52"><strong>Как сделать новогоднюю открытку по фото</strong><span aria-hidden="true">↗</span></a>
+  </section>
+  <section class="sect" id="prompts">
     <div class="sect-lbl">Гайды с промптами</div>
     <div class="grid">
-    <a class="gcard" href="/guides/kak-sozdat-multserial/">
-      <div class="g-top">
-        <img src="/master/director/bunny.jpg" width="46" height="46" style="object-fit:cover;border-radius:8px" alt="" loading="lazy">
-        <span class="g-n">«Срок» · 4 серия</span>
-      </div>
-      <div class="g-t">Как создать мультсериал с нейросетями</div>
-      <div class="g-d">Миша кладёт зайца в папину сумку. Сцена по секундам, шесть референсов и промпт для видео.</div>
-      <span class="g-go">Разобрать сцену →</span>
-    </a>
     <a class="gcard" href="../skydrop/">
       <div class="g-top">
         <img src="../skydrop/refs/04-airplane.jpg" width="46" height="46" style="object-fit:cover;border-radius:8px" alt="" loading="lazy">
