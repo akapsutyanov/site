@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru" data-type="service" data-motion="live">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="page-type" content="service">
+<meta name="site-kind" content="other">
+<title>Как создать мультсериал с помощью нейросетей с нуля — «Срок»</title>
+<meta name="description" content="Александр Капустьянов разбирает сцену из мультсериала «Срок». Как придумать действие, сохранить внешность героя и собрать два плана. Видео, примеры и промпт.">
+<meta name="author" content="Александр Капустьянов">
+<meta name="theme-color" content="#090a0c">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://neurocreator2.ru/guides/kak-sozdat-multserial/">
+<link rel="icon" href="/master/favicon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="AI — Новый Уровень">
+<meta property="og:title" content="Как создать мультсериал с нейросетями. Разбор «Срока»">
+<meta property="og:description" content="Миша кладёт зайца в папину сумку. Смотри сцену и попробуй собрать свою по шагам.">
+<meta property="og:image" content="https://neurocreator2.ru/mult-skill/media/share.jpg">
+<meta property="og:url" content="https://neurocreator2.ru/guides/kak-sozdat-multserial/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/master/director/fonts.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="article.css">
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/moments/moments.js"></script>
+<link rel="preload" href="/master/director/bunny.jpg" as="image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Article","@id":"https://neurocreator2.ru/guides/kak-sozdat-multserial/#article","mainEntityOfPage":"https://neurocreator2.ru/guides/kak-sozdat-multserial/","inLanguage":"ru","headline":"Как создать мультсериал с помощью нейросетей с нуля","author":{"@type":"Person","name":"Александр Капустьянов","url":"https://neurocreator2.ru/master/#author"},"datePublished":"2026-12-30","image":["https://neurocreator2.ru/mult-skill/media/share.jpg","https://neurocreator2.ru/master/director/bunny.jpg"],"video":{"@id":"https://neurocreator2.ru/guides/kak-sozdat-multserial/#video"}},
+ {"@type":"VideoObject","@id":"https://neurocreator2.ru/guides/kak-sozdat-multserial/#video","name":"Пусть с тобой поспит. Сцена из четвёртой серии «Срока»","description":"Миша кладёт любимого зайца в дорожную сумку отца.","thumbnailUrl":"https://neurocreator2.ru/master/director/bunny.jpg","uploadDate":"2026-12-05","duration":"PT14S","inLanguage":"ru","contentUrl":"https://neurocreator2.ru/mult-skill/media/rabbit.mp4"},
+ {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Гайды и промпты","item":"https://neurocreator2.ru/guides/"},{"@type":"ListItem","position":2,"name":"Мультсериал с нейросетями","item":"https://neurocreator2.ru/guides/kak-sozdat-multserial/"}]}
+]}
+</script>
+<script defer src="article.js"></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    // Проверки команды. Отметка действует на лендинге и в обеих анкетах.
+    window.ncTestVisit = (() => {
+      const url = new URL(location.href);
+      const flag = url.searchParams.get('nc_test');
+      const key = 'nc.course.exclude';
+      let excluded = flag === '1';
+      try {
+        if (flag === '1') localStorage.setItem(key, '1');
+        if (flag === '0') localStorage.removeItem(key);
+        excluded = localStorage.getItem(key) === '1';
+        if (flag === '1' || flag === '0') {
+          url.searchParams.delete('nc_test');
+          history.replaceState(history.state, '', url.href);
+        }
+      } catch {} // При запрете хранилища учитываем хотя бы флаг этой ссылки.
+      return excluded;
+    })();
+    if (!window.ncTestVisit && ['neurocreator2.ru', 'www.neurocreator2.ru'].includes(location.hostname)) {
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.fetchPriority="low",k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=110333069', 'ym');
+
+    ym(110333069, 'init', {ssr:true, webvisor:false, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    }
+</script>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip-link" href="#content">Перейти к разбору</a>
+<nav class="wrap" aria-label="Навигация"><a class="brand" href="/master/">AI — Новый <em>Уровень</em></a><a href="/guides/">Все гайды <span aria-hidden="true">↗</span></a></nav></header>
+<main id="content">
+<section class="hero" data-enter aria-labelledby="headline">
+<div class="wrap opening">
+  <div>
+    <a class="author" rel="author" href="/master/#author"><img src="/earth/assets/author.jpg" alt="" width="42" height="42">Александр Капустьянов</a>
+    <h1 id="headline">Как создать <em>мультсериал</em> с&nbsp;нейросетями</h1>
+    <p class="lead">В четвёртой серии «Срока» папа собирает вещи. Миша приносит ему своего зайца. Покажу, как я собрал эти 14&nbsp;секунд из двух планов.</p>
+    <div class="links"><a class="btn" href="#prompt">Забрать промпт <span aria-hidden="true">↓</span></a><a class="text" href="#story">Разобрать сцену</a></div>
+  </div>
+  <div class="film" id="screen" data-enter-media>
+    <video id="movie" controls playsinline preload="none" width="480" height="854" poster="/master/director/bunny.jpg" aria-label="Срок. Серия «Вещи», фрагмент с Мишей и зайцем">
+      <source src="/mult-skill/media/rabbit.mp4" type="video/mp4">
+      <track kind="captions" src="/mult-skill/media/scene-ru.vtt" srclang="ru" label="Русский">
+      <a href="/mult-skill/media/rabbit.mp4">Открыть видео</a>
+    </video>
+    <button id="watch" type="button" hidden aria-label="Смотреть сцену со звуком"><span aria-hidden="true">▶</span> Смотреть сцену</button>
+  </div>
+</div>
+</section>
+<section id="story" class="chapter wrap" aria-labelledby="story-title">
+  <div class="split">
+    <div><p class="tag">01 &nbsp; / &nbsp; Сценарий</p>
+      <h2 id="story-title">«Пусть с тобой <em>поспит»</em></h2>
+      <p>Если бы я написал «мальчик грустит, потому что папа уходит», в кадре легко могли появиться слёзы. А мне хотелось, чтобы Миша решил папину проблему. Он знает, что одному засыпать страшно. Поэтому отдаёт зайца.</p>
+      <p>Для первой серии придумай похожий жест. Например, две сестры освобождают квартиру. Одна складывает вещи в коробки, а вторая всё ещё поливает цветы. Уже понятно, кому тяжелее уезжать.</p>
+      <div class="stills">
+        <img src="/srok-4/previews/b02-open-zipper.webp" alt="В открытой сумке лежат папины футболки" width="480" height="854" loading="lazy">
+        <img src="/srok-4/previews/b04-rabbit-patch.webp" alt="Поверх футболок Миша положил игрушку с зашитой лапой" width="480" height="854" loading="lazy">
+      </div>
+    </div>
+    <div class="beats">
+      <h3>Как я поставил камеру</h3>
+      <p>Нажми на время, чтобы посмотреть нужный момент в ролике.</p>
+      <ol>
+        <li><a href="#screen" data-time="0" aria-label="Смотреть с начала">00:00 <span aria-hidden="true">↗</span></a><p>Камера на высоте глаз Миши. Пока он идёт к кровати, камера чуть отъезжает, чтобы в кадре осталась сумка.</p></li>
+        <li><a href="#screen" data-time="5.5" aria-label="Смотреть с реплики">00:05 <span aria-hidden="true">↗</span></a><p>Заяц уже лежит на одежде. Миша отпускает игрушку, поднимает глаза и произносит свою единственную фразу.</p></li>
+        <li><a href="#screen" data-time="9" aria-label="Смотреть реакцию отца">00:09 <span aria-hidden="true">↗</span></a><p>Склейка на отца через плечо сына. Папа отпускает молнию и придерживает зайца. Этого движения хватает для ответа.</p></li>
+      </ol>
+    </div>
+  </div>
+</div>
+</section>
+<section class="chapter" id="refs" aria-labelledby="ref-title">
+<div class="wrap">
+  <p class="tag">02 &nbsp; / &nbsp; Подготовка кадров</p>
+  <h2 id="ref-title">Как сохранить внешность <em>персонажа</em></h2>
+  <div class="split refs">
+    <div>
+      <p>Для Миши я использую одну карту персонажа. На ней видно лицо, причёску и пропорции тела с разных сторон. Для домашней сцены я переодел его в пижаму, сохранив черты лица.</p>
+      <p>Дальше собрал шесть изображений для генератора. Первые три задают героев, четвёртое — комнату. Сумку и зайца добавил отдельно, чтобы после склейки сохранились цвет ткани и загнутое ухо.</p>
+      <p class="hint">Если начинаешь с нуля, попроси генератор картинок показать одного героя в полный рост спереди, сзади и в профиль на однотонном фоне. Выбери один вариант и прикладывай его к каждой сцене.</p>
+      <p class="hint">Открой любой из примеров. Для своего мультфильма подготовь изображения в том же порядке и замени имена в промпте.</p>
+    </div>
+    <div class="board">
+      <div class="print" data-moment="picture-develops"><img src="/srok-4/previews/asset-06.webp" id="preview" alt="Миша в домашней пижаме, карта персонажа" width="680" height="380" loading="lazy"></div>
+      <div class="switch" aria-label="Изображения для сцены" role="group">
+        <a href="/srok-4/previews/asset-06.webp" aria-current="true">1. Миша</a>
+        <a href="/srok-4/previews/asset-02.webp">2. Папа</a>
+        <a href="/srok-4/previews/asset-01.webp">3. Мама</a>
+        <a href="/srok-4/previews/asset-09.webp">4. Спальня</a>
+        <a href="/srok-4/previews/asset-12.webp">5. Сумка</a>
+        <a href="/srok-4/previews/asset-13.webp">6. Заяц</a>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+<section class="chapter" id="prompt" aria-labelledby="prompt-title">
+<div class="wrap">
+  <div class="split">
+    <div>
+      <p class="tag">03 &nbsp; / &nbsp; Генерация видео</p>
+      <h2 id="prompt-title">Промпт для <em>двух планов</em></h2>
+      <p>Это сокращённая версия моего задания на английском. Выбери режим видео с несколькими изображениями, загрузи шесть примеров и свяжи каждую метку @image с нужным файлом. Имена меток в разных сервисах могут отличаться.</p>
+      <p>Если генератор путает руки, раздели запрос на два клипа по склейке. Для второго оставь описание героев и комнаты, а действие начни с момента, когда заяц уже лежит в сумке.</p>
+    </div>
+    <div class="script">
+      <div class="tools"><span>9:16 &nbsp; / &nbsp; 14 сек.</span><button hidden id="copy" type="button">Скопировать промпт</button></div>
+      <div id="copy-state" role="status"></div>
+      <pre id="lines" lang="en" tabindex="0" aria-label="English video prompt">Vertical 9:16, 14 seconds, 24 fps. Tactile stylized 3D animation. Keep the same characters, clothes, room and props in both shots.
+
+@image1 Misha in pajamas. @image2 his father. @image3 his mother. @image4 the bedroom. @image5 one open blue travel bag. @image6 one beige plush rabbit with a bent ear.
+
+0–9s. Camera at Misha’s eye level. Dad is packing by the bed. Mom watches from the doorway. Track back slightly as Misha takes two steps, then hold still. He places the rabbit on the clothes inside the bag and lets go. Only then does he look up and say quietly in Russian, “Пусть с тобой поспит.” Hold the silence.
+
+9–14s. One hard cut over Misha’s left shoulder. Dad releases the zipper and gently steadies the same rabbit. Keep his face and the rabbit in frame. No one replies. Soft fabric sounds, quiet room tone. No music, captions or additional cuts.</pre>
+    </div>
+  </div>
+</div>
+</section>
+<section class="chapter" id="series" aria-labelledby="series-title">
+<div class="wrap">
+  <div class="split">
+    <div>
+      <p class="tag">04 &nbsp; / &nbsp; Следующая серия</p>
+      <h2 id="series-title">Что будет <em>с зайцем?</em></h2>
+      <p>Вот упражнение для твоего сценария. Представь, что отец открывает сумку в другой квартире. Достанет зайца или спрячет его под одеждой? Напиши оба варианта. Это две разные истории с одними и теми же героями.</p>
+      <p>Для продолжения сохрани карты персонажей, последний кадр и короткую заметку о том, у кого осталась игрушка. Перед новой генерацией сверь с ними первый кадр следующей серии.</p>
+    </div>
+    <div class="end">
+      <img class="demo-img" src="/master/cabinet/cab-course.jpg" width="1600" height="1000" alt="Программа курса в кабинете ученика" loading="lazy">
+      <h3>Попробуй обучение изнутри</h3>
+      <p>В гостевом кабинете можно посмотреть программу, зайти в игровую мастерскую и открыть бесплатный урок о цене работы и первой продаже. Вход без регистрации.</p>
+      <div class="links"><a class="btn" data-demo href="https://app.neurocreator2.ru/guest?guide=srok_scene&amp;utm_source=neurocreator2&amp;utm_medium=guide&amp;utm_campaign=first_client&amp;utm_content=srok">Посмотреть кабинет <span aria-hidden="true">↗</span></a></div>
+      <a class="text" href="/master/#multiki">Обучение созданию мультфильмов</a>
+    </div>
+  </div>
+<footer><a href="/guides/">Гайды и промпты</a><a href="/mult-skill/">Мастер-класс и скилл «Срок»</a><a href="#top">Наверх ↑</a></footer>
+</div>
+</section>
+</main>
+</body></html>
